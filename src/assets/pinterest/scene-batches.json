@@ -1597,6 +1597,157 @@
           "selection": "A distinct practical /turn-timer/ hook; visual copy and tool behavior were checked against the destination."
         }
       ]
+    },
+    {
+      "id": "scene-led-2026-11-28-a",
+      "preparedAt": "2026-11-28",
+      "baseline": "The 309-item queue had five November 28 RSS releases and six full future UTC days through December 4. Current authenticated Pinterest impressions, saves and outbound clicks were unavailable; the retained October 11–November 10 reference window has only one to five outbound clicks per Pin with unknown publication ages.",
+      "hypothesis": "Six distinct scene-led compositions varying botanical path, tactile tabletop and layered miniature references, paired with four specific practical tool cards, may grow a two-day release buffer and earn saves and actual outbound visits after publication. Compare matching windows and publication ages; feed release alone is not a visit.",
+      "timeCost": "Approximately 75 minutes for generation, exact source and full-size/phone artwork review, copy, queue checks and release; monetary labor and generation charges unavailable.",
+      "status": "reviewed-and-queued",
+      "reviewCheckpoint": "2026-12-14 or at least seven days after each Pin is observed publicly available, whichever is later",
+      "items": [
+        {
+          "queueId": "scene-herbarium-nook-picker",
+          "scene": "herbarium-nook",
+          "background": "src/assets/pinterest/herbarium-nook.png",
+          "renderedPin": "/pins/q/scene-herbarium-nook-picker.png",
+          "renderedSha256": "b50562e30597afc049671456d0921d603a1d8625ec7dc6f28c2b8f0fba04cded",
+          "plannedUtcDate": "2026-12-05",
+          "title": "Herbarium path game night: choose who starts",
+          "copy": "Give every player one equal chance.",
+          "destination": "https://whogoesfirst.fun/",
+          "campaign": "scene_herbarium_nook_picker",
+          "parentReference": "https://www.pinterest.com/pin/1093319247090315130/",
+          "selection": "A herbarium reading nook varies the botanical path reference with a fair first-player draw."
+        },
+        {
+          "queueId": "scene-midnight-tea-salon-score",
+          "scene": "midnight-tea-salon",
+          "background": "src/assets/pinterest/midnight-tea-salon.png",
+          "renderedPin": "/pins/q/scene-midnight-tea-salon-score.png",
+          "renderedSha256": "b1426c0d978595c5a19c8c7f5f5e9d53661b63b1ef7ccc09dad83f9b27f5cc8a",
+          "plannedUtcDate": "2026-12-05",
+          "title": "Midnight tea game night: keep every score",
+          "copy": "Add players and update points.",
+          "destination": "https://whogoesfirst.fun/score-keeper/",
+          "campaign": "scene_midnight_tea_salon_score",
+          "parentReference": "https://www.pinterest.com/pin/1093319247090315243/",
+          "selection": "A moonlit tea table varies the cozy tactile reference with a specific score-keeping promise."
+        },
+        {
+          "queueId": "scene-acorn-village-teams",
+          "scene": "acorn-village",
+          "background": "src/assets/pinterest/acorn-village.png",
+          "renderedPin": "/pins/q/scene-acorn-village-teams.png",
+          "renderedSha256": "1c108ab5da7cec921ddfd9c4511a04581f4a4ed8d3fb56a7345fb3767b04c88c",
+          "plannedUtcDate": "2026-12-05",
+          "title": "Acorn village game night: make random teams",
+          "copy": "Make balanced teams at random.",
+          "destination": "https://whogoesfirst.fun/random-team-generator/",
+          "campaign": "scene_acorn_village_teams",
+          "parentReference": "https://www.pinterest.com/pin/1093319247090315350/",
+          "selection": "Acorn-cap houses and an ascending winding path vary the layered miniature-world reference for random teams."
+        },
+        {
+          "queueId": "tool-three-pairs-dec",
+          "scene": null,
+          "background": null,
+          "renderedPin": "/pins/q/tool-three-pairs-dec.png",
+          "renderedSha256": "fba9a0ae735675139b2125d700e1a814dfd8dbe926732ffe495adb3c80c2d825",
+          "plannedUtcDate": "2026-12-05",
+          "title": "Turn six players into three random pairs",
+          "copy": "Shuffle everyone into teams of two.",
+          "destination": "https://whogoesfirst.fun/random-team-generator/",
+          "campaign": "tool_three_pairs",
+          "parentReference": null,
+          "selection": "A precise six-players-into-three-pairs hook verified against the team generator’s 2–10-team range."
+        },
+        {
+          "queueId": "tool-two-dice-total-dec",
+          "scene": null,
+          "background": null,
+          "renderedPin": "/pins/q/tool-two-dice-total-dec.png",
+          "renderedSha256": "2da0eb6dee65e11e1f3771177dbdb2d93c0f45b84a0cc8fd56578f40b92bc3a5",
+          "plannedUtcDate": "2026-12-05",
+          "title": "Roll two virtual d6 and see the total",
+          "copy": "Choose two d6 and roll together.",
+          "destination": "https://whogoesfirst.fun/dice-roller/",
+          "campaign": "tool_two_dice_total",
+          "parentReference": null,
+          "selection": "A 2d6 total hook verified against the dice-roller guide and tool."
+        },
+        {
+          "queueId": "scene-art-deco-station-order",
+          "scene": "art-deco-station",
+          "background": "src/assets/pinterest/art-deco-station.png",
+          "renderedPin": "/pins/q/scene-art-deco-station-order.png",
+          "renderedSha256": "f83cf64e42b0cb199e573de71b10681a61dbac903e2245ee4627a8a1495d3880",
+          "plannedUtcDate": "2026-12-06",
+          "title": "Art Deco station game night: shuffle turn order",
+          "copy": "Shuffle all names into one sequence.",
+          "destination": "https://whogoesfirst.fun/turn-order-generator/",
+          "campaign": "scene_art_deco_station_order",
+          "parentReference": null,
+          "selection": "A transit-lobby route tests an original ordered-path metaphor for full turn order."
+        },
+        {
+          "queueId": "scene-amber-apothecary-number",
+          "scene": "amber-apothecary",
+          "background": "src/assets/pinterest/amber-apothecary.png",
+          "renderedPin": "/pins/q/scene-amber-apothecary-number.png",
+          "renderedSha256": "d14216de9c18772da757c385e9217ad3538439500ed09a40ff7083a4a20b4cfe",
+          "plannedUtcDate": "2026-12-06",
+          "title": "Amber apothecary game night: draw a number",
+          "copy": "Set a range for your next draw.",
+          "destination": "https://whogoesfirst.fun/random-number-generator/",
+          "campaign": "scene_amber_apothecary_number",
+          "parentReference": null,
+          "selection": "An amber bottle spectrum tests a new colorful tableau for the inclusive random-number draw."
+        },
+        {
+          "queueId": "scene-greenhouse-hourglass-timer",
+          "scene": "greenhouse-hourglass",
+          "background": "src/assets/pinterest/greenhouse-hourglass.png",
+          "renderedPin": "/pins/q/scene-greenhouse-hourglass-timer.png",
+          "renderedSha256": "b1db20076770140a7163a2e2e23f9f686d2b074da74a79c02dc23c76047c3816",
+          "plannedUtcDate": "2026-12-06",
+          "title": "Greenhouse hourglass game night: time every turn",
+          "copy": "Set a limit and restart for each player.",
+          "destination": "https://whogoesfirst.fun/turn-timer/",
+          "campaign": "scene_greenhouse_hourglass_timer",
+          "parentReference": null,
+          "selection": "A quiet greenhouse hourglass tests a clear turn-timing visual without a flawed die."
+        },
+        {
+          "queueId": "tool-team-score-dec",
+          "scene": null,
+          "background": null,
+          "renderedPin": "/pins/q/tool-team-score-dec.png",
+          "renderedSha256": "f1281106b023f699fbd09d8f1bc08d03998c089c06b3a9845802650e851ed1f6",
+          "plannedUtcDate": "2026-12-06",
+          "title": "Keep score for two game-night teams",
+          "copy": "Name each side and update the score.",
+          "destination": "https://whogoesfirst.fun/score-keeper/",
+          "campaign": "tool_team_score",
+          "parentReference": null,
+          "selection": "A team-name scoreboard hook verified against renamable score-keeper entries."
+        },
+        {
+          "queueId": "tool-rps-tie-rematch-dec",
+          "scene": null,
+          "background": null,
+          "renderedPin": "/pins/q/tool-rps-tie-rematch-dec.png",
+          "renderedSha256": "9d790f48b0a2733620381767a4d624218902fd227f82526fd08301085d5eb404",
+          "plannedUtcDate": "2026-12-06",
+          "title": "A rock-paper-scissors tie? Reveal and play again",
+          "copy": "Secret picks, one reveal, quick rematch.",
+          "destination": "https://whogoesfirst.fun/rock-paper-scissors/",
+          "campaign": "tool_rps_tie_rematch",
+          "parentReference": null,
+          "selection": "A tied-throw rematch hook verified against the one-phone rock-paper-scissors page."
+        }
+      ]
     }
   ]
 }
