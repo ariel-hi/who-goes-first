@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:06:02.028Z",
+  "generatedAt": "2026-11-29T17:04:17.615Z",
   "property": "https://whogoesfirst.fun/",
   "source": "Google Search Console Search Analytics API",
   "searchType": "web",
@@ -16,7 +16,7 @@
       "query"
     ]
   },
-  "anchorDateUtc": "2026-11-28",
+  "anchorDateUtc": "2026-11-29",
   "reportingLagDays": 3,
   "aggregation": "auto (API default); responseAggregationType is not retained by the existing API client",
   "totalsSource": "Independent dimensionless requests; sitewide position is Google-provided, never a page-position average.",
@@ -35,8 +35,8 @@
   "sevenDay": {
     "current": {
       "window": {
-        "start": "2026-11-19",
-        "end": "2026-11-25"
+        "start": "2026-11-20",
+        "end": "2026-11-26"
       },
       "totals": {
         "status": "available",
@@ -44,14 +44,14 @@
         "emptyResult": false,
         "data": {
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 5,
           "ctr": 0,
-          "averagePosition": 54
+          "averagePosition": 14
         }
       },
       "pages": {
         "status": "available",
-        "returnedRowCount": 1,
+        "returnedRowCount": 3,
         "emptyResult": false,
         "data": [
           {
@@ -59,9 +59,27 @@
               "https://whogoesfirst.fun/"
             ],
             "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "averagePosition": 19.666666666666668
+          },
+          {
+            "keys": [
+              "https://whogoesfirst.fun/games/baseball-highlights-2045-eagle-gryphon-2024-en/"
+            ],
+            "clicks": 0,
             "impressions": 1,
             "ctr": 0,
-            "averagePosition": 54
+            "averagePosition": 10
+          },
+          {
+            "keys": [
+              "https://whogoesfirst.fun/games/deduckto-gamewright-en/"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "averagePosition": 1
           }
         ]
       },
@@ -85,8 +103,8 @@
     },
     "previous": {
       "window": {
-        "start": "2026-11-12",
-        "end": "2026-11-18"
+        "start": "2026-11-13",
+        "end": "2026-11-19"
       },
       "totals": {
         "status": "available",
@@ -183,11 +201,11 @@
     "changes": {
       "totals": {
         "clicks": -1,
-        "impressions": -6,
+        "impressions": -2,
         "clicksPercent": -100,
-        "impressionsPercent": -85.71428571428571,
+        "impressionsPercent": -28.57142857142857,
         "ctrPercentagePoints": -14.285714285714285,
-        "averagePosition": 10.714285714285715
+        "averagePosition": -29.285714285714285
       },
       "pages": [
         {
@@ -200,9 +218,9 @@
               "https://whogoesfirst.fun/"
             ],
             "clicks": 0,
-            "impressions": 1,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 54
+            "averagePosition": 19.666666666666668
           },
           "previous": {
             "keys": [
@@ -215,12 +233,29 @@
           },
           "change": {
             "clicks": 0,
-            "impressions": -2,
+            "impressions": 0,
             "clicksPercent": null,
-            "impressionsPercent": -66.66666666666666,
+            "impressionsPercent": 0,
             "ctrPercentagePoints": 0,
-            "averagePosition": -25.33333333333333
+            "averagePosition": -59.66666666666666
           }
+        },
+        {
+          "keys": [
+            "https://whogoesfirst.fun/games/baseball-highlights-2045-eagle-gryphon-2024-en/"
+          ],
+          "presence": "current_only_returned",
+          "current": {
+            "keys": [
+              "https://whogoesfirst.fun/games/baseball-highlights-2045-eagle-gryphon-2024-en/"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "averagePosition": 10
+          },
+          "previous": null,
+          "change": null
         },
         {
           "keys": [
@@ -237,6 +272,23 @@
             "ctr": 1,
             "averagePosition": 44
           },
+          "change": null
+        },
+        {
+          "keys": [
+            "https://whogoesfirst.fun/games/deduckto-gamewright-en/"
+          ],
+          "presence": "current_only_returned",
+          "current": {
+            "keys": [
+              "https://whogoesfirst.fun/games/deduckto-gamewright-en/"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "averagePosition": 1
+          },
+          "previous": null,
           "change": null
         },
         {
@@ -357,8 +409,8 @@
   "twentyEightDay": {
     "current": {
       "window": {
-        "start": "2026-10-29",
-        "end": "2026-11-25"
+        "start": "2026-10-30",
+        "end": "2026-11-26"
       },
       "totals": {
         "status": "available",
@@ -368,12 +420,12 @@
           "clicks": 3,
           "impressions": 32,
           "ctr": 0.09375,
-          "averagePosition": 18.21875
+          "averagePosition": 18.375
         }
       },
       "pages": {
         "status": "available",
-        "returnedRowCount": 25,
+        "returnedRowCount": 24,
         "emptyResult": false,
         "data": [
           {
@@ -381,9 +433,9 @@
               "https://whogoesfirst.fun/"
             ],
             "clicks": 1,
-            "impressions": 15,
-            "ctr": 0.06666666666666667,
-            "averagePosition": 27.866666666666667
+            "impressions": 14,
+            "ctr": 0.07142857142857142,
+            "averagePosition": 30
           },
           {
             "keys": [
@@ -408,13 +460,22 @@
               "https://whogoesfirst.fun/games/alpaca-gateongames-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 8.2
+            "averagePosition": 7
           },
           {
             "keys": [
               "https://whogoesfirst.fun/games/arcs-leder-base-en/"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "averagePosition": 10
+          },
+          {
+            "keys": [
+              "https://whogoesfirst.fun/games/baseball-highlights-2045-eagle-gryphon-2024-en/"
             ],
             "clicks": 0,
             "impressions": 1,
@@ -435,18 +496,18 @@
               "https://whogoesfirst.fun/games/carnegie-pegasus-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 7.2
+            "averagePosition": 6
           },
           {
             "keys": [
               "https://whogoesfirst.fun/games/castell-renegade-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 5.6
+            "averagePosition": 5
           },
           {
             "keys": [
@@ -462,9 +523,18 @@
               "https://whogoesfirst.fun/games/codenames-2025-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 2,
             "ctr": 0,
             "averagePosition": 4
+          },
+          {
+            "keys": [
+              "https://whogoesfirst.fun/games/deduckto-gamewright-en/"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "averagePosition": 1
           },
           {
             "keys": [
@@ -489,9 +559,9 @@
               "https://whogoesfirst.fun/games/inis-matagot-original-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 9.2
+            "averagePosition": 8
           },
           {
             "keys": [
@@ -516,18 +586,9 @@
               "https://whogoesfirst.fun/games/octopie-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 2,
             "ctr": 0,
             "averagePosition": 3
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/root-leder-standard-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 8
           },
           {
             "keys": [
@@ -543,18 +604,9 @@
               "https://whogoesfirst.fun/games/songbirds-homosapiens-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 2,
             "ctr": 0,
             "averagePosition": 2
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/squirmish-gamewright-en/"
-            ],
-            "clicks": 0,
-            "impressions": 3,
-            "ctr": 0,
-            "averagePosition": 7
           },
           {
             "keys": [
@@ -573,15 +625,6 @@
             "impressions": 4,
             "ctr": 0,
             "averagePosition": 7.75
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/stop-abacus-en/"
-            ],
-            "clicks": 0,
-            "impressions": 3,
-            "ctr": 0,
-            "averagePosition": 5
           },
           {
             "keys": [
@@ -653,23 +696,23 @@
     },
     "previous": {
       "window": {
-        "start": "2026-10-01",
-        "end": "2026-10-28"
+        "start": "2026-10-02",
+        "end": "2026-10-29"
       },
       "totals": {
         "status": "available",
         "returnedRowCount": 1,
         "emptyResult": false,
         "data": {
-          "clicks": 30,
-          "impressions": 3049,
-          "ctr": 0.009839291571006888,
-          "averagePosition": 15.594949163660216
+          "clicks": 28,
+          "impressions": 2870,
+          "ctr": 0.00975609756097561,
+          "averagePosition": 15.55993031358885
         }
       },
       "pages": {
         "status": "available",
-        "returnedRowCount": 660,
+        "returnedRowCount": 632,
         "emptyResult": false,
         "data": [
           {
@@ -677,36 +720,36 @@
               "https://whogoesfirst.fun/ways-to-pick-who-goes-first/"
             ],
             "clicks": 3,
-            "impressions": 77,
-            "ctr": 0.03896103896103896,
-            "averagePosition": 6.896103896103896
+            "impressions": 73,
+            "ctr": 0.0410958904109589,
+            "averagePosition": 6.972602739726027
           },
           {
             "keys": [
               "https://whogoesfirst.fun/games/heat-pedal-to-the-metal-dow-en/"
             ],
             "clicks": 2,
-            "impressions": 19,
-            "ctr": 0.10526315789473684,
-            "averagePosition": 7.052631578947368
+            "impressions": 18,
+            "ctr": 0.1111111111111111,
+            "averagePosition": 7.111111111111111
           },
           {
             "keys": [
               "https://whogoesfirst.fun/"
             ],
             "clicks": 1,
-            "impressions": 15,
-            "ctr": 0.06666666666666667,
-            "averagePosition": 10.133333333333333
+            "impressions": 18,
+            "ctr": 0.05555555555555555,
+            "averagePosition": 8.61111111111111
           },
           {
             "keys": [
               "https://whogoesfirst.fun/dice-roller/"
             ],
             "clicks": 1,
-            "impressions": 16,
-            "ctr": 0.0625,
-            "averagePosition": 38.4375
+            "impressions": 15,
+            "ctr": 0.06666666666666667,
+            "averagePosition": 35.6
           },
           {
             "keys": [
@@ -740,9 +783,9 @@
               "https://whogoesfirst.fun/games/carnegie-pegasus-en/"
             ],
             "clicks": 1,
-            "impressions": 3,
-            "ctr": 0.3333333333333333,
-            "averagePosition": 4
+            "impressions": 6,
+            "ctr": 0.16666666666666666,
+            "averagePosition": 6
           },
           {
             "keys": [
@@ -821,9 +864,9 @@
               "https://whogoesfirst.fun/games/rising-sun-cmon-en/"
             ],
             "clicks": 1,
-            "impressions": 6,
-            "ctr": 0.16666666666666666,
-            "averagePosition": 11
+            "impressions": 4,
+            "ctr": 0.25,
+            "averagePosition": 4.75
           },
           {
             "keys": [
@@ -839,18 +882,9 @@
               "https://whogoesfirst.fun/games/rummikub-original-en/"
             ],
             "clicks": 1,
-            "impressions": 6,
-            "ctr": 0.16666666666666666,
-            "averagePosition": 8.833333333333332
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/star-wars-rebellion-ffg-en/"
-            ],
-            "clicks": 1,
-            "impressions": 3,
-            "ctr": 0.3333333333333333,
-            "averagePosition": 6.333333333333333
+            "impressions": 4,
+            "ctr": 0.25,
+            "averagePosition": 8.75
           },
           {
             "keys": [
@@ -875,9 +909,9 @@
               "https://whogoesfirst.fun/games/topp-die-torte-schmidt-de-40659-placement/"
             ],
             "clicks": 1,
-            "impressions": 32,
-            "ctr": 0.03125,
-            "averagePosition": 6.3125
+            "impressions": 26,
+            "ctr": 0.038461538461538464,
+            "averagePosition": 6.076923076923077
           },
           {
             "keys": [
@@ -893,18 +927,9 @@
               "https://whogoesfirst.fun/games/vienna-city-collection-queen-games-en/"
             ],
             "clicks": 1,
-            "impressions": 7,
-            "ctr": 0.14285714285714285,
-            "averagePosition": 7.285714285714286
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/methods/spinner/"
-            ],
-            "clicks": 1,
-            "impressions": 1,
-            "ctr": 1,
-            "averagePosition": 73
+            "impressions": 6,
+            "ctr": 0.16666666666666666,
+            "averagePosition": 6.666666666666667
           },
           {
             "keys": [
@@ -920,9 +945,9 @@
               "https://whogoesfirst.fun/about/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 3
+            "averagePosition": 3.5
           },
           {
             "keys": [
@@ -938,25 +963,25 @@
               "https://whogoesfirst.fun/choose-who-goes-first/"
             ],
             "clicks": 0,
-            "impressions": 20,
+            "impressions": 15,
             "ctr": 0,
-            "averagePosition": 16.25
+            "averagePosition": 16.53333333333333
           },
           {
             "keys": [
               "https://whogoesfirst.fun/coin-flip/"
             ],
             "clicks": 0,
-            "impressions": 53,
+            "impressions": 51,
             "ctr": 0,
-            "averagePosition": 78.37735849056604
+            "averagePosition": 77.82352941176471
           },
           {
             "keys": [
               "https://whogoesfirst.fun/embed/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
             "averagePosition": 1
           },
@@ -974,9 +999,9 @@
               "https://whogoesfirst.fun/games/"
             ],
             "clicks": 0,
-            "impressions": 12,
+            "impressions": 11,
             "ctr": 0,
-            "averagePosition": 7.083333333333333
+            "averagePosition": 7.2727272727272725
           },
           {
             "keys": [
@@ -1070,15 +1095,6 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/7seas-abacus-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 3
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/games/890-anno-domini-gateongames-en/"
             ],
             "clicks": 0,
@@ -1094,15 +1110,6 @@
             "impressions": 3,
             "ctr": 0,
             "averagePosition": 6.666666666666667
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/a-column-of-fire-thames-kosmos-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 4
           },
           {
             "keys": [
@@ -1217,9 +1224,9 @@
               "https://whogoesfirst.fun/games/alchemists-cge-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 7.5
+            "averagePosition": 7
           },
           {
             "keys": [
@@ -1241,6 +1248,15 @@
           },
           {
             "keys": [
+              "https://whogoesfirst.fun/games/alpaca-gateongames-en/"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "averagePosition": 9
+          },
+          {
+            "keys": [
               "https://whogoesfirst.fun/games/alphabet-woods-simplyfun-en/"
             ],
             "clicks": 0,
@@ -1253,18 +1269,18 @@
               "https://whogoesfirst.fun/games/alubari-studio-h-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 5
+            "averagePosition": 6
           },
           {
             "keys": [
               "https://whogoesfirst.fun/games/anachrony-essential-mindclash-en-2021/"
             ],
             "clicks": 0,
-            "impressions": 7,
+            "impressions": 6,
             "ctr": 0,
-            "averagePosition": 7
+            "averagePosition": 6.666666666666667
           },
           {
             "keys": [
@@ -1325,9 +1341,9 @@
               "https://whogoesfirst.fun/games/aqua-garden-uchibacoya-en-rulebook/"
             ],
             "clicks": 0,
-            "impressions": 25,
+            "impressions": 24,
             "ctr": 0,
-            "averagePosition": 6.44
+            "averagePosition": 6.291666666666667
           },
           {
             "keys": [
@@ -1337,15 +1353,6 @@
             "impressions": 3,
             "ctr": 0,
             "averagePosition": 7
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/aquatica-arcane-wonders-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 6
           },
           {
             "keys": [
@@ -1403,21 +1410,12 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/arkham-horror-second-edition-ffg-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 10
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/games/armadillo-amigo-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 8.25
+            "averagePosition": 8.666666666666668
           },
           {
             "keys": [
@@ -1520,21 +1518,12 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/baerenpark-lookout-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 4
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/games/bang-dice-game-dv-giochi-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 7.75
+            "averagePosition": 7
           },
           {
             "keys": [
@@ -1559,9 +1548,9 @@
               "https://whogoesfirst.fun/games/barrage-cranio-original-en/"
             ],
             "clicks": 0,
-            "impressions": 15,
+            "impressions": 13,
             "ctr": 0,
-            "averagePosition": 6.6
+            "averagePosition": 6.461538461538462
           },
           {
             "keys": [
@@ -1727,15 +1716,6 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/bombay-ystari-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 1
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/games/boochie-gamewright-en-2008/"
             ],
             "clicks": 0,
@@ -1784,9 +1764,9 @@
               "https://whogoesfirst.fun/games/brass-lancashire-roxley-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 4,
             "ctr": 0,
-            "averagePosition": 30
+            "averagePosition": 35
           },
           {
             "keys": [
@@ -1802,9 +1782,9 @@
               "https://whogoesfirst.fun/games/burgle-bros-2-fowers-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 8.333333333333332
+            "averagePosition": 8
           },
           {
             "keys": [
@@ -1823,15 +1803,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 11
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/cafe-fatal-zoch-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 2
           },
           {
             "keys": [
@@ -1928,18 +1899,18 @@
               "https://whogoesfirst.fun/games/carcassonne-2021-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 9.5
+            "averagePosition": 9
           },
           {
             "keys": [
               "https://whogoesfirst.fun/games/carcassonne-hunters-gatherers-zman-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 10
+            "averagePosition": 11
           },
           {
             "keys": [
@@ -1967,6 +1938,15 @@
             "impressions": 7,
             "ctr": 0,
             "averagePosition": 5.428571428571429
+          },
+          {
+            "keys": [
+              "https://whogoesfirst.fun/games/castell-renegade-en/"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "averagePosition": 6
           },
           {
             "keys": [
@@ -2009,9 +1989,9 @@
               "https://whogoesfirst.fun/games/cat-lady/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 6.666666666666667
+            "averagePosition": 7.5
           },
           {
             "keys": [
@@ -2063,9 +2043,9 @@
               "https://whogoesfirst.fun/games/century-golem-eastern-mountains-plan-b-en/"
             ],
             "clicks": 0,
-            "impressions": 13,
+            "impressions": 12,
             "ctr": 0,
-            "averagePosition": 6.538461538461538
+            "averagePosition": 6.25
           },
           {
             "keys": [
@@ -2075,15 +2055,6 @@
             "impressions": 16,
             "ctr": 0,
             "averagePosition": 12.9375
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/ceres-artipia-en/"
-            ],
-            "clicks": 0,
-            "impressions": 3,
-            "ctr": 0,
-            "averagePosition": 4
           },
           {
             "keys": [
@@ -2144,9 +2115,9 @@
               "https://whogoesfirst.fun/games/chess-fide-laws-2023-en/"
             ],
             "clicks": 0,
-            "impressions": 21,
+            "impressions": 16,
             "ctr": 0,
-            "averagePosition": 16.476190476190474
+            "averagePosition": 11.9375
           },
           {
             "keys": [
@@ -2159,19 +2130,10 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/chinatown-zman-2014-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 2
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/games/chocolate-factory-alley-cat-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
             "averagePosition": 8
           },
@@ -2279,18 +2241,18 @@
               "https://whogoesfirst.fun/games/codenames-2025-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 5,
             "ctr": 0,
-            "averagePosition": 8.5
+            "averagePosition": 5.8
           },
           {
             "keys": [
               "https://whogoesfirst.fun/games/codenames-pictures-cge-refreshed-en/"
             ],
             "clicks": 0,
-            "impressions": 15,
+            "impressions": 14,
             "ctr": 0,
-            "averagePosition": 5.333333333333333
+            "averagePosition": 5.428571428571429
           },
           {
             "keys": [
@@ -2324,9 +2286,9 @@
               "https://whogoesfirst.fun/games/concordia-rio-grande-en/"
             ],
             "clicks": 0,
-            "impressions": 24,
+            "impressions": 20,
             "ctr": 0,
-            "averagePosition": 7.875
+            "averagePosition": 8.15
           },
           {
             "keys": [
@@ -2360,18 +2322,9 @@
               "https://whogoesfirst.fun/games/cosmic-encounter-ffg-2018-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
-            "ctr": 0,
-            "averagePosition": 6
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/coup-indie-game-studios-en-dized/"
-            ],
-            "clicks": 0,
             "impressions": 1,
             "ctr": 0,
-            "averagePosition": 7
+            "averagePosition": 5
           },
           {
             "keys": [
@@ -2495,27 +2448,27 @@
               "https://whogoesfirst.fun/games/deception-murder-hong-kong-grey-fox-en/"
             ],
             "clicks": 0,
-            "impressions": 6,
+            "impressions": 5,
             "ctr": 0,
-            "averagePosition": 9.5
+            "averagePosition": 9.2
           },
           {
             "keys": [
               "https://whogoesfirst.fun/games/decrypto-scorpion-masque-en/"
             ],
             "clicks": 0,
-            "impressions": 7,
+            "impressions": 6,
             "ctr": 0,
-            "averagePosition": 7.142857142857143
+            "averagePosition": 6.666666666666667
           },
           {
             "keys": [
               "https://whogoesfirst.fun/games/deduckto-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 4,
             "ctr": 0,
-            "averagePosition": 8.2
+            "averagePosition": 8.75
           },
           {
             "keys": [
@@ -2558,9 +2511,9 @@
               "https://whogoesfirst.fun/games/dice-hospital-alley-cat-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 4,
             "ctr": 0,
-            "averagePosition": 8.4
+            "averagePosition": 8.25
           },
           {
             "keys": [
@@ -2576,9 +2529,9 @@
               "https://whogoesfirst.fun/games/dino-garden-uchibacoya-en-rulebook/"
             ],
             "clicks": 0,
-            "impressions": 21,
+            "impressions": 18,
             "ctr": 0,
-            "averagePosition": 3.857142857142857
+            "averagePosition": 3.9444444444444446
           },
           {
             "keys": [
@@ -2711,9 +2664,9 @@
               "https://whogoesfirst.fun/games/dreadful-circus-portal-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 5.75
+            "averagePosition": 5
           },
           {
             "keys": [
@@ -2738,18 +2691,18 @@
               "https://whogoesfirst.fun/games/dune-imperium-dire-wolf-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 6.666666666666667
+            "averagePosition": 7.5
           },
           {
             "keys": [
               "https://whogoesfirst.fun/games/dune-imperium-uprising-dire-wolf-en-2023/"
             ],
             "clicks": 0,
-            "impressions": 20,
+            "impressions": 19,
             "ctr": 0,
-            "averagePosition": 6.15
+            "averagePosition": 5.947368421052632
           },
           {
             "keys": [
@@ -2765,9 +2718,9 @@
               "https://whogoesfirst.fun/games/dungeons-and-dragons-yawning-portal-hasbro-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 9.5
+            "averagePosition": 9
           },
           {
             "keys": [
@@ -2828,9 +2781,9 @@
               "https://whogoesfirst.fun/games/elephant-s-trunk-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 13.5
+            "averagePosition": 9
           },
           {
             "keys": [
@@ -2849,15 +2802,6 @@
             "impressions": 3,
             "ctr": 0,
             "averagePosition": 5.333333333333333
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/emerge-pandasaurus-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 9
           },
           {
             "keys": [
@@ -2936,9 +2880,9 @@
               "https://whogoesfirst.fun/games/feed-the-kitty-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 10.8
+            "averagePosition": 11
           },
           {
             "keys": [
@@ -2975,15 +2919,6 @@
             "impressions": 10,
             "ctr": 0,
             "averagePosition": 5.9
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/fischfutter-amigo-en-v1-0-base/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 2
           },
           {
             "keys": [
@@ -3041,15 +2976,6 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/fleet-commander-genesis-capsicum-2016-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 13
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/games/flinch-winning-moves-2022-en/"
             ],
             "clicks": 0,
@@ -3080,18 +3006,18 @@
               "https://whogoesfirst.fun/games/food-chain-magnate-splotter-en/"
             ],
             "clicks": 0,
-            "impressions": 12,
+            "impressions": 11,
             "ctr": 0,
-            "averagePosition": 7.25
+            "averagePosition": 7.090909090909091
           },
           {
             "keys": [
               "https://whogoesfirst.fun/games/foodies-cmon-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 7
+            "averagePosition": 6
           },
           {
             "keys": [
@@ -3152,9 +3078,9 @@
               "https://whogoesfirst.fun/games/fragments-grrre-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 6.2
+            "averagePosition": 7.5
           },
           {
             "keys": [
@@ -3164,15 +3090,6 @@
             "impressions": 5,
             "ctr": 0,
             "averagePosition": 7.8
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/friday-rio-grande-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 3
           },
           {
             "keys": [
@@ -3275,15 +3192,6 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/ginkgopolis-pearl-en-2020/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 9
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/games/gloomhaven-cephalofair-original-en/"
             ],
             "clicks": 0,
@@ -3296,18 +3204,18 @@
               "https://whogoesfirst.fun/games/gloomhaven-jaws-of-the-lion-cephalofair-en/"
             ],
             "clicks": 0,
-            "impressions": 31,
+            "impressions": 28,
             "ctr": 0,
-            "averagePosition": 6.774193548387097
+            "averagePosition": 6.642857142857143
           },
           {
             "keys": [
               "https://whogoesfirst.fun/games/gloomhaven-second-edition-cephalofair-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 9.5
+            "averagePosition": 10
           },
           {
             "keys": [
@@ -3368,9 +3276,9 @@
               "https://whogoesfirst.fun/games/godfather-corleones-empire-cmon-2017-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 4
+            "averagePosition": 3
           },
           {
             "keys": [
@@ -3446,15 +3354,6 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/harry-potter-hogwarts-battle-usaopoly-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 10
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/games/hats-thundergryph-en/"
             ],
             "clicks": 0,
@@ -3482,19 +3381,10 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/helios-hans-im-glueck-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 8
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/games/hellapagos-gigamic-en-2017/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
             "averagePosition": 8
           },
@@ -3548,9 +3438,9 @@
               "https://whogoesfirst.fun/games/hit-list-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 8.333333333333332
+            "averagePosition": 9
           },
           {
             "keys": [
@@ -3575,9 +3465,9 @@
               "https://whogoesfirst.fun/games/honga-haba-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 3.5
+            "averagePosition": 3
           },
           {
             "keys": [
@@ -3593,18 +3483,18 @@
               "https://whogoesfirst.fun/games/hues-and-cues-the-op-en/"
             ],
             "clicks": 0,
-            "impressions": 20,
+            "impressions": 19,
             "ctr": 0,
-            "averagePosition": 7.35
+            "averagePosition": 7.315789473684211
           },
           {
             "keys": [
               "https://whogoesfirst.fun/games/human-punishment-godot-2019-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 8.5
+            "averagePosition": 10
           },
           {
             "keys": [
@@ -3719,9 +3609,9 @@
               "https://whogoesfirst.fun/games/inis-matagot-original-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 8,
             "ctr": 0,
-            "averagePosition": 9.8
+            "averagePosition": 9.875
           },
           {
             "keys": [
@@ -3740,24 +3630,6 @@
             "impressions": 2,
             "ctr": 0,
             "averagePosition": 9
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/isle-of-cats-city-of-games-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 8
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/istanbul-pegasus-big-box-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 10
           },
           {
             "keys": [
@@ -3818,9 +3690,9 @@
               "https://whogoesfirst.fun/games/k2-rebel-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 8.666666666666668
+            "averagePosition": 10
           },
           {
             "keys": [
@@ -3953,9 +3825,9 @@
               "https://whogoesfirst.fun/games/kobold-queen-games-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 18.2
+            "averagePosition": 19.666666666666668
           },
           {
             "keys": [
@@ -4097,9 +3969,9 @@
               "https://whogoesfirst.fun/games/magic-the-gathering-wizards-en/"
             ],
             "clicks": 0,
-            "impressions": 18,
+            "impressions": 14,
             "ctr": 0,
-            "averagePosition": 9.833333333333334
+            "averagePosition": 9.928571428571429
           },
           {
             "keys": [
@@ -4169,9 +4041,9 @@
               "https://whogoesfirst.fun/games/mausefalle-schmidt-de-compact-51405/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 8
+            "averagePosition": 6
           },
           {
             "keys": [
@@ -4187,9 +4059,9 @@
               "https://whogoesfirst.fun/games/meister-makatsu-amigo-en-v1-0/"
             ],
             "clicks": 0,
-            "impressions": 7,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 6.571428571428571
+            "averagePosition": 7.333333333333333
           },
           {
             "keys": [
@@ -4199,15 +4071,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 6
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/mice-mystics-plaid-hat-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 9
           },
           {
             "keys": [
@@ -4232,9 +4095,9 @@
               "https://whogoesfirst.fun/games/mlem-space-agency-asmodee-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 6.5
+            "averagePosition": 6.666666666666667
           },
           {
             "keys": [
@@ -4331,9 +4194,9 @@
               "https://whogoesfirst.fun/games/nemesis-awaken-realms-en/"
             ],
             "clicks": 0,
-            "impressions": 9,
+            "impressions": 8,
             "ctr": 0,
-            "averagePosition": 6.555555555555555
+            "averagePosition": 6
           },
           {
             "keys": [
@@ -4361,6 +4224,15 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 4
+          },
+          {
+            "keys": [
+              "https://whogoesfirst.fun/games/octopie-gamewright-en/"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "averagePosition": 3
           },
           {
             "keys": [
@@ -4430,9 +4302,9 @@
               "https://whogoesfirst.fun/games/outfoxed-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 24.666666666666668
+            "averagePosition": 32.5
           },
           {
             "keys": [
@@ -4619,9 +4491,9 @@
               "https://whogoesfirst.fun/games/pies-allplay-en/"
             ],
             "clicks": 0,
-            "impressions": 6,
+            "impressions": 5,
             "ctr": 0,
-            "averagePosition": 6.333333333333333
+            "averagePosition": 6
           },
           {
             "keys": [
@@ -4655,18 +4527,9 @@
               "https://whogoesfirst.fun/games/pollen-allplay-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 3.3333333333333335
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/pool-sharks-gamewright-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 7
+            "averagePosition": 2.5
           },
           {
             "keys": [
@@ -4682,9 +4545,9 @@
               "https://whogoesfirst.fun/games/prickly-path-simplyfun-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 10.333333333333334
+            "averagePosition": 10.5
           },
           {
             "keys": [
@@ -4772,9 +4635,9 @@
               "https://whogoesfirst.fun/games/ra-rio-grande-2008-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 6.5
+            "averagePosition": 6
           },
           {
             "keys": [
@@ -4871,9 +4734,9 @@
               "https://whogoesfirst.fun/games/risk-hasbro-00044-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 33.5
+            "averagePosition": 9
           },
           {
             "keys": [
@@ -4940,15 +4803,6 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/rook-winning-moves-2021-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 9
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/games/room-25-matagot-en/"
             ],
             "clicks": 0,
@@ -4961,9 +4815,9 @@
               "https://whogoesfirst.fun/games/root-leder-standard-en/"
             ],
             "clicks": 0,
-            "impressions": 54,
+            "impressions": 53,
             "ctr": 0,
-            "averagePosition": 9.37037037037037
+            "averagePosition": 9.49056603773585
           },
           {
             "keys": [
@@ -4997,9 +4851,9 @@
               "https://whogoesfirst.fun/games/saboteur-amigo-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 19.75
+            "averagePosition": 24
           },
           {
             "keys": [
@@ -5009,15 +4863,6 @@
             "impressions": 5,
             "ctr": 0,
             "averagePosition": 5
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/schnapp-land-fluss-amigo-en-v4-1-family/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 10
           },
           {
             "keys": [
@@ -5042,9 +4887,9 @@
               "https://whogoesfirst.fun/games/scrabble-hasbro-2021-en/"
             ],
             "clicks": 0,
-            "impressions": 18,
+            "impressions": 13,
             "ctr": 0,
-            "averagePosition": 10.277777777777779
+            "averagePosition": 10.23076923076923
           },
           {
             "keys": [
@@ -5075,21 +4920,12 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/sea-scroll-renegade-en/"
+              "https://whogoesfirst.fun/games/septima-mindclash-en-20230324/"
             ],
             "clicks": 0,
             "impressions": 1,
             "ctr": 0,
-            "averagePosition": 9
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/septima-mindclash-en-20230324/"
-            ],
-            "clicks": 0,
-            "impressions": 2,
-            "ctr": 0,
-            "averagePosition": 9
+            "averagePosition": 6
           },
           {
             "keys": [
@@ -5195,9 +5031,9 @@
               "https://whogoesfirst.fun/games/skunk-bingo-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 7
+            "averagePosition": 3
           },
           {
             "keys": [
@@ -5222,9 +5058,9 @@
               "https://whogoesfirst.fun/games/slideascope-simplyfun-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 7
+            "averagePosition": 3
           },
           {
             "keys": [
@@ -5234,15 +5070,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 7
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/small-world-of-warcraft-days-of-wonder-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 10
           },
           {
             "keys": [
@@ -5261,15 +5088,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 7
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/snack-rabbits-amigo-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 8
           },
           {
             "keys": [
@@ -5312,9 +5130,18 @@
               "https://whogoesfirst.fun/games/solenia-pearl-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 4
+            "averagePosition": 3
+          },
+          {
+            "keys": [
+              "https://whogoesfirst.fun/games/songbirds-homosapiens-en/"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "averagePosition": 2
           },
           {
             "keys": [
@@ -5366,18 +5193,18 @@
               "https://whogoesfirst.fun/games/space-explorers-spielefaible-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 7.5
+            "averagePosition": 8.333333333333332
           },
           {
             "keys": [
               "https://whogoesfirst.fun/games/spades-bicycle-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 51.5
+            "averagePosition": 93
           },
           {
             "keys": [
@@ -5387,15 +5214,6 @@
             "impressions": 5,
             "ctr": 0,
             "averagePosition": 7.8
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/speculation-queen-games-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 45
           },
           {
             "keys": [
@@ -5411,9 +5229,9 @@
               "https://whogoesfirst.fun/games/spirit-island-gtg-en/"
             ],
             "clicks": 0,
-            "impressions": 9,
+            "impressions": 8,
             "ctr": 0,
-            "averagePosition": 15.333333333333334
+            "averagePosition": 16
           },
           {
             "keys": [
@@ -5456,7 +5274,7 @@
               "https://whogoesfirst.fun/games/squirmish-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 1,
+            "impressions": 4,
             "ctr": 0,
             "averagePosition": 7
           },
@@ -5471,21 +5289,30 @@
           },
           {
             "keys": [
+              "https://whogoesfirst.fun/games/star-wars-rebellion-ffg-en/"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "averagePosition": 9
+          },
+          {
+            "keys": [
               "https://whogoesfirst.fun/games/star-wars-x-wing-ffg-original-en/"
             ],
             "clicks": 0,
-            "impressions": 12,
+            "impressions": 11,
             "ctr": 0,
-            "averagePosition": 10.916666666666666
+            "averagePosition": 11.181818181818182
           },
           {
             "keys": [
               "https://whogoesfirst.fun/games/stars-of-akarios-crowd-ru-base-manual/"
             ],
             "clicks": 0,
-            "impressions": 7,
+            "impressions": 6,
             "ctr": 0,
-            "averagePosition": 6.285714285714286
+            "averagePosition": 6.333333333333333
           },
           {
             "keys": [
@@ -5528,18 +5355,18 @@
               "https://whogoesfirst.fun/games/stonesaga-open-owl-en-rulebook-1-1/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 12
+            "averagePosition": 8
           },
           {
             "keys": [
               "https://whogoesfirst.fun/games/stop-abacus-en/"
             ],
             "clicks": 0,
-            "impressions": 1,
+            "impressions": 4,
             "ctr": 0,
-            "averagePosition": 9
+            "averagePosition": 6
           },
           {
             "keys": [
@@ -5597,15 +5424,6 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/surfosaurus-max-loosey-goosey-en-2023/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 37
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/games/survive-atlantis-stronghold-anniversary-en/"
             ],
             "clicks": 0,
@@ -5618,9 +5436,9 @@
               "https://whogoesfirst.fun/games/sushi-go-2014-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 4,
             "ctr": 0,
-            "averagePosition": 42
+            "averagePosition": 38.5
           },
           {
             "keys": [
@@ -5708,18 +5526,18 @@
               "https://whogoesfirst.fun/games/thats-pretty-clever-schmidt-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 15.666666666666666
+            "averagePosition": 6.5
           },
           {
             "keys": [
               "https://whogoesfirst.fun/games/the-castles-of-burgundy-alea-2019-en/"
             ],
             "clicks": 0,
-            "impressions": 10,
+            "impressions": 9,
             "ctr": 0,
-            "averagePosition": 7.7
+            "averagePosition": 8.11111111111111
           },
           {
             "keys": [
@@ -5798,9 +5616,9 @@
               "https://whogoesfirst.fun/games/the-resistance-avalon-indie-dized-en/"
             ],
             "clicks": 0,
-            "impressions": 12,
+            "impressions": 11,
             "ctr": 0,
-            "averagePosition": 6.083333333333333
+            "averagePosition": 5.7272727272727275
           },
           {
             "keys": [
@@ -5825,18 +5643,18 @@
               "https://whogoesfirst.fun/games/themes/youngest-player/"
             ],
             "clicks": 0,
-            "impressions": 21,
+            "impressions": 19,
             "ctr": 0,
-            "averagePosition": 8.428571428571429
+            "averagePosition": 8.526315789473685
           },
           {
             "keys": [
               "https://whogoesfirst.fun/games/thiefs-market-tmg-2016-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 7.25
+            "averagePosition": 6.666666666666667
           },
           {
             "keys": [
@@ -5852,7 +5670,7 @@
               "https://whogoesfirst.fun/games/through-the-desert-allplay-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 1,
             "ctr": 0,
             "averagePosition": 10
           },
@@ -5879,7 +5697,7 @@
               "https://whogoesfirst.fun/games/ticket-to-ride-2015-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 4,
             "ctr": 0,
             "averagePosition": 7
           },
@@ -5906,9 +5724,9 @@
               "https://whogoesfirst.fun/games/tigris-euphrates-ffg-2014-en/"
             ],
             "clicks": 0,
-            "impressions": 7,
+            "impressions": 6,
             "ctr": 0,
-            "averagePosition": 20
+            "averagePosition": 22
           },
           {
             "keys": [
@@ -5933,9 +5751,9 @@
               "https://whogoesfirst.fun/games/tipperary-lookout-en/"
             ],
             "clicks": 0,
-            "impressions": 9,
+            "impressions": 8,
             "ctr": 0,
-            "averagePosition": 7
+            "averagePosition": 7.125
           },
           {
             "keys": [
@@ -5951,9 +5769,9 @@
               "https://whogoesfirst.fun/games/too-many-monkeys-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 8
+            "averagePosition": 7
           },
           {
             "keys": [
@@ -5969,9 +5787,9 @@
               "https://whogoesfirst.fun/games/toss-your-cookies-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 10
+            "averagePosition": 9.666666666666666
           },
           {
             "keys": [
@@ -6002,15 +5820,6 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/trio-cocktail-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 3
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/games/trismegistus-new-edition-board-dice-en/"
             ],
             "clicks": 0,
@@ -6026,15 +5835,6 @@
             "impressions": 4,
             "ctr": 0,
             "averagePosition": 18.5
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/tucano-helvetiq-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 10
           },
           {
             "keys": [
@@ -6059,9 +5859,9 @@
               "https://whogoesfirst.fun/games/tussie-mussie-button-shy-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 8
+            "averagePosition": 10
           },
           {
             "keys": [
@@ -6104,9 +5904,9 @@
               "https://whogoesfirst.fun/games/unicorn-glitterluck-cloud-crystals-haba-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 6.75
+            "averagePosition": 6.666666666666667
           },
           {
             "keys": [
@@ -6122,9 +5922,9 @@
               "https://whogoesfirst.fun/games/uno-10020-sn70-en/"
             ],
             "clicks": 0,
-            "impressions": 43,
+            "impressions": 37,
             "ctr": 0,
-            "averagePosition": 14.534883720930232
+            "averagePosition": 10.35135135135135
           },
           {
             "keys": [
@@ -6149,9 +5949,9 @@
               "https://whogoesfirst.fun/games/uno-flip-mattel-en/"
             ],
             "clicks": 0,
-            "impressions": 51,
+            "impressions": 43,
             "ctr": 0,
-            "averagePosition": 44.450980392156865
+            "averagePosition": 40.883720930232556
           },
           {
             "keys": [
@@ -6293,9 +6093,9 @@
               "https://whogoesfirst.fun/games/voting-game-player-ten-en/"
             ],
             "clicks": 0,
-            "impressions": 12,
+            "impressions": 8,
             "ctr": 0,
-            "averagePosition": 9.25
+            "averagePosition": 9.875
           },
           {
             "keys": [
@@ -6356,9 +6156,9 @@
               "https://whogoesfirst.fun/games/wingspan-online-en/"
             ],
             "clicks": 0,
-            "impressions": 36,
+            "impressions": 35,
             "ctr": 0,
-            "averagePosition": 8.083333333333332
+            "averagePosition": 8.2
           },
           {
             "keys": [
@@ -6491,9 +6291,9 @@
               "https://whogoesfirst.fun/methods/cards/"
             ],
             "clicks": 0,
-            "impressions": 6,
+            "impressions": 5,
             "ctr": 0,
-            "averagePosition": 32.66666666666667
+            "averagePosition": 38.4
           },
           {
             "keys": [
@@ -6545,27 +6345,18 @@
               "https://whogoesfirst.fun/publishers/plaid-hat-games/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 33.5
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/publishers/rio-grande-games/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 8
+            "averagePosition": 36.333333333333336
           },
           {
             "keys": [
               "https://whogoesfirst.fun/publishers/simplyfun/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 6.333333333333333
+            "averagePosition": 8
           },
           {
             "keys": [
@@ -6581,18 +6372,18 @@
               "https://whogoesfirst.fun/random-team-generator/"
             ],
             "clicks": 0,
-            "impressions": 19,
+            "impressions": 18,
             "ctr": 0,
-            "averagePosition": 39
+            "averagePosition": 40.833333333333336
           },
           {
             "keys": [
               "https://whogoesfirst.fun/rock-paper-scissors/"
             ],
             "clicks": 0,
-            "impressions": 7,
+            "impressions": 6,
             "ctr": 0,
-            "averagePosition": 25.428571428571427
+            "averagePosition": 17
           },
           {
             "keys": [
@@ -6616,19 +6407,9 @@
       },
       "pageQuery": {
         "status": "available",
-        "returnedRowCount": 425,
+        "returnedRowCount": 395,
         "emptyResult": false,
         "data": [
-          {
-            "keys": [
-              "https://whogoesfirst.fun/methods/spinner/",
-              "first player picker"
-            ],
-            "clicks": 1,
-            "impressions": 1,
-            "ctr": 1,
-            "averagePosition": 73
-          },
           {
             "keys": [
               "https://whogoesfirst.fun/",
@@ -6845,9 +6626,9 @@
               "who goes first"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 38.5
+            "averagePosition": 39
           },
           {
             "keys": [
@@ -7082,16 +6863,6 @@
           {
             "keys": [
               "https://whogoesfirst.fun/coin-flip/",
-              "heads of tails"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 96
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/coin-flip/",
               "heads only coin flip"
             ],
             "clicks": 0,
@@ -7118,16 +6889,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 73
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/coin-flip/",
-              "heads or tails flip"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 89
           },
           {
             "keys": [
@@ -7222,16 +6983,6 @@
           {
             "keys": [
               "https://whogoesfirst.fun/dice-roller/",
-              "d6 roller"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 81
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/dice-roller/",
               "dice generator 1 6"
             ],
             "clicks": 0,
@@ -7305,7 +7056,7 @@
               "the curse of muziris"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
             "averagePosition": 5
           },
@@ -7592,22 +7343,12 @@
           {
             "keys": [
               "https://whogoesfirst.fun/games/chess-fide-laws-2023-en/",
-              "who goes first chess"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 43
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/chess-fide-laws-2023-en/",
               "who goes first in chess"
             ],
             "clicks": 0,
-            "impressions": 8,
+            "impressions": 5,
             "ctr": 0,
-            "averagePosition": 19.5
+            "averagePosition": 9.8
           },
           {
             "keys": [
@@ -7615,9 +7356,9 @@
               "who starts first in chess"
             ],
             "clicks": 0,
-            "impressions": 6,
+            "impressions": 5,
             "ctr": 0,
-            "averagePosition": 8.333333333333332
+            "averagePosition": 9
           },
           {
             "keys": [
@@ -7725,9 +7466,9 @@
               "praefectus magnus concordia"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 9
+            "averagePosition": 12
           },
           {
             "keys": [
@@ -7825,7 +7566,7 @@
               "decrypto rules pdf"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
             "averagePosition": 10
           },
@@ -7868,16 +7609,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 33
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/dune-imperium-uprising-dire-wolf-en-2023/",
-              "dune imperium uprising player count"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 10
           },
           {
             "keys": [
@@ -8085,17 +7816,7 @@
               "feed the kitty game rules"
             ],
             "clicks": 0,
-            "impressions": 4,
-            "ctr": 0,
-            "averagePosition": 10.75
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/feed-the-kitty-gamewright-en/",
-              "feed the kitty rules"
-            ],
-            "clicks": 0,
-            "impressions": 1,
+            "impressions": 3,
             "ctr": 0,
             "averagePosition": 11
           },
@@ -8401,16 +8122,6 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/k2-rebel-en/",
-              "k2 board game rules"
-            ],
-            "clicks": 0,
-            "impressions": 2,
-            "ctr": 0,
-            "averagePosition": 8
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/games/kemps-bicycle-en/",
               "kemps card game"
             ],
@@ -8475,9 +8186,9 @@
               "kobold queen games"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 18.2
+            "averagePosition": 19.666666666666668
           },
           {
             "keys": [
@@ -8761,16 +8472,6 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/outfoxed-gamewright-en/",
-              "outfoxed game rules"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 9
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/games/over-under-gamewright-en/",
               "over under board game"
             ],
@@ -8891,16 +8592,6 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/ra-rio-grande-2008-en/",
-              "ra rule"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 8
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/games/rat-a-tat-cat-gamewright-en/",
               "rat a tat cat rules"
             ],
@@ -8918,26 +8609,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 8
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/risk-hasbro-00044-en/",
-              "risk starting armies"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 49
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/risk-hasbro-00044-en/",
-              "risk starting troops"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 67
           },
           {
             "keys": [
@@ -8985,9 +8656,9 @@
               "root who goes first"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 5.666666666666667
+            "averagePosition": 6
           },
           {
             "keys": [
@@ -9035,9 +8706,9 @@
               "who starts in scrabble"
             ],
             "clicks": 0,
-            "impressions": 7,
+            "impressions": 4,
             "ctr": 0,
-            "averagePosition": 9.857142857142858
+            "averagePosition": 9.75
           },
           {
             "keys": [
@@ -9098,26 +8769,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 89
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/slideascope-simplyfun-en/",
-              "slideascope"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 11
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/small-world-of-warcraft-days-of-wonder-en/",
-              "small world of warcraft pdf"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 10
           },
           {
             "keys": [
@@ -9261,16 +8912,6 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/speculation-queen-games-en/",
-              "speculation card game"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 45
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/games/spirit-island-gtg-en/",
               "spirit island rulebook"
             ],
@@ -9381,43 +9022,13 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/stonesaga-open-owl-en-rulebook-1-1/",
-              "stonesaga errata"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 26
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/stonesaga-open-owl-en-rulebook-1-1/",
-              "stonesaga rulebook"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 6
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/surfosaurus-max-loosey-goosey-en-2023/",
-              "surfosaurus max"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 37
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/games/sushi-go-2014-en/",
               "rules for sushi go"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 58
+            "averagePosition": 60
           },
           {
             "keys": [
@@ -9471,16 +9082,6 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/thats-pretty-clever-schmidt-en/",
-              "that's pretty clever rules"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 34
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/games/the-fuzzies-schmidt-2021-de/",
               "the fuzzies game rules"
             ],
@@ -9498,16 +9099,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 6
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/the-resistance-avalon-indie-dized-en/",
-              "the resistance avalon rules"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 10
           },
           {
             "keys": [
@@ -9602,16 +9193,6 @@
           {
             "keys": [
               "https://whogoesfirst.fun/games/tigris-euphrates-ffg-2014-en/",
-              "tigris and euphrates rulebook"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 8
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/tigris-euphrates-ffg-2014-en/",
               "tigris and euphrates rules"
             ],
             "clicks": 0,
@@ -9621,23 +9202,13 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/games/too-many-monkeys-gamewright-en/",
-              "too many monkeys rules"
+              "https://whogoesfirst.fun/games/topp-die-torte-schmidt-de-40659-placement/",
+              "topp die torte"
             ],
             "clicks": 0,
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 9
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/topp-die-torte-schmidt-de-40659-placement/",
-              "topp die torte"
-            ],
-            "clicks": 0,
-            "impressions": 3,
-            "ctr": 0,
-            "averagePosition": 11.333333333333334
           },
           {
             "keys": [
@@ -9725,19 +9296,9 @@
               "finduno.com"
             ],
             "clicks": 0,
-            "impressions": 3,
-            "ctr": 0,
-            "averagePosition": 71.66666666666667
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/uno-10020-sn70-en/",
-              "uno card distribution"
-            ],
-            "clicks": 0,
             "impressions": 1,
             "ctr": 0,
-            "averagePosition": 75
+            "averagePosition": 72
           },
           {
             "keys": [
@@ -9775,9 +9336,9 @@
               "who starts uno"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 7
+            "averagePosition": 8
           },
           {
             "keys": [
@@ -9955,9 +9516,9 @@
               "flip uno rules"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 85
+            "averagePosition": 100
           },
           {
             "keys": [
@@ -9968,16 +9529,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 56
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
-              "how to play uno flip"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 61
           },
           {
             "keys": [
@@ -10042,26 +9593,6 @@
           {
             "keys": [
               "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
-              "uno flip all cards"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 82
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
-              "uno flip card instructions"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 62
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
               "uno flip card rules"
             ],
             "clicks": 0,
@@ -10078,26 +9609,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 64
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
-              "uno flip express rules"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 48
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
-              "uno flip game rules"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 57
           },
           {
             "keys": [
@@ -10135,9 +9646,9 @@
               "uno flip rules"
             ],
             "clicks": 0,
-            "impressions": 8,
+            "impressions": 7,
             "ctr": 0,
-            "averagePosition": 64.75
+            "averagePosition": 64.71428571428572
           },
           {
             "keys": [
@@ -10148,16 +9659,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 63
-          },
-          {
-            "keys": [
-              "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
-              "what are the rules for uno flip"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 64
           },
           {
             "keys": [
@@ -10245,9 +9746,9 @@
               "the voting game rules"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 7.8
+            "averagePosition": 7
           },
           {
             "keys": [
@@ -10425,9 +9926,9 @@
               "plaid hat games"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 33.5
+            "averagePosition": 36.333333333333336
           },
           {
             "keys": [
@@ -10831,16 +10332,6 @@
           },
           {
             "keys": [
-              "https://whogoesfirst.fun/rock-paper-scissors/",
-              "rock paper scissors generator 2 player"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 76
-          },
-          {
-            "keys": [
               "https://whogoesfirst.fun/tools/",
               "who goes first app"
             ],
@@ -10874,12 +10365,12 @@
     },
     "changes": {
       "totals": {
-        "clicks": -27,
-        "impressions": -3017,
-        "clicksPercent": -90,
-        "impressionsPercent": -98.95047556575926,
-        "ctrPercentagePoints": 8.391070842899312,
-        "averagePosition": 2.6238008363397842
+        "clicks": -25,
+        "impressions": -2838,
+        "clicksPercent": -89.28571428571429,
+        "impressionsPercent": -98.88501742160278,
+        "ctrPercentagePoints": 8.39939024390244,
+        "averagePosition": 2.8150696864111495
       },
       "pages": [
         {
@@ -10892,26 +10383,26 @@
               "https://whogoesfirst.fun/"
             ],
             "clicks": 1,
-            "impressions": 15,
-            "ctr": 0.06666666666666667,
-            "averagePosition": 27.866666666666667
+            "impressions": 14,
+            "ctr": 0.07142857142857142,
+            "averagePosition": 30
           },
           "previous": {
             "keys": [
               "https://whogoesfirst.fun/"
             ],
             "clicks": 1,
-            "impressions": 15,
-            "ctr": 0.06666666666666667,
-            "averagePosition": 10.133333333333333
+            "impressions": 18,
+            "ctr": 0.05555555555555555,
+            "averagePosition": 8.61111111111111
           },
           "change": {
             "clicks": 0,
-            "impressions": 0,
+            "impressions": -4,
             "clicksPercent": 0,
-            "impressionsPercent": 0,
-            "ctrPercentagePoints": 0,
-            "averagePosition": 17.733333333333334
+            "impressionsPercent": -22.22222222222222,
+            "ctrPercentagePoints": 1.5873015873015872,
+            "averagePosition": 21.38888888888889
           }
         },
         {
@@ -10925,9 +10416,9 @@
               "https://whogoesfirst.fun/about/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 3
+            "averagePosition": 3.5
           },
           "change": null
         },
@@ -10959,9 +10450,9 @@
               "https://whogoesfirst.fun/choose-who-goes-first/"
             ],
             "clicks": 0,
-            "impressions": 20,
+            "impressions": 15,
             "ctr": 0,
-            "averagePosition": 16.25
+            "averagePosition": 16.53333333333333
           },
           "change": null
         },
@@ -10976,9 +10467,9 @@
               "https://whogoesfirst.fun/coin-flip/"
             ],
             "clicks": 0,
-            "impressions": 53,
+            "impressions": 51,
             "ctr": 0,
-            "averagePosition": 78.37735849056604
+            "averagePosition": 77.82352941176471
           },
           "change": null
         },
@@ -10993,9 +10484,9 @@
               "https://whogoesfirst.fun/dice-roller/"
             ],
             "clicks": 1,
-            "impressions": 16,
-            "ctr": 0.0625,
-            "averagePosition": 38.4375
+            "impressions": 15,
+            "ctr": 0.06666666666666667,
+            "averagePosition": 35.6
           },
           "change": null
         },
@@ -11010,7 +10501,7 @@
               "https://whogoesfirst.fun/embed/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
             "averagePosition": 1
           },
@@ -11061,9 +10552,9 @@
               "https://whogoesfirst.fun/games/"
             ],
             "clicks": 0,
-            "impressions": 12,
+            "impressions": 11,
             "ctr": 0,
-            "averagePosition": 7.083333333333333
+            "averagePosition": 7.2727272727272725
           },
           "change": null
         },
@@ -11239,23 +10730,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/7seas-abacus-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/7seas-abacus-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 3
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/890-anno-domini-gateongames-en/"
           ],
           "presence": "previous_only_returned",
@@ -11285,23 +10759,6 @@
             "impressions": 3,
             "ctr": 0,
             "averagePosition": 6.666666666666667
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/a-column-of-fire-thames-kosmos-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/a-column-of-fire-thames-kosmos-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 4
           },
           "change": null
         },
@@ -11520,9 +10977,9 @@
               "https://whogoesfirst.fun/games/alchemists-cge-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 7.5
+            "averagePosition": 7
           },
           "change": null
         },
@@ -11564,18 +11021,33 @@
           "keys": [
             "https://whogoesfirst.fun/games/alpaca-gateongames-en/"
           ],
-          "presence": "current_only_returned",
+          "presence": "returned_both",
           "current": {
             "keys": [
               "https://whogoesfirst.fun/games/alpaca-gateongames-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 8.2
+            "averagePosition": 7
           },
-          "previous": null,
-          "change": null
+          "previous": {
+            "keys": [
+              "https://whogoesfirst.fun/games/alpaca-gateongames-en/"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "averagePosition": 9
+          },
+          "change": {
+            "clicks": 0,
+            "impressions": -1,
+            "clicksPercent": null,
+            "impressionsPercent": -33.33333333333333,
+            "ctrPercentagePoints": 0,
+            "averagePosition": -2
+          }
         },
         {
           "keys": [
@@ -11605,9 +11077,9 @@
               "https://whogoesfirst.fun/games/alubari-studio-h-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 5
+            "averagePosition": 6
           },
           "change": null
         },
@@ -11622,9 +11094,9 @@
               "https://whogoesfirst.fun/games/anachrony-essential-mindclash-en-2021/"
             ],
             "clicks": 0,
-            "impressions": 7,
+            "impressions": 6,
             "ctr": 0,
-            "averagePosition": 7
+            "averagePosition": 6.666666666666667
           },
           "change": null
         },
@@ -11741,9 +11213,9 @@
               "https://whogoesfirst.fun/games/aqua-garden-uchibacoya-en-rulebook/"
             ],
             "clicks": 0,
-            "impressions": 25,
+            "impressions": 24,
             "ctr": 0,
-            "averagePosition": 6.44
+            "averagePosition": 6.291666666666667
           },
           "change": null
         },
@@ -11761,23 +11233,6 @@
             "impressions": 3,
             "ctr": 0,
             "averagePosition": 7
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/aquatica-arcane-wonders-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/aquatica-arcane-wonders-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 6
           },
           "change": null
         },
@@ -11900,23 +11355,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/arkham-horror-second-edition-ffg-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/arkham-horror-second-edition-ffg-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 10
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/armadillo-amigo-en/"
           ],
           "presence": "previous_only_returned",
@@ -11926,9 +11364,9 @@
               "https://whogoesfirst.fun/games/armadillo-amigo-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 8.25
+            "averagePosition": 8.666666666666668
           },
           "change": null
         },
@@ -12121,23 +11559,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/baerenpark-lookout-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/baerenpark-lookout-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 4
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/bang-dice-game-dv-giochi-en/"
           ],
           "presence": "previous_only_returned",
@@ -12147,9 +11568,9 @@
               "https://whogoesfirst.fun/games/bang-dice-game-dv-giochi-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 7.75
+            "averagePosition": 7
           },
           "change": null
         },
@@ -12198,9 +11619,9 @@
               "https://whogoesfirst.fun/games/barrage-cranio-original-en/"
             ],
             "clicks": 0,
-            "impressions": 15,
+            "impressions": 13,
             "ctr": 0,
-            "averagePosition": 6.6
+            "averagePosition": 6.461538461538462
           },
           "change": null
         },
@@ -12208,8 +11629,16 @@
           "keys": [
             "https://whogoesfirst.fun/games/baseball-highlights-2045-eagle-gryphon-2024-en/"
           ],
-          "presence": "previous_only_returned",
-          "current": null,
+          "presence": "returned_both",
+          "current": {
+            "keys": [
+              "https://whogoesfirst.fun/games/baseball-highlights-2045-eagle-gryphon-2024-en/"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "averagePosition": 10
+          },
           "previous": {
             "keys": [
               "https://whogoesfirst.fun/games/baseball-highlights-2045-eagle-gryphon-2024-en/"
@@ -12219,7 +11648,14 @@
             "ctr": 0,
             "averagePosition": 7
           },
-          "change": null
+          "change": {
+            "clicks": 0,
+            "impressions": -1,
+            "clicksPercent": null,
+            "impressionsPercent": -50,
+            "ctrPercentagePoints": 0,
+            "averagePosition": 3
+          }
         },
         {
           "keys": [
@@ -12529,23 +11965,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/bombay-ystari-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/bombay-ystari-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 1
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/boochie-gamewright-en-2008/"
           ],
           "presence": "previous_only_returned",
@@ -12657,9 +12076,9 @@
               "https://whogoesfirst.fun/games/brass-lancashire-roxley-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 4,
             "ctr": 0,
-            "averagePosition": 30
+            "averagePosition": 35
           },
           "change": null
         },
@@ -12708,9 +12127,9 @@
               "https://whogoesfirst.fun/games/burgle-bros-2-fowers-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 8.333333333333332
+            "averagePosition": 8
           },
           "change": null
         },
@@ -12745,23 +12164,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 11
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/cafe-fatal-zoch-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/cafe-fatal-zoch-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 2
           },
           "change": null
         },
@@ -12946,9 +12348,9 @@
               "https://whogoesfirst.fun/games/carcassonne-2021-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 9.5
+            "averagePosition": 9
           },
           "change": null
         },
@@ -12963,9 +12365,9 @@
               "https://whogoesfirst.fun/games/carcassonne-hunters-gatherers-zman-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 10
+            "averagePosition": 11
           },
           "change": null
         },
@@ -13013,26 +12415,26 @@
               "https://whogoesfirst.fun/games/carnegie-pegasus-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 7.2
+            "averagePosition": 6
           },
           "previous": {
             "keys": [
               "https://whogoesfirst.fun/games/carnegie-pegasus-en/"
             ],
             "clicks": 1,
-            "impressions": 3,
-            "ctr": 0.3333333333333333,
-            "averagePosition": 4
+            "impressions": 6,
+            "ctr": 0.16666666666666666,
+            "averagePosition": 6
           },
           "change": {
             "clicks": -1,
-            "impressions": 2,
+            "impressions": -4,
             "clicksPercent": -100,
-            "impressionsPercent": 66.66666666666666,
-            "ctrPercentagePoints": -33.33333333333333,
-            "averagePosition": 3.2
+            "impressionsPercent": -66.66666666666666,
+            "ctrPercentagePoints": -16.666666666666664,
+            "averagePosition": 0
           }
         },
         {
@@ -13056,18 +12458,33 @@
           "keys": [
             "https://whogoesfirst.fun/games/castell-renegade-en/"
           ],
-          "presence": "current_only_returned",
+          "presence": "returned_both",
           "current": {
             "keys": [
               "https://whogoesfirst.fun/games/castell-renegade-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 5.6
+            "averagePosition": 5
           },
-          "previous": null,
-          "change": null
+          "previous": {
+            "keys": [
+              "https://whogoesfirst.fun/games/castell-renegade-en/"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "averagePosition": 6
+          },
+          "change": {
+            "clicks": 0,
+            "impressions": -1,
+            "clicksPercent": null,
+            "impressionsPercent": -33.33333333333333,
+            "ctrPercentagePoints": 0,
+            "averagePosition": -1
+          }
         },
         {
           "keys": [
@@ -13156,17 +12573,17 @@
               "https://whogoesfirst.fun/games/cat-lady/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 6.666666666666667
+            "averagePosition": 7.5
           },
           "change": {
             "clicks": 0,
-            "impressions": -2,
+            "impressions": -1,
             "clicksPercent": null,
-            "impressionsPercent": -66.66666666666666,
+            "impressionsPercent": -50,
             "ctrPercentagePoints": 0,
-            "averagePosition": -3.666666666666667
+            "averagePosition": -4.5
           }
         },
         {
@@ -13299,9 +12716,9 @@
               "https://whogoesfirst.fun/games/century-golem-eastern-mountains-plan-b-en/"
             ],
             "clicks": 0,
-            "impressions": 13,
+            "impressions": 12,
             "ctr": 0,
-            "averagePosition": 6.538461538461538
+            "averagePosition": 6.25
           },
           "change": null
         },
@@ -13319,23 +12736,6 @@
             "impressions": 16,
             "ctr": 0,
             "averagePosition": 12.9375
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/ceres-artipia-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/ceres-artipia-en/"
-            ],
-            "clicks": 0,
-            "impressions": 3,
-            "ctr": 0,
-            "averagePosition": 4
           },
           "change": null
         },
@@ -13460,17 +12860,17 @@
               "https://whogoesfirst.fun/games/chess-fide-laws-2023-en/"
             ],
             "clicks": 0,
-            "impressions": 21,
+            "impressions": 16,
             "ctr": 0,
-            "averagePosition": 16.476190476190474
+            "averagePosition": 11.9375
           },
           "change": {
             "clicks": 1,
-            "impressions": -20,
+            "impressions": -15,
             "clicksPercent": null,
-            "impressionsPercent": -95.23809523809523,
+            "impressionsPercent": -93.75,
             "ctrPercentagePoints": 100,
-            "averagePosition": 27.523809523809526
+            "averagePosition": 32.0625
           }
         },
         {
@@ -13492,23 +12892,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/chinatown-zman-2014-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/chinatown-zman-2014-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 2
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/chocolate-factory-alley-cat-en/"
           ],
           "presence": "previous_only_returned",
@@ -13518,7 +12901,7 @@
               "https://whogoesfirst.fun/games/chocolate-factory-alley-cat-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
             "averagePosition": 8
           },
@@ -13738,7 +13121,7 @@
               "https://whogoesfirst.fun/games/codenames-2025-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 2,
             "ctr": 0,
             "averagePosition": 4
           },
@@ -13747,17 +13130,17 @@
               "https://whogoesfirst.fun/games/codenames-2025-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 5,
             "ctr": 0,
-            "averagePosition": 8.5
+            "averagePosition": 5.8
           },
           "change": {
             "clicks": 0,
-            "impressions": 3,
+            "impressions": -3,
             "clicksPercent": null,
-            "impressionsPercent": 150,
+            "impressionsPercent": -60,
             "ctrPercentagePoints": 0,
-            "averagePosition": -4.5
+            "averagePosition": -1.7999999999999998
           }
         },
         {
@@ -13771,9 +13154,9 @@
               "https://whogoesfirst.fun/games/codenames-pictures-cge-refreshed-en/"
             ],
             "clicks": 0,
-            "impressions": 15,
+            "impressions": 14,
             "ctr": 0,
-            "averagePosition": 5.333333333333333
+            "averagePosition": 5.428571428571429
           },
           "change": null
         },
@@ -13839,9 +13222,9 @@
               "https://whogoesfirst.fun/games/concordia-rio-grande-en/"
             ],
             "clicks": 0,
-            "impressions": 24,
+            "impressions": 20,
             "ctr": 0,
-            "averagePosition": 7.875
+            "averagePosition": 8.15
           },
           "change": null
         },
@@ -13907,26 +13290,9 @@
               "https://whogoesfirst.fun/games/cosmic-encounter-ffg-2018-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
-            "ctr": 0,
-            "averagePosition": 6
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/coup-indie-game-studios-en-dized/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/coup-indie-game-studios-en-dized/"
-            ],
-            "clicks": 0,
             "impressions": 1,
             "ctr": 0,
-            "averagePosition": 7
+            "averagePosition": 5
           },
           "change": null
         },
@@ -14162,9 +13528,9 @@
               "https://whogoesfirst.fun/games/deception-murder-hong-kong-grey-fox-en/"
             ],
             "clicks": 0,
-            "impressions": 6,
+            "impressions": 5,
             "ctr": 0,
-            "averagePosition": 9.5
+            "averagePosition": 9.2
           },
           "change": null
         },
@@ -14179,9 +13545,9 @@
               "https://whogoesfirst.fun/games/decrypto-scorpion-masque-en/"
             ],
             "clicks": 0,
-            "impressions": 7,
+            "impressions": 6,
             "ctr": 0,
-            "averagePosition": 7.142857142857143
+            "averagePosition": 6.666666666666667
           },
           "change": null
         },
@@ -14189,18 +13555,33 @@
           "keys": [
             "https://whogoesfirst.fun/games/deduckto-gamewright-en/"
           ],
-          "presence": "previous_only_returned",
-          "current": null,
+          "presence": "returned_both",
+          "current": {
+            "keys": [
+              "https://whogoesfirst.fun/games/deduckto-gamewright-en/"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "averagePosition": 1
+          },
           "previous": {
             "keys": [
               "https://whogoesfirst.fun/games/deduckto-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 4,
             "ctr": 0,
-            "averagePosition": 8.2
+            "averagePosition": 8.75
           },
-          "change": null
+          "change": {
+            "clicks": 0,
+            "impressions": -3,
+            "clicksPercent": null,
+            "impressionsPercent": -75,
+            "ctrPercentagePoints": 0,
+            "averagePosition": -7.75
+          }
         },
         {
           "keys": [
@@ -14281,9 +13662,9 @@
               "https://whogoesfirst.fun/games/dice-hospital-alley-cat-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 4,
             "ctr": 0,
-            "averagePosition": 8.4
+            "averagePosition": 8.25
           },
           "change": null
         },
@@ -14315,9 +13696,9 @@
               "https://whogoesfirst.fun/games/dino-garden-uchibacoya-en-rulebook/"
             ],
             "clicks": 0,
-            "impressions": 21,
+            "impressions": 18,
             "ctr": 0,
-            "averagePosition": 3.857142857142857
+            "averagePosition": 3.9444444444444446
           },
           "change": null
         },
@@ -14570,9 +13951,9 @@
               "https://whogoesfirst.fun/games/dreadful-circus-portal-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 5.75
+            "averagePosition": 5
           },
           "change": null
         },
@@ -14621,9 +14002,9 @@
               "https://whogoesfirst.fun/games/dune-imperium-dire-wolf-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 6.666666666666667
+            "averagePosition": 7.5
           },
           "change": null
         },
@@ -14638,9 +14019,9 @@
               "https://whogoesfirst.fun/games/dune-imperium-uprising-dire-wolf-en-2023/"
             ],
             "clicks": 0,
-            "impressions": 20,
+            "impressions": 19,
             "ctr": 0,
-            "averagePosition": 6.15
+            "averagePosition": 5.947368421052632
           },
           "change": null
         },
@@ -14672,9 +14053,9 @@
               "https://whogoesfirst.fun/games/dungeons-and-dragons-yawning-portal-hasbro-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 9.5
+            "averagePosition": 9
           },
           "change": null
         },
@@ -14806,9 +14187,9 @@
               "https://whogoesfirst.fun/games/elephant-s-trunk-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 13.5
+            "averagePosition": 9
           },
           "change": null
         },
@@ -14843,23 +14224,6 @@
             "impressions": 3,
             "ctr": 0,
             "averagePosition": 5.333333333333333
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/emerge-pandasaurus-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/emerge-pandasaurus-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 9
           },
           "change": null
         },
@@ -15010,9 +14374,9 @@
               "https://whogoesfirst.fun/games/feed-the-kitty-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 10.8
+            "averagePosition": 11
           },
           "change": null
         },
@@ -15081,23 +14445,6 @@
             "impressions": 10,
             "ctr": 0,
             "averagePosition": 5.9
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/fischfutter-amigo-en-v1-0-base/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/fischfutter-amigo-en-v1-0-base/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 2
           },
           "change": null
         },
@@ -15222,23 +14569,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/fleet-commander-genesis-capsicum-2016-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/fleet-commander-genesis-capsicum-2016-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 13
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/flinch-winning-moves-2022-en/"
           ],
           "presence": "previous_only_returned",
@@ -15299,9 +14629,9 @@
               "https://whogoesfirst.fun/games/food-chain-magnate-splotter-en/"
             ],
             "clicks": 0,
-            "impressions": 12,
+            "impressions": 11,
             "ctr": 0,
-            "averagePosition": 7.25
+            "averagePosition": 7.090909090909091
           },
           "change": null
         },
@@ -15316,9 +14646,9 @@
               "https://whogoesfirst.fun/games/foodies-cmon-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 7
+            "averagePosition": 6
           },
           "change": null
         },
@@ -15435,9 +14765,9 @@
               "https://whogoesfirst.fun/games/fragments-grrre-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 6.2
+            "averagePosition": 7.5
           },
           "change": null
         },
@@ -15455,23 +14785,6 @@
             "impressions": 5,
             "ctr": 0,
             "averagePosition": 7.8
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/friday-rio-grande-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/friday-rio-grande-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 3
           },
           "change": null
         },
@@ -15679,23 +14992,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/ginkgopolis-pearl-en-2020/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/ginkgopolis-pearl-en-2020/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 9
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/gloomhaven-cephalofair-original-en/"
           ],
           "presence": "previous_only_returned",
@@ -15722,9 +15018,9 @@
               "https://whogoesfirst.fun/games/gloomhaven-jaws-of-the-lion-cephalofair-en/"
             ],
             "clicks": 0,
-            "impressions": 31,
+            "impressions": 28,
             "ctr": 0,
-            "averagePosition": 6.774193548387097
+            "averagePosition": 6.642857142857143
           },
           "change": null
         },
@@ -15739,9 +15035,9 @@
               "https://whogoesfirst.fun/games/gloomhaven-second-edition-cephalofair-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 9.5
+            "averagePosition": 10
           },
           "change": null
         },
@@ -15858,9 +15154,9 @@
               "https://whogoesfirst.fun/games/godfather-corleones-empire-cmon-2017-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 4
+            "averagePosition": 3
           },
           "change": null
         },
@@ -16019,23 +15315,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/harry-potter-hogwarts-battle-usaopoly-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/harry-potter-hogwarts-battle-usaopoly-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 10
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/hats-thundergryph-en/"
           ],
           "presence": "previous_only_returned",
@@ -16079,9 +15358,9 @@
               "https://whogoesfirst.fun/games/heat-pedal-to-the-metal-dow-en/"
             ],
             "clicks": 2,
-            "impressions": 19,
-            "ctr": 0.10526315789473684,
-            "averagePosition": 7.052631578947368
+            "impressions": 18,
+            "ctr": 0.1111111111111111,
+            "averagePosition": 7.111111111111111
           },
           "change": null
         },
@@ -16104,23 +15383,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/helios-hans-im-glueck-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/helios-hans-im-glueck-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 8
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/hellapagos-gigamic-en-2017/"
           ],
           "presence": "previous_only_returned",
@@ -16130,7 +15392,7 @@
               "https://whogoesfirst.fun/games/hellapagos-gigamic-en-2017/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
             "averagePosition": 8
           },
@@ -16232,9 +15494,9 @@
               "https://whogoesfirst.fun/games/hit-list-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 8.333333333333332
+            "averagePosition": 9
           },
           "change": null
         },
@@ -16283,9 +15545,9 @@
               "https://whogoesfirst.fun/games/honga-haba-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 3.5
+            "averagePosition": 3
           },
           "change": null
         },
@@ -16317,9 +15579,9 @@
               "https://whogoesfirst.fun/games/hues-and-cues-the-op-en/"
             ],
             "clicks": 0,
-            "impressions": 20,
+            "impressions": 19,
             "ctr": 0,
-            "averagePosition": 7.35
+            "averagePosition": 7.315789473684211
           },
           "change": null
         },
@@ -16334,9 +15596,9 @@
               "https://whogoesfirst.fun/games/human-punishment-godot-2019-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 8.5
+            "averagePosition": 10
           },
           "change": null
         },
@@ -16554,26 +15816,26 @@
               "https://whogoesfirst.fun/games/inis-matagot-original-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 9.2
+            "averagePosition": 8
           },
           "previous": {
             "keys": [
               "https://whogoesfirst.fun/games/inis-matagot-original-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 8,
             "ctr": 0,
-            "averagePosition": 9.8
+            "averagePosition": 9.875
           },
           "change": {
             "clicks": 0,
-            "impressions": 0,
+            "impressions": -6,
             "clicksPercent": null,
-            "impressionsPercent": 0,
+            "impressionsPercent": -75,
             "ctrPercentagePoints": 0,
-            "averagePosition": -0.6000000000000014
+            "averagePosition": -1.875
           }
         },
         {
@@ -16607,40 +15869,6 @@
             "impressions": 2,
             "ctr": 0,
             "averagePosition": 9
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/isle-of-cats-city-of-games-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/isle-of-cats-city-of-games-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 8
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/istanbul-pegasus-big-box-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/istanbul-pegasus-big-box-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 10
           },
           "change": null
         },
@@ -16774,9 +16002,9 @@
               "https://whogoesfirst.fun/games/k2-rebel-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 8.666666666666668
+            "averagePosition": 10
           },
           "change": null
         },
@@ -17029,9 +16257,9 @@
               "https://whogoesfirst.fun/games/kobold-queen-games-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 18.2
+            "averagePosition": 19.666666666666668
           },
           "change": null
         },
@@ -17301,9 +16529,9 @@
               "https://whogoesfirst.fun/games/magic-the-gathering-wizards-en/"
             ],
             "clicks": 0,
-            "impressions": 18,
+            "impressions": 14,
             "ctr": 0,
-            "averagePosition": 9.833333333333334
+            "averagePosition": 9.928571428571429
           },
           "change": null
         },
@@ -17469,9 +16697,9 @@
               "https://whogoesfirst.fun/games/mausefalle-schmidt-de-compact-51405/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 8
+            "averagePosition": 6
           },
           "change": null
         },
@@ -17503,9 +16731,9 @@
               "https://whogoesfirst.fun/games/meister-makatsu-amigo-en-v1-0/"
             ],
             "clicks": 0,
-            "impressions": 7,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 6.571428571428571
+            "averagePosition": 7.333333333333333
           },
           "change": null
         },
@@ -17523,23 +16751,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 6
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/mice-mystics-plaid-hat-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/mice-mystics-plaid-hat-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 9
           },
           "change": null
         },
@@ -17588,9 +16799,9 @@
               "https://whogoesfirst.fun/games/mlem-space-agency-asmodee-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 6.5
+            "averagePosition": 6.666666666666667
           },
           "change": null
         },
@@ -17783,17 +16994,17 @@
               "https://whogoesfirst.fun/games/nemesis-awaken-realms-en/"
             ],
             "clicks": 0,
-            "impressions": 9,
+            "impressions": 8,
             "ctr": 0,
-            "averagePosition": 6.555555555555555
+            "averagePosition": 6
           },
           "change": {
             "clicks": 0,
-            "impressions": -8,
+            "impressions": -7,
             "clicksPercent": null,
-            "impressionsPercent": -88.88888888888889,
+            "impressionsPercent": -87.5,
             "ctrPercentagePoints": 0,
-            "averagePosition": 4.444444444444445
+            "averagePosition": 5
           }
         },
         {
@@ -17851,18 +17062,33 @@
           "keys": [
             "https://whogoesfirst.fun/games/octopie-gamewright-en/"
           ],
-          "presence": "current_only_returned",
+          "presence": "returned_both",
           "current": {
             "keys": [
               "https://whogoesfirst.fun/games/octopie-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 2,
             "ctr": 0,
             "averagePosition": 3
           },
-          "previous": null,
-          "change": null
+          "previous": {
+            "keys": [
+              "https://whogoesfirst.fun/games/octopie-gamewright-en/"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "averagePosition": 3
+          },
+          "change": {
+            "clicks": 0,
+            "impressions": -1,
+            "clicksPercent": null,
+            "impressionsPercent": -33.33333333333333,
+            "ctrPercentagePoints": 0,
+            "averagePosition": 0
+          }
         },
         {
           "keys": [
@@ -17994,9 +17220,9 @@
               "https://whogoesfirst.fun/games/outfoxed-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 24.666666666666668
+            "averagePosition": 32.5
           },
           "change": null
         },
@@ -18351,9 +17577,9 @@
               "https://whogoesfirst.fun/games/pies-allplay-en/"
             ],
             "clicks": 0,
-            "impressions": 6,
+            "impressions": 5,
             "ctr": 0,
-            "averagePosition": 6.333333333333333
+            "averagePosition": 6
           },
           "change": null
         },
@@ -18419,26 +17645,9 @@
               "https://whogoesfirst.fun/games/pollen-allplay-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 3.3333333333333335
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/pool-sharks-gamewright-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/pool-sharks-gamewright-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 7
+            "averagePosition": 2.5
           },
           "change": null
         },
@@ -18470,9 +17679,9 @@
               "https://whogoesfirst.fun/games/prickly-path-simplyfun-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 10.333333333333334
+            "averagePosition": 10.5
           },
           "change": null
         },
@@ -18657,9 +17866,9 @@
               "https://whogoesfirst.fun/games/ra-rio-grande-2008-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 6.5
+            "averagePosition": 6
           },
           "change": null
         },
@@ -18844,9 +18053,9 @@
               "https://whogoesfirst.fun/games/rising-sun-cmon-en/"
             ],
             "clicks": 1,
-            "impressions": 6,
-            "ctr": 0.16666666666666666,
-            "averagePosition": 11
+            "impressions": 4,
+            "ctr": 0.25,
+            "averagePosition": 4.75
           },
           "change": null
         },
@@ -18861,9 +18070,9 @@
               "https://whogoesfirst.fun/games/risk-hasbro-00044-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 33.5
+            "averagePosition": 9
           },
           "change": null
         },
@@ -19005,23 +18214,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/rook-winning-moves-2021-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/rook-winning-moves-2021-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 9
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/room-25-matagot-en/"
           ],
           "presence": "previous_only_returned",
@@ -19041,33 +18233,18 @@
           "keys": [
             "https://whogoesfirst.fun/games/root-leder-standard-en/"
           ],
-          "presence": "returned_both",
-          "current": {
-            "keys": [
-              "https://whogoesfirst.fun/games/root-leder-standard-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 8
-          },
+          "presence": "previous_only_returned",
+          "current": null,
           "previous": {
             "keys": [
               "https://whogoesfirst.fun/games/root-leder-standard-en/"
             ],
             "clicks": 0,
-            "impressions": 54,
+            "impressions": 53,
             "ctr": 0,
-            "averagePosition": 9.37037037037037
+            "averagePosition": 9.49056603773585
           },
-          "change": {
-            "clicks": 0,
-            "impressions": -53,
-            "clicksPercent": null,
-            "impressionsPercent": -98.14814814814815,
-            "ctrPercentagePoints": 0,
-            "averagePosition": -1.3703703703703702
-          }
+          "change": null
         },
         {
           "keys": [
@@ -19097,9 +18274,9 @@
               "https://whogoesfirst.fun/games/rummikub-original-en/"
             ],
             "clicks": 1,
-            "impressions": 6,
-            "ctr": 0.16666666666666666,
-            "averagePosition": 8.833333333333332
+            "impressions": 4,
+            "ctr": 0.25,
+            "averagePosition": 8.75
           },
           "change": null
         },
@@ -19148,9 +18325,9 @@
               "https://whogoesfirst.fun/games/saboteur-amigo-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 19.75
+            "averagePosition": 24
           },
           "change": null
         },
@@ -19175,7 +18352,7 @@
           "keys": [
             "https://whogoesfirst.fun/games/schnapp-land-fluss-amigo-en-v4-1-family/"
           ],
-          "presence": "returned_both",
+          "presence": "current_only_returned",
           "current": {
             "keys": [
               "https://whogoesfirst.fun/games/schnapp-land-fluss-amigo-en-v4-1-family/"
@@ -19185,23 +18362,8 @@
             "ctr": 1,
             "averagePosition": 20
           },
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/schnapp-land-fluss-amigo-en-v4-1-family/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 10
-          },
-          "change": {
-            "clicks": 1,
-            "impressions": 0,
-            "clicksPercent": null,
-            "impressionsPercent": 0,
-            "ctrPercentagePoints": 100,
-            "averagePosition": 10
-          }
+          "previous": null,
+          "change": null
         },
         {
           "keys": [
@@ -19256,17 +18418,17 @@
               "https://whogoesfirst.fun/games/scrabble-hasbro-2021-en/"
             ],
             "clicks": 0,
-            "impressions": 18,
+            "impressions": 13,
             "ctr": 0,
-            "averagePosition": 10.277777777777779
+            "averagePosition": 10.23076923076923
           },
           "change": {
             "clicks": 0,
-            "impressions": -16,
+            "impressions": -11,
             "clicksPercent": null,
-            "impressionsPercent": -88.88888888888889,
+            "impressionsPercent": -84.61538461538461,
             "ctrPercentagePoints": 0,
-            "averagePosition": -0.27777777777777857
+            "averagePosition": -0.23076923076922995
           }
         },
         {
@@ -19322,23 +18484,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/sea-scroll-renegade-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/sea-scroll-renegade-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 9
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/septima-mindclash-en-20230324/"
           ],
           "presence": "previous_only_returned",
@@ -19348,9 +18493,9 @@
               "https://whogoesfirst.fun/games/septima-mindclash-en-20230324/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 9
+            "averagePosition": 6
           },
           "change": null
         },
@@ -19552,9 +18697,9 @@
               "https://whogoesfirst.fun/games/skunk-bingo-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 7
+            "averagePosition": 3
           },
           "change": null
         },
@@ -19603,9 +18748,9 @@
               "https://whogoesfirst.fun/games/slideascope-simplyfun-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 7
+            "averagePosition": 3
           },
           "change": null
         },
@@ -19623,23 +18768,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 7
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/small-world-of-warcraft-days-of-wonder-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/small-world-of-warcraft-days-of-wonder-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 10
           },
           "change": null
         },
@@ -19674,23 +18802,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 7
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/snack-rabbits-amigo-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/snack-rabbits-amigo-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 8
           },
           "change": null
         },
@@ -19773,9 +18884,9 @@
               "https://whogoesfirst.fun/games/solenia-pearl-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 4
+            "averagePosition": 3
           },
           "change": null
         },
@@ -19783,18 +18894,33 @@
           "keys": [
             "https://whogoesfirst.fun/games/songbirds-homosapiens-en/"
           ],
-          "presence": "current_only_returned",
+          "presence": "returned_both",
           "current": {
             "keys": [
               "https://whogoesfirst.fun/games/songbirds-homosapiens-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 2,
             "ctr": 0,
             "averagePosition": 2
           },
-          "previous": null,
-          "change": null
+          "previous": {
+            "keys": [
+              "https://whogoesfirst.fun/games/songbirds-homosapiens-en/"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "averagePosition": 2
+          },
+          "change": {
+            "clicks": 0,
+            "impressions": -1,
+            "clicksPercent": null,
+            "impressionsPercent": -33.33333333333333,
+            "ctrPercentagePoints": 0,
+            "averagePosition": 0
+          }
         },
         {
           "keys": [
@@ -19892,9 +19018,9 @@
               "https://whogoesfirst.fun/games/space-explorers-spielefaible-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 7.5
+            "averagePosition": 8.333333333333332
           },
           "change": null
         },
@@ -19909,9 +19035,9 @@
               "https://whogoesfirst.fun/games/spades-bicycle-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 51.5
+            "averagePosition": 93
           },
           "change": null
         },
@@ -19929,23 +19055,6 @@
             "impressions": 5,
             "ctr": 0,
             "averagePosition": 7.8
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/speculation-queen-games-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/speculation-queen-games-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 45
           },
           "change": null
         },
@@ -19977,9 +19086,9 @@
               "https://whogoesfirst.fun/games/spirit-island-gtg-en/"
             ],
             "clicks": 0,
-            "impressions": 9,
+            "impressions": 8,
             "ctr": 0,
-            "averagePosition": 15.333333333333334
+            "averagePosition": 16
           },
           "change": null
         },
@@ -20055,33 +19164,18 @@
           "keys": [
             "https://whogoesfirst.fun/games/squirmish-gamewright-en/"
           ],
-          "presence": "returned_both",
-          "current": {
-            "keys": [
-              "https://whogoesfirst.fun/games/squirmish-gamewright-en/"
-            ],
-            "clicks": 0,
-            "impressions": 3,
-            "ctr": 0,
-            "averagePosition": 7
-          },
+          "presence": "previous_only_returned",
+          "current": null,
           "previous": {
             "keys": [
               "https://whogoesfirst.fun/games/squirmish-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 1,
+            "impressions": 4,
             "ctr": 0,
             "averagePosition": 7
           },
-          "change": {
-            "clicks": 0,
-            "impressions": 2,
-            "clicksPercent": null,
-            "impressionsPercent": 200,
-            "ctrPercentagePoints": 0,
-            "averagePosition": 0
-          }
+          "change": null
         },
         {
           "keys": [
@@ -20127,10 +19221,10 @@
             "keys": [
               "https://whogoesfirst.fun/games/star-wars-rebellion-ffg-en/"
             ],
-            "clicks": 1,
-            "impressions": 3,
-            "ctr": 0.3333333333333333,
-            "averagePosition": 6.333333333333333
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "averagePosition": 9
           },
           "change": null
         },
@@ -20153,17 +19247,17 @@
               "https://whogoesfirst.fun/games/star-wars-x-wing-ffg-original-en/"
             ],
             "clicks": 0,
-            "impressions": 12,
+            "impressions": 11,
             "ctr": 0,
-            "averagePosition": 10.916666666666666
+            "averagePosition": 11.181818181818182
           },
           "change": {
             "clicks": 0,
-            "impressions": -8,
+            "impressions": -7,
             "clicksPercent": null,
-            "impressionsPercent": -66.66666666666666,
+            "impressionsPercent": -63.63636363636363,
             "ctrPercentagePoints": 0,
-            "averagePosition": -3.166666666666666
+            "averagePosition": -3.4318181818181817
           }
         },
         {
@@ -20177,9 +19271,9 @@
               "https://whogoesfirst.fun/games/stars-of-akarios-crowd-ru-base-manual/"
             ],
             "clicks": 0,
-            "impressions": 7,
+            "impressions": 6,
             "ctr": 0,
-            "averagePosition": 6.285714285714286
+            "averagePosition": 6.333333333333333
           },
           "change": null
         },
@@ -20262,9 +19356,9 @@
               "https://whogoesfirst.fun/games/stonesaga-open-owl-en-rulebook-1-1/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 12
+            "averagePosition": 8
           },
           "change": null
         },
@@ -20272,33 +19366,18 @@
           "keys": [
             "https://whogoesfirst.fun/games/stop-abacus-en/"
           ],
-          "presence": "returned_both",
-          "current": {
-            "keys": [
-              "https://whogoesfirst.fun/games/stop-abacus-en/"
-            ],
-            "clicks": 0,
-            "impressions": 3,
-            "ctr": 0,
-            "averagePosition": 5
-          },
+          "presence": "previous_only_returned",
+          "current": null,
           "previous": {
             "keys": [
               "https://whogoesfirst.fun/games/stop-abacus-en/"
             ],
             "clicks": 0,
-            "impressions": 1,
+            "impressions": 4,
             "ctr": 0,
-            "averagePosition": 9
+            "averagePosition": 6
           },
-          "change": {
-            "clicks": 0,
-            "impressions": 2,
-            "clicksPercent": null,
-            "impressionsPercent": 200,
-            "ctrPercentagePoints": 0,
-            "averagePosition": -4
-          }
+          "change": null
         },
         {
           "keys": [
@@ -20404,23 +19483,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/surfosaurus-max-loosey-goosey-en-2023/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/surfosaurus-max-loosey-goosey-en-2023/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 37
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/survive-atlantis-stronghold-anniversary-en/"
           ],
           "presence": "previous_only_returned",
@@ -20447,9 +19509,9 @@
               "https://whogoesfirst.fun/games/sushi-go-2014-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 4,
             "ctr": 0,
-            "averagePosition": 42
+            "averagePosition": 38.5
           },
           "change": null
         },
@@ -20634,9 +19696,9 @@
               "https://whogoesfirst.fun/games/thats-pretty-clever-schmidt-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 15.666666666666666
+            "averagePosition": 6.5
           },
           "change": null
         },
@@ -20651,9 +19713,9 @@
               "https://whogoesfirst.fun/games/the-castles-of-burgundy-alea-2019-en/"
             ],
             "clicks": 0,
-            "impressions": 10,
+            "impressions": 9,
             "ctr": 0,
-            "averagePosition": 7.7
+            "averagePosition": 8.11111111111111
           },
           "change": null
         },
@@ -20804,9 +19866,9 @@
               "https://whogoesfirst.fun/games/the-resistance-avalon-indie-dized-en/"
             ],
             "clicks": 0,
-            "impressions": 12,
+            "impressions": 11,
             "ctr": 0,
-            "averagePosition": 6.083333333333333
+            "averagePosition": 5.7272727272727275
           },
           "change": null
         },
@@ -20872,9 +19934,9 @@
               "https://whogoesfirst.fun/games/themes/youngest-player/"
             ],
             "clicks": 0,
-            "impressions": 21,
+            "impressions": 19,
             "ctr": 0,
-            "averagePosition": 8.428571428571429
+            "averagePosition": 8.526315789473685
           },
           "change": null
         },
@@ -20889,9 +19951,9 @@
               "https://whogoesfirst.fun/games/thiefs-market-tmg-2016-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 7.25
+            "averagePosition": 6.666666666666667
           },
           "change": null
         },
@@ -20923,7 +19985,7 @@
               "https://whogoesfirst.fun/games/through-the-desert-allplay-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 1,
             "ctr": 0,
             "averagePosition": 10
           },
@@ -20974,7 +20036,7 @@
               "https://whogoesfirst.fun/games/ticket-to-ride-2015-en/"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 4,
             "ctr": 0,
             "averagePosition": 7
           },
@@ -21025,9 +20087,9 @@
               "https://whogoesfirst.fun/games/tigris-euphrates-ffg-2014-en/"
             ],
             "clicks": 0,
-            "impressions": 7,
+            "impressions": 6,
             "ctr": 0,
-            "averagePosition": 20
+            "averagePosition": 22
           },
           "change": null
         },
@@ -21076,9 +20138,9 @@
               "https://whogoesfirst.fun/games/tipperary-lookout-en/"
             ],
             "clicks": 0,
-            "impressions": 9,
+            "impressions": 8,
             "ctr": 0,
-            "averagePosition": 7
+            "averagePosition": 7.125
           },
           "change": null
         },
@@ -21110,9 +20172,9 @@
               "https://whogoesfirst.fun/games/too-many-monkeys-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 8
+            "averagePosition": 7
           },
           "change": null
         },
@@ -21127,9 +20189,9 @@
               "https://whogoesfirst.fun/games/topp-die-torte-schmidt-de-40659-placement/"
             ],
             "clicks": 1,
-            "impressions": 32,
-            "ctr": 0.03125,
-            "averagePosition": 6.3125
+            "impressions": 26,
+            "ctr": 0.038461538461538464,
+            "averagePosition": 6.076923076923077
           },
           "change": null
         },
@@ -21161,9 +20223,9 @@
               "https://whogoesfirst.fun/games/toss-your-cookies-gamewright-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 10
+            "averagePosition": 9.666666666666666
           },
           "change": null
         },
@@ -21237,23 +20299,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/trio-cocktail-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/trio-cocktail-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 3
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/trismegistus-new-edition-board-dice-en/"
           ],
           "presence": "previous_only_returned",
@@ -21283,23 +20328,6 @@
             "impressions": 4,
             "ctr": 0,
             "averagePosition": 18.5
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/tucano-helvetiq-en/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/tucano-helvetiq-en/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 10
           },
           "change": null
         },
@@ -21348,9 +20376,9 @@
               "https://whogoesfirst.fun/games/tussie-mussie-button-shy-en/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 8
+            "averagePosition": 10
           },
           "change": null
         },
@@ -21433,9 +20461,9 @@
               "https://whogoesfirst.fun/games/unicorn-glitterluck-cloud-crystals-haba-en/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 6.75
+            "averagePosition": 6.666666666666667
           },
           "change": null
         },
@@ -21467,9 +20495,9 @@
               "https://whogoesfirst.fun/games/uno-10020-sn70-en/"
             ],
             "clicks": 0,
-            "impressions": 43,
+            "impressions": 37,
             "ctr": 0,
-            "averagePosition": 14.534883720930232
+            "averagePosition": 10.35135135135135
           },
           "change": null
         },
@@ -21518,9 +20546,9 @@
               "https://whogoesfirst.fun/games/uno-flip-mattel-en/"
             ],
             "clicks": 0,
-            "impressions": 51,
+            "impressions": 43,
             "ctr": 0,
-            "averagePosition": 44.450980392156865
+            "averagePosition": 40.883720930232556
           },
           "change": null
         },
@@ -21705,9 +20733,9 @@
               "https://whogoesfirst.fun/games/vienna-city-collection-queen-games-en/"
             ],
             "clicks": 1,
-            "impressions": 7,
-            "ctr": 0.14285714285714285,
-            "averagePosition": 7.285714285714286
+            "impressions": 6,
+            "ctr": 0.16666666666666666,
+            "averagePosition": 6.666666666666667
           },
           "change": null
         },
@@ -21807,9 +20835,9 @@
               "https://whogoesfirst.fun/games/voting-game-player-ten-en/"
             ],
             "clicks": 0,
-            "impressions": 12,
+            "impressions": 8,
             "ctr": 0,
-            "averagePosition": 9.25
+            "averagePosition": 9.875
           },
           "change": null
         },
@@ -21941,9 +20969,9 @@
               "https://whogoesfirst.fun/games/wingspan-online-en/"
             ],
             "clicks": 0,
-            "impressions": 36,
+            "impressions": 35,
             "ctr": 0,
-            "averagePosition": 8.083333333333332
+            "averagePosition": 8.2
           },
           "change": null
         },
@@ -22213,26 +21241,9 @@
               "https://whogoesfirst.fun/methods/cards/"
             ],
             "clicks": 0,
-            "impressions": 6,
+            "impressions": 5,
             "ctr": 0,
-            "averagePosition": 32.66666666666667
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/methods/spinner/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/methods/spinner/"
-            ],
-            "clicks": 1,
-            "impressions": 1,
-            "ctr": 1,
-            "averagePosition": 73
+            "averagePosition": 38.4
           },
           "change": null
         },
@@ -22332,26 +21343,9 @@
               "https://whogoesfirst.fun/publishers/plaid-hat-games/"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 33.5
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/publishers/rio-grande-games/"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/publishers/rio-grande-games/"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 8
+            "averagePosition": 36.333333333333336
           },
           "change": null
         },
@@ -22366,9 +21360,9 @@
               "https://whogoesfirst.fun/publishers/simplyfun/"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 6.333333333333333
+            "averagePosition": 8
           },
           "change": null
         },
@@ -22417,9 +21411,9 @@
               "https://whogoesfirst.fun/random-team-generator/"
             ],
             "clicks": 0,
-            "impressions": 19,
+            "impressions": 18,
             "ctr": 0,
-            "averagePosition": 39
+            "averagePosition": 40.833333333333336
           },
           "change": null
         },
@@ -22434,9 +21428,9 @@
               "https://whogoesfirst.fun/rock-paper-scissors/"
             ],
             "clicks": 0,
-            "impressions": 7,
+            "impressions": 6,
             "ctr": 0,
-            "averagePosition": 25.428571428571427
+            "averagePosition": 17
           },
           "change": null
         },
@@ -22485,9 +21479,9 @@
               "https://whogoesfirst.fun/ways-to-pick-who-goes-first/"
             ],
             "clicks": 3,
-            "impressions": 77,
-            "ctr": 0.03896103896103896,
-            "averagePosition": 6.896103896103896
+            "impressions": 73,
+            "ctr": 0.0410958904109589,
+            "averagePosition": 6.972602739726027
           },
           "change": null
         }
@@ -22981,9 +21975,9 @@
               "who goes first"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 38.5
+            "averagePosition": 39
           },
           "change": null
         },
@@ -23427,25 +22421,6 @@
         {
           "keys": [
             "https://whogoesfirst.fun/coin-flip/",
-            "heads of tails"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/coin-flip/",
-              "heads of tails"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 96
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/coin-flip/",
             "heads only coin flip"
           ],
           "presence": "previous_only_returned",
@@ -23478,25 +22453,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 73
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/coin-flip/",
-            "heads or tails flip"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/coin-flip/",
-              "heads or tails flip"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 89
           },
           "change": null
         },
@@ -23693,25 +22649,6 @@
         {
           "keys": [
             "https://whogoesfirst.fun/dice-roller/",
-            "d6 roller"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/dice-roller/",
-              "d6 roller"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 81
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/dice-roller/",
             "dice generator 1 6"
           ],
           "presence": "previous_only_returned",
@@ -23855,7 +22792,7 @@
               "the curse of muziris"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
             "averagePosition": 5
           },
@@ -24396,25 +23333,6 @@
         {
           "keys": [
             "https://whogoesfirst.fun/games/chess-fide-laws-2023-en/",
-            "who goes first chess"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/chess-fide-laws-2023-en/",
-              "who goes first chess"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 43
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/chess-fide-laws-2023-en/",
             "who goes first in chess"
           ],
           "presence": "previous_only_returned",
@@ -24425,9 +23343,9 @@
               "who goes first in chess"
             ],
             "clicks": 0,
-            "impressions": 8,
+            "impressions": 5,
             "ctr": 0,
-            "averagePosition": 19.5
+            "averagePosition": 9.8
           },
           "change": null
         },
@@ -24444,9 +23362,9 @@
               "who starts first in chess"
             ],
             "clicks": 0,
-            "impressions": 6,
+            "impressions": 5,
             "ctr": 0,
-            "averagePosition": 8.333333333333332
+            "averagePosition": 9
           },
           "change": null
         },
@@ -24653,9 +23571,9 @@
               "praefectus magnus concordia"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 9
+            "averagePosition": 12
           },
           "change": null
         },
@@ -24843,7 +23761,7 @@
               "decrypto rules pdf"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
             "averagePosition": 10
           },
@@ -24922,25 +23840,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 97
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/dune-imperium-uprising-dire-wolf-en-2023/",
-            "dune imperium uprising player count"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/dune-imperium-uprising-dire-wolf-en-2023/",
-              "dune imperium uprising player count"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 10
           },
           "change": null
         },
@@ -25337,26 +24236,7 @@
               "feed the kitty game rules"
             ],
             "clicks": 0,
-            "impressions": 4,
-            "ctr": 0,
-            "averagePosition": 10.75
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/feed-the-kitty-gamewright-en/",
-            "feed the kitty rules"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/feed-the-kitty-gamewright-en/",
-              "feed the kitty rules"
-            ],
-            "clicks": 0,
-            "impressions": 1,
+            "impressions": 3,
             "ctr": 0,
             "averagePosition": 11
           },
@@ -25934,25 +24814,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/k2-rebel-en/",
-            "k2 board game rules"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/k2-rebel-en/",
-              "k2 board game rules"
-            ],
-            "clicks": 0,
-            "impressions": 2,
-            "ctr": 0,
-            "averagePosition": 8
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/kemps-bicycle-en/",
             "kemps card game"
           ],
@@ -26078,9 +24939,9 @@
               "kobold queen games"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 18.2
+            "averagePosition": 19.666666666666668
           },
           "change": null
         },
@@ -26618,25 +25479,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/outfoxed-gamewright-en/",
-            "outfoxed game rules"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/outfoxed-gamewright-en/",
-              "outfoxed game rules"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 9
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/over-under-gamewright-en/",
             "over under board game"
           ],
@@ -26865,25 +25707,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/ra-rio-grande-2008-en/",
-            "ra rule"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/ra-rio-grande-2008-en/",
-              "ra rule"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 8
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/rat-a-tat-cat-gamewright-en/",
             "rat a tat cat rules"
           ],
@@ -26917,44 +25740,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 8
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/risk-hasbro-00044-en/",
-            "risk starting armies"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/risk-hasbro-00044-en/",
-              "risk starting armies"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 49
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/risk-hasbro-00044-en/",
-            "risk starting troops"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/risk-hasbro-00044-en/",
-              "risk starting troops"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 67
           },
           "change": null
         },
@@ -27047,9 +25832,9 @@
               "root who goes first"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 2,
             "ctr": 0,
-            "averagePosition": 5.666666666666667
+            "averagePosition": 6
           },
           "change": null
         },
@@ -27142,9 +25927,9 @@
               "who starts in scrabble"
             ],
             "clicks": 0,
-            "impressions": 7,
+            "impressions": 4,
             "ctr": 0,
-            "averagePosition": 9.857142857142858
+            "averagePosition": 9.75
           },
           "change": null
         },
@@ -27259,44 +26044,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 89
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/slideascope-simplyfun-en/",
-            "slideascope"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/slideascope-simplyfun-en/",
-              "slideascope"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 11
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/small-world-of-warcraft-days-of-wonder-en/",
-            "small world of warcraft pdf"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/small-world-of-warcraft-days-of-wonder-en/",
-              "small world of warcraft pdf"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 10
           },
           "change": null
         },
@@ -27568,25 +26315,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/speculation-queen-games-en/",
-            "speculation card game"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/speculation-queen-games-en/",
-              "speculation card game"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 45
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/spirit-island-gtg-en/",
             "spirit island rulebook"
           ],
@@ -27796,63 +26524,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/stonesaga-open-owl-en-rulebook-1-1/",
-            "stonesaga errata"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/stonesaga-open-owl-en-rulebook-1-1/",
-              "stonesaga errata"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 26
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/stonesaga-open-owl-en-rulebook-1-1/",
-            "stonesaga rulebook"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/stonesaga-open-owl-en-rulebook-1-1/",
-              "stonesaga rulebook"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 6
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/surfosaurus-max-loosey-goosey-en-2023/",
-            "surfosaurus max"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/surfosaurus-max-loosey-goosey-en-2023/",
-              "surfosaurus max"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 37
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/sushi-go-2014-en/",
             "rules for sushi go"
           ],
@@ -27864,9 +26535,9 @@
               "rules for sushi go"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 58
+            "averagePosition": 60
           },
           "change": null
         },
@@ -27967,25 +26638,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/games/thats-pretty-clever-schmidt-en/",
-            "that's pretty clever rules"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/thats-pretty-clever-schmidt-en/",
-              "that's pretty clever rules"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 34
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/games/the-fuzzies-schmidt-2021-de/",
             "the fuzzies game rules"
           ],
@@ -28019,25 +26671,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 6
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/the-resistance-avalon-indie-dized-en/",
-            "the resistance avalon rules"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/the-resistance-avalon-indie-dized-en/",
-              "the resistance avalon rules"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 10
           },
           "change": null
         },
@@ -28215,25 +26848,6 @@
         {
           "keys": [
             "https://whogoesfirst.fun/games/tigris-euphrates-ffg-2014-en/",
-            "tigris and euphrates rulebook"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/tigris-euphrates-ffg-2014-en/",
-              "tigris and euphrates rulebook"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 8
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/tigris-euphrates-ffg-2014-en/",
             "tigris and euphrates rules"
           ],
           "presence": "previous_only_returned",
@@ -28247,25 +26861,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 17
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/too-many-monkeys-gamewright-en/",
-            "too many monkeys rules"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/too-many-monkeys-gamewright-en/",
-              "too many monkeys rules"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 9
           },
           "change": null
         },
@@ -28301,9 +26896,9 @@
               "topp die torte"
             ],
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 11.333333333333334
+            "averagePosition": 9
           },
           "change": null
         },
@@ -28453,28 +27048,9 @@
               "finduno.com"
             ],
             "clicks": 0,
-            "impressions": 3,
-            "ctr": 0,
-            "averagePosition": 71.66666666666667
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/uno-10020-sn70-en/",
-            "uno card distribution"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/uno-10020-sn70-en/",
-              "uno card distribution"
-            ],
-            "clicks": 0,
             "impressions": 1,
             "ctr": 0,
-            "averagePosition": 75
+            "averagePosition": 72
           },
           "change": null
         },
@@ -28548,9 +27124,9 @@
               "who starts uno"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 7
+            "averagePosition": 8
           },
           "change": null
         },
@@ -28890,9 +27466,9 @@
               "flip uno rules"
             ],
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 85
+            "averagePosition": 100
           },
           "change": null
         },
@@ -28931,25 +27507,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 70
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
-            "how to play uno flip"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
-              "how to play uno flip"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 61
           },
           "change": null
         },
@@ -29051,44 +27608,6 @@
         {
           "keys": [
             "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
-            "uno flip all cards"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
-              "uno flip all cards"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 82
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
-            "uno flip card instructions"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
-              "uno flip card instructions"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 62
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
             "uno flip card rules"
           ],
           "presence": "previous_only_returned",
@@ -29121,44 +27640,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 64
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
-            "uno flip express rules"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
-              "uno flip express rules"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 48
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
-            "uno flip game rules"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
-              "uno flip game rules"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 57
           },
           "change": null
         },
@@ -29232,9 +27713,9 @@
               "uno flip rules"
             ],
             "clicks": 0,
-            "impressions": 8,
+            "impressions": 7,
             "ctr": 0,
-            "averagePosition": 64.75
+            "averagePosition": 64.71428571428572
           },
           "change": null
         },
@@ -29254,25 +27735,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 63
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
-            "what are the rules for uno flip"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/games/uno-flip-mattel-en/",
-              "what are the rules for uno flip"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 64
           },
           "change": null
         },
@@ -29441,9 +27903,9 @@
               "the voting game rules"
             ],
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 1,
             "ctr": 0,
-            "averagePosition": 7.8
+            "averagePosition": 7
           },
           "change": null
         },
@@ -29696,25 +28158,6 @@
         },
         {
           "keys": [
-            "https://whogoesfirst.fun/methods/spinner/",
-            "first player picker"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/methods/spinner/",
-              "first player picker"
-            ],
-            "clicks": 1,
-            "impressions": 1,
-            "ctr": 1,
-            "averagePosition": 73
-          },
-          "change": null
-        },
-        {
-          "keys": [
             "https://whogoesfirst.fun/publishers/bicycle-cards-the-united-states-playing-card-company/",
             "bicycle cards com rules"
           ],
@@ -29802,9 +28245,9 @@
               "plaid hat games"
             ],
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "averagePosition": 33.5
+            "averagePosition": 36.333333333333336
           },
           "change": null
         },
@@ -30565,25 +29008,6 @@
             "impressions": 1,
             "ctr": 0,
             "averagePosition": 71
-          },
-          "change": null
-        },
-        {
-          "keys": [
-            "https://whogoesfirst.fun/rock-paper-scissors/",
-            "rock paper scissors generator 2 player"
-          ],
-          "presence": "previous_only_returned",
-          "current": null,
-          "previous": {
-            "keys": [
-              "https://whogoesfirst.fun/rock-paper-scissors/",
-              "rock paper scissors generator 2 player"
-            ],
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "averagePosition": 76
           },
           "change": null
         },

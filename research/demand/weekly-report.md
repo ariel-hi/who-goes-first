@@ -1,8 +1,8 @@
-# Weekly growth report — 2026-11-28
+# Weekly growth report — 2026-11-29
 
 ## Search (Google, last 7 days of final data vs the 7 before)
 - Clicks: **0** (-100%)
-- Impressions: **1** (-86%)
+- Impressions: **5** (-29%)
 - Published rules: 1339
 
 [Exact sitewide, page and visible page/query comparisons](search-performance.json): available. Missing rows are not zero or proof of new/disappearing rankings.
@@ -29,8 +29,8 @@ The Search Console API does not provide the Sitemaps report's fetch label. Zero 
 
 This checks 9 named URLs in Google's indexed data, not the current live pages or the full site.
 
-## Traffic (GA4, 2026-10-28 through 2026-11-26)
-- Sessions: **937** · Screen/page views: **962** · Users: 938
+## Traffic (GA4, 2026-10-29 through 2026-11-27)
+- Sessions: **958** · Screen/page views: **982** · Users: 960
 - Screen/page views per session: 1.03
 
 The live-hostname measurement guard began on 2026-09-28; known CI contamination from earlier dates is excluded. These are GA4 reported sessions; live tests, bots and analytics choices can affect them, so they do not establish verified human traffic. Reports use explicit dates with two UTC days of lag; GA4 dates follow the property's reporting time zone and recent data may still change.
@@ -38,22 +38,21 @@ The live-hostname measurement guard began on 2026-09-28; known CI contamination 
 
 
 ## Traffic acquisition (GA4)
-- Direct: 914 reported row sessions, 11 engaged row sessions.
-- Organic Search: 23 reported row sessions, 2 engaged row sessions.
-- Organic Social: 1 reported row sessions, 1 engaged row sessions.
+- Direct: 937 reported row sessions, 11 engaged row sessions.
+- Organic Search: 22 reported row sessions, 1 engaged row sessions.
 - Referral: 1 reported row sessions, 0 engaged row sessions.
 
 Top source / medium pairs:
-- \(direct\) / \(none\) (Direct): 914 reported row sessions.
-- bing / organic (Organic Search): 9 reported row sessions.
+- \(direct\) / \(none\) (Direct): 937 reported row sessions.
 - google / organic (Organic Search): 9 reported row sessions.
+- bing / organic (Organic Search): 8 reported row sessions.
 - duckduckgo / organic (Organic Search): 4 reported row sessions.
 - github\.com / referral (Referral): 1 reported row sessions.
 
-Dimension rows sum to 939, which is 2 above the undimensioned 937 sessions. Do not add row counts or interpret them as unique-session shares. Engaged sessions are GA4 sessions lasting over 10 seconds, recording a key event, or showing at least two pages/screens. These are reported sessions, not verified human visitors or revenue.
+Dimension rows sum to 960, which is 2 above the undimensioned 958 sessions. Do not add row counts or interpret them as unique-session shares. Engaged sessions are GA4 sessions lasting over 10 seconds, recording a key event, or showing at least two pages/screens. These are reported sessions, not verified human visitors or revenue.
 
 ## Affiliate link opens (GA4)
-- Amazon link opens: **0** reported events (2026-10-28 through 2026-11-26).
+- Amazon link opens: **0** reported events (2026-10-29 through 2026-11-27).
 
 Measurement began on 2026-09-28; that first day is partial. Analytics choices can suppress events. Opens are not verified purchases, commissions, or revenue.
 
@@ -62,8 +61,8 @@ Official policies checked 2026-09-28; confirm current requirements before an app
 
 | Network | Published minimum | Available observation | Status / unassessed requirements |
 | --- | --- | --- | --- |
-| Journey by Mediavine | 1,000 Tier 1-country sessions within 30 days | 937 total sessions; Tier 1 sessions unknown | Total sessions below the minimum; Tier 1 sessions unknown. Grow, original content, content quality and traffic standards unassessed. |
-| Raptive | 25,000 monthly pageviews within 30 days | 962 GA4 screenPageViews; qualifying-country share unknown | Observed views below the minimum. US/CA/UK/AU/NZ requirement: 50% at 25,000–99,999 website pageviews; 40% at 100,000+. Applicable website-pageview tier unknown. Original content with meaningful human involvement, majority long-form pages, domain age ≥6 months, correct Analytics and ad-compatible site unassessed. |
+| Journey by Mediavine | 1,000 Tier 1-country sessions within 30 days | 958 total sessions; Tier 1 sessions unknown | Total sessions below the minimum; Tier 1 sessions unknown. Grow, original content, content quality and traffic standards unassessed. |
+| Raptive | 25,000 monthly pageviews within 30 days | 982 GA4 screenPageViews; qualifying-country share unknown | Observed views below the minimum. US/CA/UK/AU/NZ requirement: 50% at 25,000–99,999 website pageviews; 40% at 100,000+. Applicable website-pageview tier unknown. Original content with meaningful human involvement, majority long-form pages, domain age ≥6 months, correct Analytics and ad-compatible site unassessed. |
 | Mediavine | $5,000 annual ad revenue | Unknown — annual ad revenue not collected | Unknown. Original content, clean human brand-safe traffic, Google AdSense/AdExchange standing and advertising-compatible reader experience unassessed. |
 
 GA4 screenPageViews combines screen and page views; confirm website pageviews for Raptive. No country report was available. No annual ad-revenue evidence is supplied by this job. Mediavine's 2026 publisher programs use prior-calendar-year ad revenue; monthly traffic is not a substitute.
@@ -88,16 +87,16 @@ Starting-rule searches that match no known game (possible new games):
 - “who goes first” — 0 clicks, 1 impressions
 
 ## Top pages (28 days)
-- / — 1 clicks, 15 impressions
+- / — 1 clicks, 14 impressions
 - /games/chess-fide-laws-2023-en/ — 1 clicks, 1 impressions
 - /games/schnapp-land-fluss-amigo-en-v4-1-family/ — 1 clicks, 1 impressions
-- /games/alpaca-gateongames-en/ — 0 clicks, 5 impressions
-- /games/carnegie-pegasus-en/ — 0 clicks, 5 impressions
-- /games/castell-renegade-en/ — 0 clicks, 5 impressions
-- /games/codenames-2025-en/ — 0 clicks, 5 impressions
-- /games/inis-matagot-original-en/ — 0 clicks, 5 impressions
-- /games/octopie-gamewright-en/ — 0 clicks, 5 impressions
-- /games/songbirds-homosapiens-en/ — 0 clicks, 5 impressions
+- /games/star-wars-x-wing-ffg-original-en/ — 0 clicks, 4 impressions
+- /games/alpaca-gateongames-en/ — 0 clicks, 2 impressions
+- /games/carnegie-pegasus-en/ — 0 clicks, 2 impressions
+- /games/castell-renegade-en/ — 0 clicks, 2 impressions
+- /games/codenames-2025-en/ — 0 clicks, 2 impressions
+- /games/earth-inside-up-en/ — 0 clicks, 2 impressions
+- /games/inis-matagot-original-en/ — 0 clicks, 2 impressions
 
 ## Discovery improvement queue (tools, guides and rules)
-- Watch: /games/codenames-2025-en/ — 5 impressions, 0 clicks, 0.0% CTR, position 4.0. Keep observing; this sample is too small to judge the title or click rate.
+No eligible low-click pages with at least five impressions. Keep collecting evidence.
