@@ -40,6 +40,7 @@ test('scene launch respects the daily cap and does not release scenes early', ()
     '2026-12-04', '2026-12-04',
     '2026-12-05', '2026-12-05', '2026-12-05',
     '2026-12-06', '2026-12-06', '2026-12-06',
+    '2026-12-07', '2026-12-07', '2026-12-07',
   ]);
   expect(queue.slice(0, 118).at(-1)?.date).toBe('2026-10-24');
   expect(queue.slice(0, 148).at(-1)?.date).toBe('2026-10-30');
@@ -173,7 +174,7 @@ test('scene launch respects the daily cap and does not release scenes early', ()
     ['tool-finger-full-order-dec', '2026-12-04'],
     ['tool-three-minute-turn-dec', '2026-12-04'],
   ]);
-  expect(queue.slice(309).map(pin => [pin.id, pin.date])).toEqual([
+  expect(queue.slice(309, 319).map(pin => [pin.id, pin.date])).toEqual([
     ['scene-herbarium-nook-picker', '2026-12-05'],
     ['scene-midnight-tea-salon-score', '2026-12-05'],
     ['scene-acorn-village-teams', '2026-12-05'],
@@ -185,8 +186,15 @@ test('scene launch respects the daily cap and does not release scenes early', ()
     ['tool-team-score-dec', '2026-12-06'],
     ['tool-rps-tie-rematch-dec', '2026-12-06'],
   ]);
-  expect(queue).toHaveLength(319);
-  expect(queue.at(-1)?.date).toBe('2026-12-06');
+  expect(queue.slice(319).map(pin => [pin.id, pin.date])).toEqual([
+    ['scene-citrus-platter-picker', '2026-12-07'],
+    ['scene-sea-glass-windowsill-score', '2026-12-07'],
+    ['scene-canyon-mesa-turn-order', '2026-12-07'],
+    ['tool-scenario-number-dec', '2026-12-07'],
+    ['tool-copy-random-teams-dec', '2026-12-07'],
+  ]);
+  expect(queue).toHaveLength(324);
+  expect(queue.at(-1)?.date).toBe('2026-12-07');
   expect(releasedPins(new Date('2026-10-06T23:59:59Z')).some(pin => pin.art.scene)).toBe(false);
   expect(releasedPins(new Date('2026-11-19T13:06:59Z')).some(pin => pin.id === 'scene-sunflower-boardwalk-picker')).toBe(false);
   expect(releasedPins(new Date('2026-11-19T13:07:00Z')).some(pin => pin.id === 'scene-sunflower-boardwalk-picker')).toBe(true);
