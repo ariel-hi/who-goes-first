@@ -521,4 +521,25 @@ export const sceneCampaigns: { slot?: number; replaces?: string; id: string; pat
     campaign: 'scene_greenhouse_hourglass_timer',
     art: { seed: 'greenhouse-hourglass-timer', scene: 'greenhouse-hourglass', kicker: 'Keep the next turn moving', title: 'Time each turn.', body: 'Set a limit and restart for each player.', cta: 'Try the free turn timer' },
   },
+  {
+    id: 'scene-citrus-platter-picker', path: '/',
+    title: 'Citrus grove game night: draw a fair first player',
+    description: 'Original AI-created citrus-grove tabletop with a supported curved stone path and four painted wooden pawns. Enter every player once and draw a starting player with the free browser picker. Fantasy artwork, not a commercial game.',
+    campaign: 'scene_citrus_platter_picker',
+    art: { seed: 'citrus-platter-picker', scene: 'citrus-platter-path', kicker: 'Every path begins somewhere', title: 'Who starts?', body: 'Give each player one equal chance.', cta: 'Try the free player picker' },
+  },
+  {
+    id: 'scene-sea-glass-windowsill-score', path: '/score-keeper/',
+    title: 'Sea-glass game night: keep score together',
+    description: 'Original AI-created rainlit sea-glass tabletop with blank slate, counters and painted wooden pawns. Add players and update their points with the free browser score keeper; scores stay on this device. Fantasy artwork, not a commercial game.',
+    campaign: 'scene_sea_glass_windowsill_score',
+    art: { seed: 'sea-glass-windowsill-score', scene: 'sea-glass-windowsill', kicker: 'The table stays together', title: 'Keep every score.', body: 'Add players and update points.', cta: 'Try the free score keeper' },
+  },
+  {
+    id: 'scene-canyon-mesa-turn-order', path: '/turn-order-generator/',
+    title: 'Canyon path game night: shuffle the turn order',
+    description: 'Original AI-created miniature canyon mesa with a supported switchback path and four painted wooden pawns. Enter names and shuffle a complete playing order with the free browser tool. Fantasy artwork, not a commercial game.',
+    campaign: 'scene_canyon_mesa_turn_order',
+    art: { seed: 'canyon-mesa-turn-order', scene: 'canyon-mesa-order', kicker: 'A place for every turn', title: 'Set the turn order.', body: 'Shuffle all names into one sequence.', cta: 'Try the turn-order tool' },
+  },
 ];

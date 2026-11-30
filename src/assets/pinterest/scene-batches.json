@@ -1748,6 +1748,87 @@
           "selection": "A tied-throw rematch hook verified against the one-phone rock-paper-scissors page."
         }
       ]
+    },
+    {
+      "id": "scene-led-2026-11-30-a",
+      "preparedAt": "2026-11-30",
+      "baseline": "The 319-item queue released all five November 30 items to the live RSS and had six full future UTC days through December 6. Current authenticated Pinterest impressions, saves and outbound clicks were unavailable; the retained October 11-November 10 reference window had only one to five outbound clicks per Pin with unknown publication ages.",
+      "hypothesis": "Three original scene-led compositions varying the botanical path, cozy tactile tabletop and layered miniature reference themes, with two distinct practical tool hooks, may earn saves and actual outbound visits after public availability. Compare same-window and same-age results; a feed release is not a visit.",
+      "timeCost": "Approximately 50 minutes for generation, source and full-size/phone visual review, copy, queue verification and release work; monetary labor and image-generation charges unavailable.",
+      "status": "reviewed-and-queued",
+      "reviewCheckpoint": "2026-12-15 or at least seven days after each Pin is observed publicly available, whichever is later",
+      "items": [
+        {
+          "queueId": "scene-citrus-platter-picker",
+          "scene": "citrus-platter-path",
+          "background": "src/assets/pinterest/citrus-platter-path.png",
+          "renderedPin": "/pins/q/scene-citrus-platter-picker.png",
+          "renderedSha256": "f8ef1af2bf8de0c788e96fa8477cc14f44b8916a6c8412c08c706d8c6a504bae",
+          "plannedUtcDate": "2026-12-07",
+          "title": "Citrus grove game night: draw a fair first player",
+          "copy": "Give each player one equal chance.",
+          "destination": "https://whogoesfirst.fun/",
+          "campaign": "scene_citrus_platter_picker",
+          "parentReference": "https://www.pinterest.com/pin/1093319247090315130/",
+          "selection": "A circular citrus platter changes the botanical path setting and offers an equal-chance first-player draw."
+        },
+        {
+          "queueId": "scene-sea-glass-windowsill-score",
+          "scene": "sea-glass-windowsill",
+          "background": "src/assets/pinterest/sea-glass-windowsill.png",
+          "renderedPin": "/pins/q/scene-sea-glass-windowsill-score.png",
+          "renderedSha256": "ae7bd88ae8a090d44e0ad77a4a6d81bfdbd55cefd53f6ba91cb5c088faeb81f9",
+          "plannedUtcDate": "2026-12-07",
+          "title": "Sea-glass game night: keep score together",
+          "copy": "Add players and update points.",
+          "destination": "https://whogoesfirst.fun/score-keeper/",
+          "campaign": "scene_sea_glass_windowsill_score",
+          "parentReference": "https://www.pinterest.com/pin/1093319247090315243/",
+          "selection": "Rainlit sea glass and an empty slate vary the cozy tactile composition with a specific score-keeping promise."
+        },
+        {
+          "queueId": "scene-canyon-mesa-turn-order",
+          "scene": "canyon-mesa-order",
+          "background": "src/assets/pinterest/canyon-mesa-order.png",
+          "renderedPin": "/pins/q/scene-canyon-mesa-turn-order.png",
+          "renderedSha256": "d17e52bfffb690f6969231fe8bef44bfba06b4ac26ce3071ae8fd1885d1cfb15",
+          "plannedUtcDate": "2026-12-07",
+          "title": "Canyon path game night: shuffle the turn order",
+          "copy": "Shuffle all names into one sequence.",
+          "destination": "https://whogoesfirst.fun/turn-order-generator/",
+          "campaign": "scene_canyon_mesa_turn_order",
+          "parentReference": "https://www.pinterest.com/pin/1093319247090315350/",
+          "selection": "A supported canyon switchback tests a new layered path world for complete turn order."
+        },
+        {
+          "queueId": "tool-scenario-number-dec",
+          "scene": null,
+          "background": null,
+          "renderedPin": "/pins/q/tool-scenario-number-dec.png",
+          "renderedSha256": "b234f1dd03af5e9808272b2010b2bf58cef5c777f13b45e9723040aa57a844ff",
+          "plannedUtcDate": "2026-12-07",
+          "title": "Choose tonight's game scenario by number",
+          "copy": "Number the options and draw one.",
+          "destination": "https://whogoesfirst.fun/random-number-generator/",
+          "campaign": "tool_scenario_number",
+          "parentReference": null,
+          "selection": "The number tool's documented scenario-choice use offers a distinct decision hook beyond picking a seat."
+        },
+        {
+          "queueId": "tool-copy-random-teams-dec",
+          "scene": null,
+          "background": null,
+          "renderedPin": "/pins/q/tool-copy-random-teams-dec.png",
+          "renderedSha256": "33b9031f34a38e36acb4559e3dab358747e60cce32e347ae57b294ee10cc399b",
+          "plannedUtcDate": "2026-12-07",
+          "title": "Copy your random game-night teams to share",
+          "copy": "Shuffle names and share the result.",
+          "destination": "https://whogoesfirst.fun/random-team-generator/",
+          "campaign": "tool_copy_random_teams",
+          "parentReference": null,
+          "selection": "The reviewed team's Copy teams control supports a concrete after-shuffle sharing need."
+        }
+      ]
     }
   ]
 }
