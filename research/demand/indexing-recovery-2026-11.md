@@ -45,3 +45,9 @@ Everything below runs in `.github/workflows/growth.yml` with no manual step.
 
 What stays out of automation on purpose: Google offers no API to request indexing for ordinary pages (its Indexing API is limited to job postings and livestreams), and turning on ad units involves the AdSense account.
 
+
+## December 1 update: graduation paused by rule
+
+Between November 24 and November 30, Google recrawled 11 of the rule pages we offer and dropped every one of them from its index (43 to 32 indexed sitemap URLs). Only the home page survived a recrawl. The drops started before this month's content changes (131 previously indexed pages fell out between November 10 and 17), so this is the site-wide demotion continuing, not a single change.
+
+Offering more pages while Google drops the ones it has makes the site look larger and thinner. Weekly graduation now runs only while Google indexes at least half of the rule pages offered 14 or more days ago (`graduationGate` in src/lib/indexing-policy.ts). On December 1 that share is 26 of 148 (18%), so graduation is paused. The search-health check also alerts when indexed sitemap URLs fall 20% below their best count of the last two weeks.

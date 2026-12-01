@@ -28,7 +28,27 @@ export const graduationPolicy = {
   minimumDepth: 80,
   /** Hard ceiling on indexable rule pages; the build audit fails above it. */
   maxIndexedRules: 400,
+  /** Graduation pauses while Google indexes fewer than this share of the rule pages already offered. */
+  minimumIndexedShare: 0.5,
+  /** Pages offered more recently than this are left out of that share; Google has not had time to decide. */
+  settleDays: 14,
+  /** The share is only trusted once Google has inspected this many settled offered pages. */
+  minimumInspected: 20,
 } as const;
+
+type Coverage = Record<string, { verdict?: string }>;
+/**
+ * Offering more pages only helps while Google keeps the ones it already has. Returns whether
+ * graduation may add pages this week, from research/demand/indexing-coverage.json.
+ */
+export function graduationGate(rules: readonly IndexedRule[], coverage: Coverage, today: string) {
+  const cutoff = new Date(new Date(`${today}T00:00:00Z`).getTime() - graduationPolicy.settleDays * 86_400_000).toISOString().slice(0, 10);
+  const settled = rules.filter(rule => rule.addedAt <= cutoff).map(rule => coverage[`/games/${rule.slug}/`]).filter(page => page?.verdict);
+  const indexed = settled.filter(page => page!.verdict === 'PASS').length;
+  const share = settled.length ? indexed / settled.length : 0;
+  const open = settled.length < graduationPolicy.minimumInspected || share >= graduationPolicy.minimumIndexedShare;
+  return { open, indexed, inspected: settled.length, share };
+}
 
 /** Home page, standalone tools and the portable-rule collection. The collection is noindex only when empty. */
 export const corePaths = ['/', '/coin-flip/', '/random-number-generator/', '/ways-to-pick-who-goes-first/', '/choose-who-goes-first/', '/card-draw/', '/finger-chooser/', '/dice-roller/', '/random-team-generator/', '/tools/'] as const;

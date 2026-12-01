@@ -3,13 +3,16 @@ type Window = { window: { start: string; end: string }; totals?: { status: strin
 export type Performance = { status: string; generatedAt: string; sevenDay?: { current: Window; previous: Window } };
 type Observation = { verdict?: string; coverageState?: string; checkedAt?: string; lastAttemptedAt?: string };
 export type Coverage = { updatedAt: string; pages: Record<string, Observation> };
-export type HealthState = { checkedAt: string; coreIndexed: Record<string, boolean>; weekly: { end: string; impressions: number; clicks: number }[] };
+export type HealthState = { checkedAt: string; coreIndexed: Record<string, boolean>; weekly: { end: string; impressions: number; clicks: number }[]; indexedHistory?: { date: string; indexed: number }[] };
 
 const day = 24 * 60 * 60 * 1000;
 /** Ignore impression swings below this weekly base; tiny numbers are noise. */
 export const minimumImpressionBase = 30;
 /** Alert when a week's impressions fall by at least this share of the previous week's. */
 export const impressionDropShare = 0.5;
+/** Alert when indexed sitemap URLs fall this far below their best count of the last two weeks. */
+export const indexedDropShare = 0.2;
+export const minimumIndexedBase = 10;
 
 export function evaluateSearchHealth(input: { now: Date; performance?: Performance; coverage?: Coverage; previous?: HealthState; corePaths: string[]; indexedRules: number }) {
   const { now, performance, coverage, previous, corePaths, indexedRules } = input;
@@ -51,10 +54,15 @@ export function evaluateSearchHealth(input: { now: Date; performance?: Performan
   if (coverage && coverage.pages['/']?.verdict && coverage.pages['/']!.verdict !== 'PASS' && !alerts.some(alert => alert.startsWith('/ was'))) alerts.push('The home page is not indexed.');
 
   // 4. Indexing progress across the sitemap.
+  let indexedHistory = [...(previous?.indexedHistory ?? [])];
   if (coverage) {
     const recent = Object.values(coverage.pages).filter(page => page.verdict && age(page.checkedAt) <= 7);
     const pass = recent.filter(page => page.verdict === 'PASS').length;
     notes.push(`Indexed in Google's latest inspections (last 7 days): ${pass} of ${recent.length} inspected sitemap URLs.`);
+    const today = now.toISOString().slice(0, 10);
+    indexedHistory = [...indexedHistory.filter(entry => entry.date !== today), { date: today, indexed: pass }].filter(entry => age(`${entry.date}T00:00:00Z`) <= 60);
+    const best = Math.max(...indexedHistory.filter(entry => age(`${entry.date}T00:00:00Z`) <= 14).map(entry => entry.indexed));
+    if (best >= minimumIndexedBase && pass <= best * (1 - indexedDropShare)) alerts.push(`Google is dropping pages we offer: ${pass} sitemap URLs indexed, down from ${best} in the last two weeks. Weekly graduation pauses on its own while fewer than half of the offered rule pages are indexed.`);
   }
   notes.push(`Rule pages offered for indexing: ${indexedRules}.`);
   if (waiting.length) notes.push(`Core pages Google has not indexed yet (it recrawls on its own): ${waiting.join(', ')}.`);
@@ -68,6 +76,6 @@ ${alerts.length ? alerts.map(alert => `- ${alert}`).join('\n') : '- None.'}
 ## Status
 ${notes.map(note => `- ${note}`).join('\n')}
 ${trend}`;
-  const state: HealthState = { checkedAt: now.toISOString(), coreIndexed, weekly: history };
+  const state: HealthState = { checkedAt: now.toISOString(), coreIndexed, weekly: history, indexedHistory };
   return { alerts, report, state };
 }

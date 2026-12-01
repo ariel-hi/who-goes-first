@@ -8,9 +8,9 @@
  *
  * Usage: npx tsx scripts/indexing-graduate.ts [--dry-run]
  */
-import { appendFileSync, readFileSync, writeFileSync } from 'node:fs';
+import { appendFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { getCatalog } from '../src/lib/content/catalog';
-import { graduationCandidates, graduationPolicy, ruleDepth, type IndexedRule } from '../src/lib/indexing-policy';
+import { graduationCandidates, graduationGate, graduationPolicy, ruleDepth, type IndexedRule } from '../src/lib/indexing-policy';
 
 const file = 'src/lib/indexed-rules.json';
 const dryRun = process.argv.includes('--dry-run');
@@ -24,9 +24,12 @@ const removed = data.rules.filter(rule => !published.has(rule.slug));
 data.rules = data.rules.filter(rule => published.has(rule.slug));
 for (const rule of removed) indexed.delete(rule.slug);
 
-const room = Math.max(0, Math.min(graduationPolicy.weeklyLimit, graduationPolicy.maxIndexedRules - data.rules.length));
-const candidates = graduationCandidates(catalog, indexed);
 const today = new Date().toISOString().slice(0, 10);
+const coveragePath = 'research/demand/indexing-coverage.json';
+const coverage = existsSync(coveragePath) ? (JSON.parse(readFileSync(coveragePath, 'utf8')) as { pages: Record<string, { verdict?: string }> }).pages : {};
+const gate = graduationGate(data.rules, coverage, today);
+const room = gate.open ? Math.max(0, Math.min(graduationPolicy.weeklyLimit, graduationPolicy.maxIndexedRules - data.rules.length)) : 0;
+const candidates = graduationCandidates(catalog, indexed);
 const added = candidates.slice(0, room).map(rule => ({ slug: rule.slug, addedAt: today, reason: `depth ${ruleDepth(rule)} words` }));
 data.rules.push(...added);
 
@@ -34,7 +37,8 @@ const lines = [
   `# Indexing graduation ${today}`,
   '',
   `- Indexable rule pages: ${data.rules.length} (ceiling ${graduationPolicy.maxIndexedRules}).`,
-  `- Added this run: ${added.length}${added.length ? '' : room ? ' (no remaining page passes the depth check)' : ' (ceiling reached)'}.`,
+  `- Google indexes ${gate.indexed} of ${gate.inspected} offered rule pages it has inspected (offered at least ${graduationPolicy.settleDays} days ago); graduation needs ${Math.round(graduationPolicy.minimumIndexedShare * 100)}%.`,
+  `- Added this run: ${added.length}${added.length ? '' : !gate.open ? ' (paused: Google is not keeping enough of the pages already offered)' : room ? ' (no remaining page passes the depth check)' : ' (ceiling reached)'}.`,
   `- Still eligible after this run: ${Math.max(0, candidates.length - added.length)}.`,
   ...(removed.length ? [`- Removed ${removed.length} entries whose rule page no longer exists: ${removed.map(rule => rule.slug).join(', ')}.`] : []),
   ...added.map(rule => `  - /games/${rule.slug}/ (${rule.reason})`),

@@ -47,4 +47,13 @@ describe('search health', () => {
     const again = evaluateSearchHealth({ ...base, previous: first.state, performance: performance(100, 90), coverage: coverage({ '/': pass }) });
     expect(again.state.weekly).toEqual([{ end: '2026-11-19', impressions: 100, clicks: 1 }]);
   });
+
+  test('alerts when indexed sitemap URLs fall well below the recent best', () => {
+    const pages = (n: number) => Object.fromEntries([['/', pass], ...Array.from({ length: 40 }, (_, i) => [`/games/g${i}/`, i < n ? pass : excluded])]);
+    const previous = { checkedAt: recent, coreIndexed: { '/': true }, weekly: [], indexedHistory: [{ date: '2026-11-16', indexed: 41 }] };
+    const dropped = evaluateSearchHealth({ ...base, performance: performance(100, 90), coverage: coverage(pages(30)), previous });
+    expect(dropped.alerts.join()).toMatch(/31 sitemap URLs indexed, down from 41/);
+    expect(dropped.state.indexedHistory?.at(-1)).toEqual({ date: '2026-11-23', indexed: 31 });
+    expect(evaluateSearchHealth({ ...base, performance: performance(100, 90), coverage: coverage(pages(36)), previous }).alerts).toEqual([]);
+  });
 });

@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'vitest';
 import { getCatalog } from '../../src/lib/content/catalog';
-import { graduationCandidates, graduationPolicy, indexedRuleEntries, indexedRuleSlugs, isRuleIndexed, publisherHubsIndexed, ruleDepth } from '../../src/lib/indexing-policy';
+import { graduationCandidates, graduationGate, graduationPolicy, indexedRuleEntries, indexedRuleSlugs, isRuleIndexed, publisherHubsIndexed, ruleDepth } from '../../src/lib/indexing-policy';
 import { sitemapEntries } from '../../src/lib/sitemap';
 
 describe('indexing policy', () => {
@@ -47,5 +47,13 @@ describe('graduation', () => {
       rule('kept-edition', 'Kept', min + 80),
     ];
     expect(graduationCandidates(catalog, new Set(['kept'])).map(candidate => candidate.slug)).toEqual(['deep-2', 'other']);
+  });
+
+  test('graduation pauses while Google drops offered pages', () => {
+    const rules = Array.from({ length: 30 }, (_, i) => ({ slug: `g${i}`, addedAt: i < 25 ? '2026-11-01' : '2026-11-29', reason: 'test' }));
+    const coverage = (passing: number) => Object.fromEntries(rules.map((rule, i) => [`/games/${rule.slug}/`, { verdict: i < passing ? 'PASS' : 'NEUTRAL' }]));
+    expect(graduationGate(rules, coverage(5), '2026-12-07')).toMatchObject({ open: false, indexed: 5, inspected: 25 });
+    expect(graduationGate(rules, coverage(13), '2026-12-07')).toMatchObject({ open: true, indexed: 13, inspected: 25 });
+    expect(graduationGate(rules.slice(0, 10), coverage(0), '2026-12-07').open).toBe(true);
   });
 });
