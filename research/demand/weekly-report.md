@@ -1,8 +1,8 @@
-# Weekly growth report — 2026-11-30
+# Weekly growth report — 2026-12-01
 
 ## Search (Google, last 7 days of final data vs the 7 before)
 - Clicks: **0** (-100%)
-- Impressions: **9** (+80%)
+- Impressions: **13** (+225%)
 - Published rules: 1339
 
 [Exact sitewide, page and visible page/query comparisons](search-performance.json): available. Missing rows are not zero or proof of new/disappearing rankings.
@@ -17,7 +17,7 @@
 - Submitted sitemap: https://whogoesfirst.fun/sitemap.xml · submitted 2026-09-29T00:18:27.605Z · no download recorded · not processed yet; fetch outcome unconfirmed
 
 The Search Console API does not provide the Sitemaps report's fetch label. Zero errors without a download timestamp does not establish a successful read; check the Sitemaps UI for fetch errors.
-- /: PASS; Submitted and indexed; last crawl 2026-11-30T01:05:38Z; fetch SUCCESSFUL.
+- /: PASS; Submitted and indexed; last crawl 2026-11-30T10:56:04Z; fetch SUCCESSFUL.
 - /games/: NEUTRAL; Crawled - currently not indexed; last crawl 2026-10-04T03:44:27Z; fetch SUCCESSFUL.
 - /board-games/: NEUTRAL; Crawled - currently not indexed; last crawl 2026-10-14T13:43:44Z; fetch SUCCESSFUL.
 - /games/catan-2020-en/: NEUTRAL; Crawled - currently not indexed; last crawl 2026-10-17T18:25:35Z; fetch SUCCESSFUL.
@@ -29,8 +29,8 @@ The Search Console API does not provide the Sitemaps report's fetch label. Zero 
 
 This checks 9 named URLs in Google's indexed data, not the current live pages or the full site.
 
-## Traffic (GA4, 2026-10-30 through 2026-11-28)
-- Sessions: **976** · Screen/page views: **999** · Users: 977
+## Traffic (GA4, 2026-10-31 through 2026-11-29)
+- Sessions: **993** · Screen/page views: **1,016** · Users: 994
 - Screen/page views per session: 1.02
 
 The live-hostname measurement guard began on 2026-09-28; known CI contamination from earlier dates is excluded. These are GA4 reported sessions; live tests, bots and analytics choices can affect them, so they do not establish verified human traffic. Reports use explicit dates with two UTC days of lag; GA4 dates follow the property's reporting time zone and recent data may still change.
@@ -38,21 +38,21 @@ The live-hostname measurement guard began on 2026-09-28; known CI contamination 
 
 
 ## Traffic acquisition (GA4)
-- Direct: 954 reported row sessions, 11 engaged row sessions.
+- Direct: 972 reported row sessions, 11 engaged row sessions.
 - Organic Search: 22 reported row sessions, 1 engaged row sessions.
 - Referral: 1 reported row sessions, 0 engaged row sessions.
 
 Top source / medium pairs:
-- \(direct\) / \(none\) (Direct): 954 reported row sessions.
+- \(direct\) / \(none\) (Direct): 972 reported row sessions.
 - google / organic (Organic Search): 9 reported row sessions.
 - bing / organic (Organic Search): 8 reported row sessions.
 - duckduckgo / organic (Organic Search): 4 reported row sessions.
 - ecosia\.org / organic (Organic Search): 1 reported row sessions.
 
-Dimension rows sum to 977, which is 1 above the undimensioned 976 sessions. Do not add row counts or interpret them as unique-session shares. Engaged sessions are GA4 sessions lasting over 10 seconds, recording a key event, or showing at least two pages/screens. These are reported sessions, not verified human visitors or revenue.
+Dimension rows sum to 995, which is 2 above the undimensioned 993 sessions. Do not add row counts or interpret them as unique-session shares. Engaged sessions are GA4 sessions lasting over 10 seconds, recording a key event, or showing at least two pages/screens. These are reported sessions, not verified human visitors or revenue.
 
 ## Affiliate link opens (GA4)
-- Amazon link opens: **0** reported events (2026-10-30 through 2026-11-28).
+- Amazon link opens: **0** reported events (2026-10-31 through 2026-11-29).
 
 Measurement began on 2026-09-28; that first day is partial. Analytics choices can suppress events. Opens are not verified purchases, commissions, or revenue.
 
@@ -61,8 +61,8 @@ Official policies checked 2026-09-28; confirm current requirements before an app
 
 | Network | Published minimum | Available observation | Status / unassessed requirements |
 | --- | --- | --- | --- |
-| Journey by Mediavine | 1,000 Tier 1-country sessions within 30 days | 976 total sessions; Tier 1 sessions unknown | Total sessions below the minimum; Tier 1 sessions unknown. Grow, original content, content quality and traffic standards unassessed. |
-| Raptive | 25,000 monthly pageviews within 30 days | 999 GA4 screenPageViews; qualifying-country share unknown | Observed views below the minimum. US/CA/UK/AU/NZ requirement: 50% at 25,000–99,999 website pageviews; 40% at 100,000+. Applicable website-pageview tier unknown. Original content with meaningful human involvement, majority long-form pages, domain age ≥6 months, correct Analytics and ad-compatible site unassessed. |
+| Journey by Mediavine | 1,000 Tier 1-country sessions within 30 days | 993 total sessions; Tier 1 sessions unknown | Total sessions below the minimum; Tier 1 sessions unknown. Grow, original content, content quality and traffic standards unassessed. |
+| Raptive | 25,000 monthly pageviews within 30 days | 1,016 GA4 screenPageViews; qualifying-country share unknown | Observed views below the minimum. US/CA/UK/AU/NZ requirement: 50% at 25,000–99,999 website pageviews; 40% at 100,000+. Applicable website-pageview tier unknown. Original content with meaningful human involvement, majority long-form pages, domain age ≥6 months, correct Analytics and ad-compatible site unassessed. |
 | Mediavine | $5,000 annual ad revenue | Unknown — annual ad revenue not collected | Unknown. Original content, clean human brand-safe traffic, Google AdSense/AdExchange standing and advertising-compatible reader experience unassessed. |
 
 GA4 screenPageViews combines screen and page views; confirm website pageviews for Raptive. No country report was available. No annual ad-revenue evidence is supplied by this job. Mediavine's 2026 publisher programs use prior-calendar-year ad revenue; monthly traffic is not a substitute.
@@ -74,20 +74,21 @@ Sources: [Mediavine and Journey requirements](https://www.mediavine.com/mediavin
 No starting-rule searches for games without a sourced rule yet.
 
 Starting-rule searches that match no known game (possible new games):
+- “goes first” — 2
 - “first player” — 1
-- “goes first” — 1
 - “ways to decide who goes first” — 1
 - “who goes first” — 1
 
 
 ## Top queries (28 days)
+- “goes first” — 0 clicks, 2 impressions
 - “first player” — 0 clicks, 1 impressions
-- “goes first” — 0 clicks, 1 impressions
 - “ways to decide who goes first” — 0 clicks, 1 impressions
 - “who goes first” — 0 clicks, 1 impressions
+- “whogoesfirst” — 0 clicks, 1 impressions
 
 ## Top pages (28 days)
-- / — 1 clicks, 15 impressions
+- / — 1 clicks, 18 impressions
 - /games/chess-fide-laws-2023-en/ — 1 clicks, 1 impressions
 - /games/schnapp-land-fluss-amigo-en-v4-1-family/ — 1 clicks, 1 impressions
 - /games/star-wars-x-wing-ffg-original-en/ — 0 clicks, 3 impressions
