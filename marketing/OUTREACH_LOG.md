@@ -26,8 +26,24 @@ Sent from edamame.makers@gmail.com, signed "Ariel, Who Goes First?". Each batch'
 
 Form only or sales only, so skipped: Bicycle, Fantasy Flight, Hasbro, Mattel, Pegasus Spiele, AEG, Thames & Kosmos.
 
+## Batch 2: 2026-12-02 (8 sent, 11:08–11:17 PT)
+Sent by the `publisher-outreach` scheduled task under the 2026-11-30 controls. Example links are indexed game pages only; publishers with none got the "Every game, searchable" line. Details in `outreach-batch-2.json`.
+
+| Publisher | To | Address source | Rules | Status |
+|---|---|---|---|---|
+| Schmidt Spiele | info@schmidtspiele.de | schmidtspiele.de/impressum.html | 14 | sent |
+| AMIGO | info@amigo-spiele.de | amigo-spiele.de site footer | 8 | sent |
+| dV Giochi | info@dvgames.com | dvgiochi.com/contatti/ (Servizio clienti) | 10 | sent |
+| Board & Dice | contact@boardanddice.com | boardanddice.com/about/contact-us/ | 8 | sent |
+| Renegade Game Studios | customerservice@renegadegames.com | renegadegamestudios.com/customer-service | 8 | sent |
+| Helvetiq | info@helvetiq.ch | helvetiq.com/pages/contact | 7 | sent |
+| Looney Labs | thelab@looneylabs.com | looneylabs.com/contact-us | 7 | sent |
+| dlp games | info@dlp-games.de | dlp-games.de site footer | 5 | sent |
+
+Form only, skipped on 2026-12-02: Space Cowboys and Libellud (Asmodee forms), Lookout Games (contact form; only a webmaster address), Deep Print Games (contact form). Rio Grande, Queen and ThunderGryph were already logged as form only. Days of Wonder, Z-Man, HABA and Ravensburger block automated checks (403), so their contacts are still unverified.
+
 ## Candidate queue (largest first; verify each address before sending)
-Rio Grande Games, Blue Orange, Days of Wonder, HABA, Ravensburger, Schmidt Spiele, Eagle-Gryphon, Lookout, dV Giochi, Queen Games, Space Cowboys, ThunderGryph, IELLO, ABACUSSPIELE, then the rest of `PUBLISHER_OUTREACH.md`.
+Z-Man Games, Days of Wonder, HABA, Ravensburger (check contact pages in the browser; likely Asmodee/web forms), Zoch (service@simba-dickie.com shown on zoch-verlag.com; its rules are split over three hubs), R&R Games, Gigamic, CMON, Portal Games, Matagot, Mindclash, then the rest of `PUBLISHER_OUTREACH.md`. ABACUSSPIELE, Eagle-Gryphon, IELLO and Blue Orange stay with the reviewed media drafts, outside this routine.
 
 ## Replies and results
 - 2026-10-01 Allplay: automatic acknowledgement only.
@@ -53,5 +69,7 @@ Verified media candidates: ABACUSSPIELE, Eagle-Gryphon, IELLO and Blue Orange US
 - 2026-10-15 Claude scheduled `publisher-outreach` run: **reply check not done (third run in a row)**. Gmail `/mail/u/0/` in Chrome is signed in as hirschberg.ariel@gmail.com, not edamame.makers@gmail.com, so the run stopped as instructed. Replies and bounces since Oct 6 remain unchecked. **No batch 2 sent:** the paused controls are unchanged and Ariel's Oct 2 decision is still pending.
 
 - 2026-10-16 Claude scheduled `publisher-outreach` run: **reply check not done (fourth run in a row)**. Gmail `/mail/u/0/` in Chrome is still hirschberg.ariel@gmail.com, not edamame.makers@gmail.com, so the run stopped as instructed. Replies and bounces since Oct 6 remain unchecked. **No batch 2 sent:** the paused controls are unchanged and Ariel's Oct 2 decision is still pending.
+
+- 2026-12-02 Claude scheduled `publisher-outreach` run (edamame.makers@gmail.com confirmed in the Gmail title; searched all folders for the subject, bounce terms and the eight Batch 1 domains): no human reply, correction, stop request or publisher bounce from Batch 1. Allplay's sent thread and auto-acknowledgement have aged out of Trash. The only bounce is still the unrelated CopySprig one. Controls allowed a batch, so **Batch 2 was sent** (table above).
 
 - 2026-10-04: Bluesky holiday post https://bsky.app/profile/whogoesfirst.fun/post/3mwkexx3uws2q
