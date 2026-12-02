@@ -1980,6 +1980,59 @@
           "selection": "Distinct practical hook verified against the named destination page; used as a minority companion to original scenes."
         }
       ]
+    },
+    {
+      "id": "scene-led-2026-12-02-a",
+      "preparedAt": "2026-12-02",
+      "baseline": "November 30 authenticated reference Pin Stats, October 31-November 30 last-30-days: botanical 451 impressions, 0 saves, 0 outbound clicks; cozy 307, 1, 0; layered world about 2.84k, 13, 1. Pin ages unknown, too few outbound clicks to rank conversion. Current authenticated Pinterest Stats and Top Pins unavailable. Queue has seven full future UTC days through December 9 before this batch. Dec 2 finalized Search Console week: 13 impressions, 0 clicks; GA4 organic row: 22 consented sessions, 1 engaged.",
+      "hypothesis": "Three original scene compositions with specific score, fair starter and number-draw promises may earn saves and actual outbound clicks after public availability, while adding a reviewed future feed day. Compare matching reporting windows and publication ages before declaring a winner.",
+      "timeCost": "Approximately 45 minutes to generate, review source and rendered artwork at full and phone size, check copy/destinations, and verify queue; monetary cost unavailable.",
+      "status": "reviewed-and-queued",
+      "reviewCheckpoint": "2026-12-18 or at least seven days after each Pin is observed publicly available, whichever is later",
+      "items": [
+        {
+          "queueId": "scene-woodcut-studio-score",
+          "scene": "woodcut-studio",
+          "background": "src/assets/pinterest/woodcut-studio.png",
+          "renderedPin": "/pins/q/scene-woodcut-studio-score.png",
+          "renderedSha256": "6423fef435cdf3e7f30f385776f03ceffa6bebc34557c89c793c9df2f729360c",
+          "plannedUtcDate": "2026-12-10",
+          "title": "Woodcut studio game night: keep score as you play",
+          "copy": "Add players and update points.",
+          "destination": "https://whogoesfirst.fun/score-keeper/",
+          "campaign": "scene_woodcut_studio_score",
+          "parentReference": "https://www.pinterest.com/pin/1093319247090315243/",
+          "selection": "Original tactile tabletop composition tests a direct score-keeping promise against the cozy reference."
+        },
+        {
+          "queueId": "scene-winter-birdhouse-picker",
+          "scene": "winter-birdhouse",
+          "background": "src/assets/pinterest/winter-birdhouse.png",
+          "renderedPin": "/pins/q/scene-winter-birdhouse-picker.png",
+          "renderedSha256": "d03cde7c41be2abdfc8e88d25f9acf5286c29cb65c7ed84132125beeafb24c40",
+          "plannedUtcDate": "2026-12-10",
+          "title": "Winter birdhouse path: pick a fair first player",
+          "copy": "Give every player one equal chance.",
+          "destination": "https://whogoesfirst.fun/",
+          "campaign": "scene_winter_birdhouse_picker",
+          "parentReference": "https://www.pinterest.com/pin/1093319247090315350/",
+          "selection": "Winter miniature village changes the layered path setting and pairs it with the fair starter tool."
+        },
+        {
+          "queueId": "scene-ceramic-tidepool-number",
+          "scene": "ceramic-tidepool",
+          "background": "src/assets/pinterest/ceramic-tidepool.png",
+          "renderedPin": "/pins/q/scene-ceramic-tidepool-number.png",
+          "renderedSha256": "6bf661e0d4a617f554895b69d328090707f7ac967a76bd4b6843736554c5fb62",
+          "plannedUtcDate": "2026-12-10",
+          "title": "Ceramic tide pool path: draw a random number",
+          "copy": "Set a range and draw one result.",
+          "destination": "https://whogoesfirst.fun/random-number-generator/",
+          "campaign": "scene_ceramic_tidepool_number",
+          "parentReference": null,
+          "selection": "A glazed path and tide-pool composition tests a fresh visual setting with a concrete number-draw promise."
+        }
+      ]
     }
   ]
 }

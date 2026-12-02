@@ -584,4 +584,25 @@ export const sceneCampaigns: { slot?: number; replaces?: string; id: string; pat
     campaign: 'scene_bookshop_turn_order',
     art: { seed: 'bookshop-turn-order', scene: 'bookshop-path', kicker: 'A place for every turn', title: 'Set the\nplaying order.', body: 'Shuffle all names into one sequence.', cta: 'Try the turn-order tool' },
   },
+  {
+    id: 'scene-woodcut-studio-score', path: '/score-keeper/',
+    title: 'Woodcut studio game night: keep score as you play',
+    description: 'Original AI-created woodcut studio tabletop with a blank sheet, coherent brayer, carved abstract blocks and four wooden pawns. Add players and update points in the free browser score keeper. Fantasy artwork, not a commercial game.',
+    campaign: 'scene_woodcut_studio_score',
+    art: { seed: 'woodcut-studio-score', scene: 'woodcut-studio', kicker: 'Every point has a place', title: 'Keep score\nas you play.', body: 'Add players and update points.', cta: 'Try the free score keeper' },
+  },
+  {
+    id: 'scene-winter-birdhouse-picker', path: '/',
+    title: 'Winter birdhouse path: pick a fair first player',
+    description: 'Original AI-created winter birdhouse miniature village with a continuous gravel route and painted wooden pawns. Enter each player once and draw a fair starter with the free browser picker. Fantasy artwork, not a commercial game.',
+    campaign: 'scene_winter_birdhouse_picker',
+    art: { seed: 'winter-birdhouse-picker', scene: 'winter-birdhouse', kicker: 'A fair start for the table', title: 'Who starts\nthis game?', body: 'Give every player one equal chance.', cta: 'Try the free player picker' },
+  },
+  {
+    id: 'scene-ceramic-tidepool-number', path: '/random-number-generator/',
+    title: 'Ceramic tide pool path: draw a random number',
+    description: 'Original AI-created ceramic tide pool mosaic with a continuous glazed path and four wooden pawns. Set a whole-number range and draw one random result with the free browser tool. Fantasy artwork, not a commercial game.',
+    campaign: 'scene_ceramic_tidepool_number',
+    art: { seed: 'ceramic-tidepool-number', scene: 'ceramic-tidepool', kicker: 'One draw for the table', title: 'Draw a\nrandom number.', body: 'Set a range and draw one result.', cta: 'Try the number generator' },
+  },
 ];
