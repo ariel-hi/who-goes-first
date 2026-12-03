@@ -605,4 +605,32 @@ export const sceneCampaigns: { slot?: number; replaces?: string; id: string; pat
     campaign: 'scene_ceramic_tidepool_number',
     art: { seed: 'ceramic-tidepool-number', scene: 'ceramic-tidepool', kicker: 'One draw for the table', title: 'Draw a\nrandom number.', body: 'Set a range and draw one result.', cta: 'Try the number generator' },
   },
+  {
+    id: 'scene-copper-lantern-order', path: '/turn-order-generator/',
+    title: 'Copper lantern lane: shuffle the turn order',
+    description: 'Original AI-created miniature copper lantern lane with a continuous supported stone path and four painted wooden pawns. Enter every name and shuffle one complete playing order with the free browser tool. Fantasy artwork, not a commercial game.',
+    campaign: 'scene_copper_lantern_order',
+    art: { seed: 'copper-lantern-order', scene: 'copper-lantern-corridor', kicker: 'A place for every turn', title: 'Shuffle the\nturn order.', body: 'Put every player in one fair sequence.', cta: 'Try the turn-order tool' },
+  },
+  {
+    id: 'scene-woven-breakfast-score', path: '/score-keeper/',
+    title: 'Woven breakfast table: keep score together',
+    description: 'Original AI-created cozy tabletop with a woven placemat, blank sheet, counters and four painted wooden pawns. Add players and update their points with the free browser score keeper. Fantasy artwork, not a commercial game.',
+    campaign: 'scene_woven_breakfast_score',
+    art: { seed: 'woven-breakfast-score', scene: 'woven-breakfast', kicker: 'For the next game night', title: 'Keep score\ntogether.', body: 'Add players and update points.', cta: 'Try the free score keeper' },
+  },
+  {
+    id: 'scene-cork-archipelago-teams', path: '/random-team-generator/',
+    title: 'Cork island bridge: make balanced random teams',
+    description: 'Original AI-created cork island miniature with a supported wooden bridge and two pairs of painted pawns. Enter names and shuffle into balanced random teams with the free browser tool. Fantasy artwork, not a commercial game.',
+    campaign: 'scene_cork_archipelago_teams',
+    art: { seed: 'cork-archipelago-teams', scene: 'cork-archipelago', kicker: 'Bring both sides together', title: 'Shuffle into\nteams.', body: 'Split your group at random.', cta: 'Try the free team maker' },
+  },
+  {
+    id: 'scene-pebble-terrarium-picker', path: '/',
+    title: 'Pebble terrarium path: pick who starts',
+    description: 'Original AI-created tabletop pebble garden with one continuous stone path and four painted wooden pawns. Enter every player once and choose one starter at random with the free browser picker. Fantasy artwork, not a commercial game.',
+    campaign: 'scene_pebble_terrarium_picker',
+    art: { seed: 'pebble-terrarium-picker', scene: 'pebble-terrarium', kicker: 'A fresh start for the table', title: 'Who starts\nthis round?', body: 'Give each player one equal chance.', cta: 'Try the free player picker' },
+  },
 ];
