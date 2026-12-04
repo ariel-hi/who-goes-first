@@ -1,10 +1,10 @@
 {
   "status": "available",
-  "periodStart": "2026-11-02",
-  "periodEnd": "2026-12-01",
+  "periodStart": "2026-11-03",
+  "periodEnd": "2026-12-02",
   "source": "Google Analytics 4 Data API (sessionDefaultChannelGroup; sessionSourceMedium; sessions; engagedSessions)",
-  "totalSessions": 1014,
-  "rowSessions": 1016,
+  "totalSessions": 1040,
+  "rowSessions": 1042,
   "rowTotalDifference": 2,
   "subjectToThresholding": false,
   "dataLossFromOtherRow": false,
@@ -13,8 +13,8 @@
   "channels": [
     {
       "name": "Direct",
-      "sessions": 992,
-      "engagedSessions": 12
+      "sessions": 1018,
+      "engagedSessions": 14
     },
     {
       "name": "Organic Search",
@@ -31,8 +31,8 @@
     {
       "name": "(direct) / (none)",
       "channel": "Direct",
-      "sessions": 992,
-      "engagedSessions": 12
+      "sessions": 1018,
+      "engagedSessions": 14
     },
     {
       "name": "bing / organic",
@@ -59,11 +59,11 @@
       "engagedSessions": 0
     },
     {
-      "name": "github.com / referral",
+      "name": "go.bsky.app / referral",
       "channel": "Referral",
       "sessions": 1,
       "engagedSessions": 0
     }
   ],
-  "generatedAt": "2026-12-03T07:01:54.576Z"
+  "generatedAt": "2026-12-04T17:02:05.258Z"
 }
