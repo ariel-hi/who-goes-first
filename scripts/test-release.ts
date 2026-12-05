@@ -115,7 +115,9 @@ assert.match(growthAnswer, /height:250px/);
 assert.match(growthAnswer, /data-ads="on"/);
 assert.match(growthAnswer, /\/og\/synthetic-fixture\.png/);
 assert.match(growthAnswer, /href="\/publishers\/test-fixture\/"/);
-assert.match(growthAnswer, /rel="sponsored nofollow noopener"/);
+// Rule-page game-buy boxes are intentionally disabled during search recovery,
+// even when the fixture provides an Amazon tag.
+assert.doesNotMatch(growthAnswer, /rel="sponsored nofollow noopener"|amazon\.com\/s\?/);
 assert.match(growthAnswer, /Support the site/);
 assert.match(growthAnswer, /Privacy choices/);
 assert.doesNotMatch(growthAnswer.match(/<p class="rule-answer">([^]*?)<\/p>/)![1]!, /<a\b/);
