@@ -51,3 +51,20 @@ What stays out of automation on purpose: Google offers no API to request indexin
 Between November 24 and November 30, Google recrawled 11 of the rule pages we offer and dropped every one of them from its index (43 to 32 indexed sitemap URLs). Only the home page survived a recrawl. The drops started before this month's content changes (131 previously indexed pages fell out between November 10 and 17), so this is the site-wide demotion continuing, not a single change.
 
 Offering more pages while Google drops the ones it has makes the site look larger and thinner. Weekly graduation now runs only while Google indexes at least half of the rule pages offered 14 or more days ago (`graduationGate` in src/lib/indexing-policy.ts). On December 1 that share is 26 of 148 (18%), so graduation is paused. The search-health check also alerts when indexed sitemap URLs fall 20% below their best count of the last two weeks.
+
+## December 5 diagnosis: why pruning has not worked
+
+Measured on December 5 (live pages, Search Console inspections, the content catalog):
+
+- **Google keeps dropping pages regardless of length.** Of the 178 rule pages offered, 23 are indexed and 135 are "Crawled - currently not indexed". Longer pages fare no better: 16 of 93 pages with 120–199 words are indexed, 3 of 40 with 200–299, 3 of 29 with 300+. That points to a site-wide judgement, not page-by-page thinness.
+- **The site is still mostly thin template pages.** The build has 1,551 pages; 224 may be indexed. The other ~1,330 (1,160 rule pages, 103 publisher hubs, chooser pages) are live, linked from every page and crawled. Across all 1,339 rule pages the median has 34 words of game-specific content and 90% have under 77; only 125 reach 80 words. Google has said its systems can keep judging a site by its old low-value pages.
+- **Every rule page carried an Amazon box.** It recorded zero affiliate clicks from November 3 to December 2. An affiliate block on a thin page is what Google's spam policies call thin affiliation.
+- **The pages answer one fact that Google already answers.** Results for "who goes first in Sorry" are full how-to-play pages (gamerules.com, officialgamerules.org, ultraboardgames.com) plus an AI summary. A 34-word answer page has little to add there.
+
+Done on December 5: the Amazon box is off on rule and chooser pages (`gameBuyLinksEnabled` in src/lib/affiliate.ts).
+
+Proposed next step (needs Ariel's decision, because it removes URLs): consolidate instead of hiding.
+1. Keep individual pages only for games with real depth (about 125 with 80+ game-specific words) plus the tool pages.
+2. Replace the other ~1,200 rule pages and the 103 publisher hubs with a small number of genuinely useful lookup pages (for example a searchable "who goes first" table per game family: card games, party games, kids' games, strategy games), each answering hundreds of games on one page.
+3. 301-redirect every removed rule URL to the lookup page that now holds its answer, anchored to the game, so Pinterest pins, embeds, shares and backlinks keep working.
+4. Make the kept pages substantially better than a one-line answer: setup order, common table disputes, variants, what changes between editions.

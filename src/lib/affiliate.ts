@@ -7,6 +7,10 @@ export function amazonSearchUrl(gameName: string, tag: string): string {
   url.searchParams.set('tag', tag);
   return url.href;
 }
+// Off during the search recovery: an affiliate box on every thin rule page is a
+// pattern Google's spam policies call thin affiliation, and the box earned no
+// clicks in November 2026. Turn back on only once rule pages are indexed again.
+export const gameBuyLinksEnabled = false;
 export const amazonDisclosure = 'As an Amazon Associate, Who Goes First? earns from qualifying purchases.';
 export const amazonTrademarkNotice = 'Amazon and its logo are trademarks of Amazon.com, Inc. or its affiliates.';
 

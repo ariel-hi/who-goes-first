@@ -5,14 +5,14 @@ import BuyGame from './BuyGame.astro';
 import { ruleHeading } from '../lib/rule-copy';
 import type { PublicRule } from '../lib/content/schema';
 import { siteSettings } from '../lib/site';
-import { amazonSearchUrl } from '../lib/affiliate';
+import { amazonSearchUrl, gameBuyLinksEnabled } from '../lib/affiliate';
 import { citedPdfPages, isPdfSource, pdfPageHref } from '../lib/source-pages';
 import { coverThumbnailPath } from '../lib/content/cover-thumbnail';
 import '../styles/rule-page.css';
 interface Props { rule: PublicRule; related?: PublicRule[]; similar?: PublicRule[]; similarHub?: { slug: string; about: string }; publisherHub?: { slug: string; name: string; count: number }; preview?: boolean }
 const { rule, related = [], similar = [], similarHub, publisherHub, preview = false } = Astro.props;
 const { contact, amazonTag } = siteSettings();
-const buyLink = !preview && amazonTag && rule.purchaseSuggestionApplicable !== false ? amazonSearchUrl(rule.gameName, amazonTag) : '';
+const buyLink = gameBuyLinksEnabled && !preview && amazonTag && rule.purchaseSuggestionApplicable !== false ? amazonSearchUrl(rule.gameName, amazonTag) : '';
 const firstSource = rule.sources[0]!;
 const firstPage = firstSource.pdfPagesOneBased[0];
 const sourceIsPdf = isPdfSource(firstSource.url, firstSource.pdfPagesOneBased);
