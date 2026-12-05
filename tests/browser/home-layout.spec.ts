@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
+import { ruleHref } from './rule-urls';
 
 test('social icons keep accessible labels and share clean public links', async ({ page }) => {
   await page.goto('/?private=names#private-result');
@@ -85,7 +86,7 @@ test('home pairs the picker with rules on desktop and preserves the mobile stack
   await expect(page.locator('[data-random-rule]')).toHaveCount(0);
   const search = page.getByRole('searchbox', { name: /Search .* starting rules/ });
   await search.fill('catan');
-  await expect(page.locator('.rule-lookup-results a').first()).toHaveAttribute('href', '/games/catan-2020-en/');
+  await expect(page.locator('.rule-lookup-results a').first()).toHaveAttribute('href', ruleHref('catan-2020-en'));
   await expect(page.locator('.rule-lookup-answer').first()).not.toBeEmpty();
   await search.fill('qqqzzzz');
   await expect(page.locator('[data-lookup-status]')).toContainText('No checked rule matches');

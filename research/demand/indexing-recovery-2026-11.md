@@ -68,3 +68,13 @@ Proposed next step (needs Ariel's decision, because it removes URLs): consolidat
 2. Replace the other ~1,200 rule pages and the 103 publisher hubs with a small number of genuinely useful lookup pages (for example a searchable "who goes first" table per game family: card games, party games, kids' games, strategy games), each answering hundreds of games on one page.
 3. 301-redirect every removed rule URL to the lookup page that now holds its answer, anchored to the game, so Pinterest pins, embeds, shares and backlinks keep working.
 4. Make the kept pages substantially better than a one-line answer: setup order, common table disputes, variants, what changes between editions.
+
+## December 5: consolidation done (Ariel approved)
+
+- **143 rules keep their own page** (`src/lib/indexed-rules.json`): all 23 Google already indexed, plus the deepest edition of each game with 80+ game-specific words. Every page in the build may now be indexed except chooser and browse pages.
+- **The other ~1,196 rules are answered on 27 alphabetical lookup pages**, `/games/letter/<letter>/`. Each entry has the answer, any official tie-break and the cited source, with `id=<slug>` so links land on the game.
+- **Removed rule URLs get a 301 to their entry** (for example `/games/sorry-hasbro-00390-en/` → `/games/letter/s/#sorry-hasbro-00390-en`). Cloudflare's `_redirects` caps static rules at 2,000, and legacy board-game redirects already use about 1,440. So the redirect is a Pages Function (`functions/games/[[path]].js`) that reads `/rule-redirects.json`, which is generated with the build.
+- **The 103 publisher hubs are gone.** `/publishers/*` redirects to `/games/`.
+- **Pinterest pins, Bluesky posts and embeds keep their old `/games/<slug>/` links.** The redirect sends readers to the right entry.
+- **The build dropped from 1,551 pages to 278**, and the sitemap now lists 219 URLs.
+- **What to watch:** the Search Console Pages report, as the removed URLs move to "Page with redirect" and the lookup pages are crawled. Also watch the indexed share of the 143 kept pages; the daily search-health alert tracks drops. The graduation gate (50% of offered pages indexed) still decides when more rules get their own page.

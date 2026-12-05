@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import type { RuleIndexEntry } from '../../src/lib/rule-index';
+import { ruleArticle, ruleHref } from './rule-urls';
 
 // Exact reviewed cohort. Rule IDs and public slugs intentionally differ.
 const sourced = [
@@ -41,7 +42,7 @@ for (const width of [320, 1280]) {
       await expect(results).toHaveAttribute('data-id', game.identityId);
       await expect(results).toHaveAttribute('data-has-rule', 'true');
       await expect(results.getByRole('link')).toHaveCount(1);
-      await expect(results.getByRole('link')).toHaveAttribute('href', `/games/${game.slug}/`);
+      await expect(results.getByRole('link')).toHaveAttribute('href', ruleHref(game.slug));
       await expect(results.getByRole('link')).toContainText(game.name);
       await expect(results.locator('summary')).toHaveCount(0);
       await results.getByRole('link').click();
@@ -91,7 +92,7 @@ for (const width of [320, 1280]) {
     for (const game of sourced) {
       await search.fill(game.name);
       await expect(links).toHaveCount(1);
-      await expect(links).toHaveAttribute('href', `/games/${game.slug}/`);
+      await expect(links).toHaveAttribute('href', ruleHref(game.slug));
       await expect(links).toContainText(game.answer);
       expect(index.find(rule => rule.s === game.slug)).toMatchObject({ n: game.name, r: game.answer, p: false });
       expect(index.some(rule => rule.s === game.ruleId)).toBe(false);
@@ -114,7 +115,7 @@ for (const width of [320, 1280]) {
     for (const game of sourced) {
       await librarySearch.fill(game.name);
       await expect(libraryLinks).toHaveCount(1);
-      await expect(libraryLinks).toHaveAttribute('href', `/games/${game.slug}/`);
+      await expect(libraryLinks).toHaveAttribute('href', ruleHref(game.slug));
     }
     await librarySearch.fill(pending.name);
     await expect(library.locator('[data-count]')).toHaveText('0 rules found');
@@ -126,7 +127,7 @@ for (const width of [320, 1280]) {
   test(`two English articles preserve pages 6 and 9, generic tie guidance, sharing and metadata at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 844 });
     for (const game of sourced) {
-      await page.goto(`/games/${game.slug}/`);
+      await page.goto(ruleArticle(game.slug));
       const article = page.locator('.game-article');
       await expect(article.getByRole('heading', { level: 1 })).toHaveText(`Who goes first in ${game.name}?`);
       await expect(page.locator('.game-article .rule-edition')).toHaveText('Zoch English rules in multilingual booklet');

@@ -8,7 +8,7 @@ export function directorySearchEntries(games: readonly BoardGame[]) {
       name: game.name,
       id: game.routeKey,
       ruleCount: game.rules.length,
-      ...(game.rules.length === 1 ? { slug: game.rules[0]!.slug } : {}),
+      ...(game.rules.length === 1 ? { slug: game.rules[0]!.slug, href: boardGameHref(game) } : {}),
       ...(terms.length ? { terms } : {}),
       ...(game.origin === 'publisher' ? {
         ...(game.rules.length ? { href: boardGameHref(game) } : {}),

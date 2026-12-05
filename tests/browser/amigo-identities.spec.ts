@@ -1,5 +1,6 @@
 import { test, expect, type Locator, type Page } from '@playwright/test';
 import { getBrowseShelves } from '../../src/lib/content/board-game-browse';
+import { hasRulePage, ruleArticle, ruleHref } from './rule-urls';
 
 // Exact approved English files. Native identity search terms are projected by
 // the search indexes; they do not change these records' approved aliases.
@@ -136,7 +137,7 @@ async function expectReviewedRow(row: Locator, game: Reviewed) {
   await expect(link).toHaveCount(1);
   await expect(link).toContainText(game.name);
   await expect(link).toContainText('Starting rule available');
-  await expect(link).toHaveAttribute('href', `/games/${game.slug}/`);
+  await expect(link).toHaveAttribute('href', ruleHref(game.slug));
 }
 
 async function expectArticle(page: Page, game: Reviewed) {
@@ -216,7 +217,7 @@ for (const width of [320, 1280]) {
     try {
       const page = await context.newPage();
       for (const game of reviewed) {
-        await page.goto(`${baseURL}/games/${game.slug}/`);
+        await page.goto(hasRulePage(game.slug) ? `${baseURL}/games/${game.slug}/` : ruleArticle(game.slug));
         await expectArticle(page, game);
         await page.screenshot({ path: testInfo.outputPath(`${game.slug}-article.png`), fullPage: true });
       }
@@ -236,7 +237,7 @@ for (const width of [320, 1280]) {
       await input.fill(query);
       const links = root.locator(directory || home ? '[data-results] a' : '[data-search-results] li a');
       await expect(links).toHaveCount(1);
-      await expect(links).toHaveAttribute('href', `/games/${game.slug}/`);
+      await expect(links).toHaveAttribute('href', ruleHref(game.slug));
       if (directory) await expectReviewedRow(root.locator(`[data-results] li[data-id="${game.id}"]`), game);
       else await expect(links.locator('span').first()).toHaveText(game.name);
       if (home) await expect(links.locator('.rule-lookup-answer')).toHaveText(game.opening);
@@ -246,7 +247,7 @@ for (const width of [320, 1280]) {
       await page.goBack();
       await expect(input).toHaveValue(query);
       await expect(links).toHaveCount(1);
-      await expect(links).toHaveAttribute('href', `/games/${game.slug}/`);
+      await expect(links).toHaveAttribute('href', ruleHref(game.slug));
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     });
   }

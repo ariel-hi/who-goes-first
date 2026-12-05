@@ -1,3 +1,4 @@
+import { rulePath } from '../rule-path';
 import { getBoardGames } from './board-games';
 
 export type BoardGame = ReturnType<typeof getBoardGames>[number];
@@ -9,7 +10,7 @@ export function browseLetter(name: string) {
 }
 
 export function boardGameHref(game: BoardGame) {
-  return game.rules.length === 1 ? `/games/${game.rules[0]!.slug}/`
+  return game.rules.length === 1 ? rulePath(game.rules[0]!)
     : game.rules.length > 1 ? `/board-games/${game.routeKey}/`
     : game.reference?.url;
 }

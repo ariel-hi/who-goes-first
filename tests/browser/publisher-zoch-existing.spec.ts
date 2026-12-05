@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import type { RuleIndexEntry } from '../../src/lib/rule-index';
+import { ruleHref } from './rule-urls';
 
 // Source-only proposal: run only after these exact pending rules are approved and enrolled.
 // Existing opaque identities are reused; rule IDs are not public route slugs.
@@ -67,7 +68,7 @@ for (const width of [320, 1280]) {
       await expect(rows).toHaveAttribute('data-id', game.identityId);
       await expect(rows).toHaveAttribute('data-has-rule', 'true');
       await expect(rows.getByRole('link')).toHaveCount(1);
-      await expect(rows.getByRole('link')).toHaveAttribute('href', `/games/${game.slug}/`);
+      await expect(rows.getByRole('link')).toHaveAttribute('href', ruleHref(game.slug));
       await expect(rows.getByRole('link')).toContainText(game.name);
       await expect(rows.locator('summary, a[href*="boardgamegeek.com"]')).toHaveCount(0);
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
@@ -124,7 +125,7 @@ for (const width of [320, 1280]) {
       await expect(search).toHaveValue(game.name);
       await expect(rows).toHaveCount(1);
       await expect(rows).toHaveAttribute('data-id', game.identityId);
-      await expect(rows.getByRole('link')).toHaveAttribute('href', `/games/${game.slug}/`);
+      await expect(rows.getByRole('link')).toHaveAttribute('href', ruleHref(game.slug));
     }
   });
 
@@ -146,7 +147,7 @@ for (const width of [320, 1280]) {
     for (const game of games) {
       await search.fill(game.name);
       await expect(links).toHaveCount(1);
-      await expect(links).toHaveAttribute('href', `/games/${game.slug}/`);
+      await expect(links).toHaveAttribute('href', ruleHref(game.slug));
       await expect(links).toContainText(game.name);
       await expect(links).toContainText(game.answer);
       expect(index.find(rule => rule.s === game.slug)).toMatchObject({ n: game.name, e: game.edition, r: game.answer, p: false });
@@ -164,7 +165,7 @@ for (const width of [320, 1280]) {
       await librarySearch.fill(game.name);
       await expect(library.locator('[data-count]')).toHaveText('1 rule found');
       await expect(libraryLinks).toHaveCount(1);
-      await expect(libraryLinks).toHaveAttribute('href', `/games/${game.slug}/`);
+      await expect(libraryLinks).toHaveAttribute('href', ruleHref(game.slug));
       await expect(libraryLinks).toContainText(game.name);
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     }

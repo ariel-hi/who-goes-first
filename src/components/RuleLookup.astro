@@ -47,7 +47,7 @@ const { ruleCount } = Astro.props;
       for (const { entry } of matches) names.set(entry.n, (names.get(entry.n) ?? 0) + 1);
       for (const { entry } of matches) {
         const item = document.createElement('li'); const link = document.createElement('a');
-        link.href = `/games/${entry.s}/`;
+        link.href = entry.h ?? `/games/${entry.s}/`;
         const name = document.createElement('span'); name.textContent = entry.n; link.append(name);
         if ((names.get(entry.n) ?? 0) > 1) { const edition = document.createElement('small'); edition.textContent = entry.e; link.append(edition); }
         if (entry.r) { const answer = document.createElement('span'); answer.className = 'rule-lookup-answer'; answer.textContent = entry.r; link.append(answer); }

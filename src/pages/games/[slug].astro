@@ -15,7 +15,8 @@ export function getStaticPaths() {
   const catalog = getCatalog();
   const links = hubContext(catalog);
   // getStaticPaths runs in isolation: only imports are in scope here.
-  return catalog.map(rule => { const base = ruleContext(catalog, rule); return { params: { slug: rule.slug }, props: { rule, ...base, ...links(rule, base.related) } }; });
+  // Only rules listed in indexed-rules.json keep a page; the rest are answered on /games/letter/<letter>/.
+  return catalog.filter(rule => isRuleIndexed(rule.slug)).map(rule => { const base = ruleContext(catalog, rule); return { params: { slug: rule.slug }, props: { rule, ...base, ...links(rule, base.related) } }; });
 }
 // The local preview renders this route on demand, without getStaticPaths props.
 const catalog = Astro.props.rule ? [] : getCatalog();

@@ -546,7 +546,7 @@ test('accepted native alternate names are search-only and deduped without held i
   for (const entry of entries) {
     const keys = [entry.name, ...(entry.terms ?? [])].map(directorySearchKey);
     expect(new Set(keys).size).toBe(keys.length);
-    const publicKeys = /^[1-9]\d*$/.test(entry.id) ? ['name', 'id', 'ruleCount', 'terms', 'slug'] : ['name', 'id', 'ruleCount', 'terms', 'slug', 'href', 'bggId', 'reference'];
+    const publicKeys = /^[1-9]\d*$/.test(entry.id) ? ['name', 'id', 'ruleCount', 'terms', 'slug', 'href'] : ['name', 'id', 'ruleCount', 'terms', 'slug', 'href', 'bggId', 'reference'];
     expect(Object.keys(entry).every(key => publicKeys.includes(key))).toBe(true);
   }
   // Alternate names cannot attach another game's rule or move an approved edition.

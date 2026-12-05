@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { test, expect } from '@playwright/test';
 import { ruleSchema } from '../../src/lib/content/schema';
+import { hasRulePage, ruleArticle, ruleHref } from './rule-urls';
 
 const manifest = JSON.parse(readFileSync('research/claude-batches/codex-sep26-12.json', 'utf8')) as { id: string; bggId: string; random: boolean }[];
 const games = manifest.map(entry => ({ ...entry, rule: ruleSchema.parse(JSON.parse(readFileSync(`src/content/games/${entry.id}.json`, 'utf8'))) }));
@@ -14,9 +15,14 @@ for (const game of games) {
     expect(directory.find(row => row.id === game.bggId)).toMatchObject({ ruleCount: 1, slug: game.id });
     await page.goto('/board-games/');
     await page.getByRole('searchbox', { name: 'Search board games' }).fill(game.rule.gameName);
-    const link = page.locator(`[data-board-directory] [data-results] a[href="/games/${game.id}/"]`);
+    const link = page.locator(`[data-board-directory] [data-results] a[href="${ruleHref(game.id)}"]`);
     await expect(link).toBeVisible();
     await link.click();
+    if (!hasRulePage(game.id)) {
+      // The directory lands on the game's lookup entry; the full article is reviewed in the dev preview.
+      await expect(page.locator(`[id="${game.id}"]`)).toContainText(game.rule.firstPlayerRule);
+      await page.goto(ruleArticle(game.id));
+    }
     await expect(page.locator('.rule-answer')).toHaveText(game.rule.firstPlayerRule);
     await expect(page.locator('.game-article')).toContainText(game.rule.editionLabel);
     expect(await page.locator('.source-document').evaluateAll(nodes => nodes.map(node => node.getAttribute('href')))).toEqual(game.rule.sources.map(source => source.url));
@@ -36,7 +42,7 @@ test('popular batch 12 stays searchable in the rule library and homepage', async
     const surface = page.locator(path === '/' ? '[data-rule-lookup]' : '[data-game-directory]');
     for (const game of games) {
       await surface.getByRole('searchbox').fill(game.rule.gameName);
-      await expect(surface.locator(`${path === '/' ? '[data-results]' : '[data-search-results]'} a[href="/games/${game.id}/"]`)).toBeVisible();
+      await expect(surface.locator(`${path === '/' ? '[data-results]' : '[data-search-results]'} a[href="${ruleHref(game.id)}"]`)).toBeVisible();
     }
   }
 });

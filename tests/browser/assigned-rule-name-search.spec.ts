@@ -1,9 +1,10 @@
 import { test, expect, type Locator } from '@playwright/test';
+import { ruleHref } from './rule-urls';
 
 const query = '7 Wonders (Second Edition)';
 const answerHref = '/games/7-wonders-2020-en/';
 const originalSlug = '7-wonders-repos-original-en';
-const originalAnswerHref = `/games/${originalSlug}/`;
+const originalAnswerHref = ruleHref(originalSlug);
 const opening = 'Everyone chooses a card at the same time, then reveals and plays it together. There is no single starting player in normal play.';
 
 async function nativeType(input: Locator, value: string) {

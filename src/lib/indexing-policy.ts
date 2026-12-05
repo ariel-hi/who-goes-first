@@ -3,22 +3,23 @@
  *
  * Search Console showed sitewide impressions collapsing on 12-13 October 2026, days after Google's
  * September 2026 spam update finished, with even core tool pages moved to "Crawled - currently not
- * indexed". About 1,350 templated rule pages had launched in late September. Since then only the rule
- * pages listed in indexed-rules.json are offered for indexing. Every other rule page stays published and
- * linked for visitors but carries `noindex, follow` and is left out of the sitemaps.
+ * indexed". About 1,350 templated rule pages had launched in late September. Hiding most of them with
+ * noindex did not help, so since 5 December 2026 only the rules listed in indexed-rules.json have their
+ * own page. Every other rule is answered on its alphabetical lookup page (src/lib/rule-path.ts), and its
+ * old URL redirects there (functions/games/[[path]].js).
  *
  * The list grows slowly and automatically: scripts/indexing-graduate.ts adds at most
  * `graduationPolicy.weeklyLimit` pages a week that pass `graduationCandidates` below. The build refuses
  * to ship more than `graduationPolicy.maxIndexedRules` indexable rules (scripts/audit-build.ts), so a bulk
  * change cannot silently recreate the October problem. See research/demand/indexing-recovery-2026-11.md.
  */
-import indexedRules from './indexed-rules.json';
+import indexedRules from './indexed-rules.json' with { type: 'json' };
 
 export type IndexedRule = { slug: string; addedAt: string; reason: string };
 export const indexedRuleEntries: readonly IndexedRule[] = indexedRules.rules;
 export const indexedRuleSlugs: ReadonlySet<string> = new Set(indexedRuleEntries.map(rule => rule.slug));
 export const isRuleIndexed = (slug: string) => indexedRuleSlugs.has(slug);
-/** Publisher hubs are thin listings of rule links; keep them for navigation only. */
+/** Publisher hubs were thin listings of rule links and were removed on 5 December 2026 (/publishers/* redirects to /games/). */
 export const publisherHubsIndexed = false;
 
 export const graduationPolicy = {

@@ -1,5 +1,6 @@
 import { test, expect, type Locator } from '@playwright/test';
 import { getBrowseShelves, shelfHref } from '../../src/lib/content/board-game-browse';
+import { ruleHref } from './rule-urls';
 
 const identities = [
   ['415147', 'Spectacular', ['Заповедник: Исчезающие виды', 'Útočiště'], 'spectacular-crowd-ru-base-manual'],
@@ -22,7 +23,7 @@ async function assertStatus(row: Locator, id: string, name: string, slug: string
   await expect(row.locator('summary')).toHaveCount(0);
   await expect(row.locator('a')).toHaveCount(1);
   await expect(row.locator('a')).toContainText(name);
-  await expect(row.locator('a')).toHaveAttribute('href', `/games/${slug}/`);
+  await expect(row.locator('a')).toHaveAttribute('href', ruleHref(slug));
 }
 
 for (const width of [320, 1280]) {

@@ -9,7 +9,8 @@ import { auditSeo } from './lib/audit-seo';
 import { corePaths, graduationPolicy } from '../src/lib/indexing-policy';
 import { auditCorePageIndexing } from './lib/audit-core-indexing';
 import { editorialGuard } from './lib/audit-editorial';
-import { boardGameHref, getBrowseShelves, shelfHref } from '../src/lib/content/board-game-browse';
+import { getBrowseShelves, shelfHref } from '../src/lib/content/board-game-browse';
+import { rulePath } from '../src/lib/rule-path';
 const output = process.env.BUILD_OUT_DIR || 'dist';
 const settings = siteSettings();
 function walk(dir: string): string[] { return readdirSync(dir).flatMap(name => { const path = join(dir, name); return statSync(path).isDirectory() ? walk(path) : [path]; }); }
@@ -156,8 +157,11 @@ const originalIds = (JSON.parse(readFileSync('research/coverage/discovery-index.
 const redirects = originalIds.flatMap(id => {
   const game = gamesById.get(id)!;
   if (game.rules.length > 1) return [];
-  return [`/board-games/${id}/ ${game.rules.length ? boardGameHref(game) : shelvesById.get(id)!} 301`];
+  // Single-rule games go straight to wherever the rule is answered now, avoiding a second redirect.
+  return [`/board-games/${id}/ ${game.rules.length ? rulePath(game.rules[0]!) : shelvesById.get(id)!} 301`];
 });
+// Publisher hubs were removed on 2026-12-05 (thin lists of rule links); send their URLs to the game index.
+redirects.push('/publishers/ /games/ 301', '/publishers/* /games/ 301');
 if (redirects.length > 2_000) throw new Error('Legacy board-game redirects exceed the Cloudflare Pages static redirect limit');
 writeFileSync(join(output, '_redirects'), `${redirects.join('\n')}\n`);
 console.log(`Build audit passed (${settings.production ? 'production' : 'preview'}): private-content exclusion, canonicals, indexing, headers, static answer isolation.\nConservative gzip budgets: initial JS ${initialJs} B; Balloon ${optionalJs} B; basic home ${aboveFold} B.`);

@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { getBoardGames } from '../../src/lib/content/board-games';
+import { ruleHref } from './rule-urls';
 
 for (const width of [320, 1280]) {
   test(`typed search and sourced filter survive reload and native Back at ${width}px`, async ({ page }, testInfo) => {
@@ -51,7 +52,7 @@ for (const width of [320, 1280]) {
     await page.goto('/board-games/#q=Townsfolk&filter=rules');
     const row = page.locator('[data-results] li[data-id="312859"]');
     const link = row.locator('a');
-    await expect(link).toHaveAttribute('href', '/games/townsfolk-tussle-frosted-2024-de-base/');
+    await expect(link).toHaveAttribute('href', ruleHref('townsfolk-tussle-frosted-2024-de-base'));
     await expect(page.getByRole('button', { name: 'With a rule', exact: true })).toHaveAttribute('aria-pressed', 'true');
     const original = await link.elementHandle();
     expect(original).not.toBeNull();
@@ -189,7 +190,7 @@ test('simulated persisted restoration retries a failed search and restores chang
   await expect(page.locator('[data-count]')).toHaveText('Search is unavailable. Browse by letter below.');
   expect(attempts).toBe(1);
   await page.evaluate(() => window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true })));
-  await expect(page.locator('[data-results] li[data-id="312859"] a')).toHaveAttribute('href', '/games/townsfolk-tussle-frosted-2024-de-base/');
+  await expect(page.locator('[data-results] li[data-id="312859"] a')).toHaveAttribute('href', ruleHref('townsfolk-tussle-frosted-2024-de-base'));
   expect(attempts).toBe(2);
   await page.evaluate(() => {
     history.replaceState(history.state, '', '/board-games/#q=Townsfolk&filter=pending');

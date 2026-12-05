@@ -1,0 +1,59 @@
+---
+/**
+ * Alphabetical lookup pages: every starting rule for games whose name starts with one letter,
+ * answered in place. Rules without their own page live only here (see src/lib/rule-path.ts);
+ * their old /games/<slug>/ URLs redirect to the anchor with the slug as its id.
+ */
+import Layout from '../../../layouts/Layout.astro';
+import SharePage from '../../../components/SharePage.astro';
+import { getCatalog } from '../../../lib/content/catalog';
+import type { PublicRule } from '../../../lib/content/schema';
+import { hasRulePage, lookupLabel, lookupLetter, lookupLetters, lookupPath } from '../../../lib/rule-path';
+import { siteSettings } from '../../../lib/site';
+
+export function getStaticPaths() {
+  const catalog = getCatalog();
+  return lookupLetters.map(letter => ({
+    params: { letter },
+    props: { letter, rules: catalog.filter(rule => lookupLetter(rule.gameName) === letter).sort((a, b) => a.gameName.localeCompare(b.gameName, 'en') || a.editionLabel.localeCompare(b.editionLabel, 'en')) },
+  })).filter(page => page.props.rules.length > 0);
+}
+const { letter, rules } = Astro.props as { letter: string; rules: PublicRule[] };
+const site = siteSettings().url;
+const label = lookupLabel(letter);
+const present = new Set(getCatalog().map(rule => lookupLetter(rule.gameName)));
+const repeated = new Set(rules.map(rule => rule.gameName).filter((name, index, names) => names.indexOf(name) !== index));
+const examples = rules.slice(0, 3).map(rule => rule.gameName).join(', ');
+const title = letter === '0-9' ? 'Who goes first? Games starting with a number' : `Who goes first? Board games starting with ${label}`;
+const description = `Official starting-player rules for ${rules.length} games starting with ${letter === '0-9' ? 'a number or symbol' : label}, including ${examples}. Each answer cites the publisher's rulebook.`;
+const ruleSentence = (rule: PublicRule) => rule.officialTieBreak ? `${rule.firstPlayerRule} If there's a tie: ${rule.officialTieBreak}` : rule.firstPlayerRule;
+---
+<Layout title={title} description={description} pageType="CollectionPage" modified={rules.map(rule => rule.materiallyUpdatedAt).filter(Boolean).sort().at(-1) || undefined}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Game rules', item: `${site}/games/` }, { '@type': 'ListItem', position: 3, name: label, item: `${site}${lookupPath(letter)}` }] }).replace(/</g, '\\u003c')} />
+  <div class="content-page lookup-page">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/games/">Game rules</a> / {label}</nav>
+    <h1>{letter === '0-9' ? 'Who goes first: games starting with a number' : `Who goes first: games starting with ${label}`}</h1>
+    <p class="lede">{rules.length} starting-player rules, each from the publisher's own rulebook. Find your game below, or <a href="/games/">search all games</a>.</p>
+    <nav class="directory-alphabet" aria-label="Browse games by letter">{lookupLetters.filter(item => present.has(item)).map(item => <a href={lookupPath(item)} aria-current={item === letter ? 'page' : undefined}>{item === '0-9' ? '#' : item.toUpperCase()}</a>)}</nav>
+    <div class="lookup-list">
+      {rules.map(rule => {
+        const source = rule.sources[0]!;
+        return <section class="lookup-entry" id={rule.slug}>
+          <h2 class="lookup-game">{rule.gameName}{repeated.has(rule.gameName) && <small class="edition"> {rule.editionLabel}</small>}</h2>
+            <p>{ruleSentence(rule)}</p>
+            <p class="small muted">Source: <a href={source.url} rel="nofollow noopener" target="_blank">{source.title}</a> ({source.publisher}{repeated.has(rule.gameName) ? '' : `, ${rule.editionLabel}`}).{hasRulePage(rule.slug) && <> <a href={`/games/${rule.slug}/`}>Full rule details</a></>}</p>
+        </section>;
+      })}
+    </div>
+    <p class="small muted rule-section">Each answer is our reviewed summary of the cited edition's published rules. Editions differ, so check the edition against your own box. Found a mistake? Tell us on the <a href="/about/">about page</a>. No rule for your game? <a href="/">Pick a starting player at random.</a></p>
+    <SharePage label="Share this page" title={title} />
+  </div>
+</Layout>
+<style>
+  .lookup-list { margin: 1.5rem 0; }
+  .lookup-entry { padding: 0.9rem 0; border-top: 1px solid var(--line); scroll-margin-top: 1rem; }
+  .lookup-entry:target { background: color-mix(in srgb, var(--green) 10%, transparent); }
+  .lookup-entry p { margin: 0.25rem 0; }
+  .lookup-game { font-size: 1.1rem; margin: 0; }
+  .lookup-game .edition { font-weight: normal; font-size: 0.85rem; }
+</style>

@@ -1,4 +1,5 @@
 ---
+import { rulePath } from '../lib/rule-path';
 import type { PublicRule } from '../lib/content/schema';
 import { themeHubs } from '../lib/content/hubs';
 interface Props { games: PublicRule[] }
@@ -23,7 +24,7 @@ const themeIcons: Record<string, string> = {
 <div class="home-discovery">
   {shortcuts.length > 0 && <section class="discovery-library" aria-labelledby="home-library-heading">
     <div class="discovery-heading"><h2 id="home-library-heading">Who goes first in your game?</h2><a class="discovery-browse" href="/games/">All {games.length.toLocaleString('en')} starting rules</a></div>
-    <ul class="discovery-rules">{shortcuts.map(rule => <li><a href={`/games/${rule.slug}/`}><span class="discovery-game">{rule.gameName}</span><span class="discovery-snippet">{rule.firstPlayerRule}</span></a></li>)}</ul>
+    <ul class="discovery-rules">{shortcuts.map(rule => <li><a href={rulePath(rule)}><span class="discovery-game">{rule.gameName}</span><span class="discovery-snippet">{rule.firstPlayerRule}</span></a></li>)}</ul>
   </section>}
   {themes.length > 0 && <section class="discovery-explore" aria-labelledby="home-explore-heading">
     <h2 id="home-explore-heading">Explore starting rules</h2>

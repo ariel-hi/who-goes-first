@@ -1,6 +1,7 @@
 import { test, expect, type Page } from '@playwright/test';
 import { getBrowseShelves } from '../../src/lib/content/board-game-browse';
 import { directorySearchKey } from '../../src/lib/search';
+import { ruleArticle, ruleHref } from './rule-urls';
 
 // Reviewed Dropbox sharing viewers retain their exact source URLs and plain citations.
 // Keep explicit fixtures independent of the production PDF detection helper.
@@ -134,13 +135,13 @@ test('board games are browsable without search and searchable on demand', async 
   await page.getByRole('searchbox', { name: 'Search board games' }).fill('Azul');
   // A game with one sourced edition links straight to its rule.
   await page.locator('[data-results] li').filter({ hasText: 'Azul' }).first().getByRole('link').click();
-  await expect(page).toHaveURL(/\/games\/azul-2018-en\/$/);
+  await expect(page).toHaveURL(new RegExp(`${ruleHref('azul-2018-en')}$`));
   await page.goBack();
   await page.setViewportSize({ width: 320, height: 750 });
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.goto('/board-games/15512/');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Incan Gold');
-  await expect(page.getByRole('link', { name: /Eagle-Gryphon English rules, ©2018/ })).toHaveAttribute('href', '/games/incan-gold-eagle-gryphon-en-2018/');
+  await expect(page.getByRole('link', { name: /Eagle-Gryphon English rules, ©2018/ })).toHaveAttribute('href', ruleHref('incan-gold-eagle-gryphon-en-2018'));
 });
 
 test('broad directory searches reveal every match in keyboard-accessible batches', async ({ page }) => {
@@ -255,7 +256,7 @@ for (const width of [320, 1280]) {
       await expect(results).toHaveAttribute('data-id', id);
       await expect(results).toHaveAttribute('data-has-rule', String(slug !== null));
       if (slug) {
-        await expect(results.locator('a[href^="/games/"]')).toHaveAttribute('href', `/games/${slug}/`);
+        await expect(results.locator('a[href^="/games/"]')).toHaveAttribute('href', ruleHref(slug));
         await expect(results.locator('a[href^="/games/"]')).toContainText(name);
         await expect(results.locator('summary')).toHaveCount(0);
       } else {
@@ -275,7 +276,7 @@ for (const width of [320, 1280]) {
     await expect(page.locator('[data-results] li[data-id="273910"]')).toHaveCount(0);
     await expect(page.getByRole('heading', { name: 'No matching games', exact: true })).toBeVisible();
     await page.getByRole('button', { name: 'With a rule', exact: true }).click();
-    await expect(page.locator('[data-results] li[data-id="273910"] a')).toHaveAttribute('href', '/games/stars-of-akarios-crowd-ru-base-manual/');
+    await expect(page.locator('[data-results] li[data-id="273910"] a')).toHaveAttribute('href', ruleHref('stars-of-akarios-crowd-ru-base-manual'));
     await input.fill('Брасс: Питтсбург');
     await expect(page.locator('[data-results] li')).toHaveCount(0);
     await expect(page.getByRole('heading', { name: 'No matching games', exact: true })).toBeVisible();
@@ -284,22 +285,22 @@ for (const width of [320, 1280]) {
 }
 
 test('a sourced article links directly to its checked PDF passage and retains the complete rulebook', async ({ page }) => {
-  await page.goto('/games/beyond-the-sun-rio-grande-en/');
+  await page.goto(ruleArticle('beyond-the-sun-rio-grande-en'));
   await expect(page.getByRole('link', { name: 'View cited page (PDF page 25)', exact: true })).toHaveAttribute('href', /Beyond-the-Sun-Combined-Rules\.pdf#page=25$/);
   await expect(page.getByRole('link', { name: 'Read the publisher’s rulebook', exact: true })).toHaveAttribute('href', /Beyond-the-Sun-Combined-Rules\.pdf$/);
 });
 
 test('three reviewed manuals preserve edition scope and viewer citations', async ({ page }) => {
-  await page.goto('/games/ironwood-mindclash-en-publisher-rulebook/');
+  await page.goto(ruleArticle('ironwood-mindclash-en-publisher-rulebook'));
   await expect(page.locator('.rule-answer')).toContainText('Woodwalker Chieftain goes first');
   await expect(page.getByRole('link', { name: 'View cited page (PDF page 4)', exact: true })).toHaveAttribute('href', /Ironwood-rulebook-websafe\.pdf#page=4$/);
-  await page.goto('/games/wroth-chip-theory-en-v1-0/');
+  await page.goto(ruleArticle('wroth-chip-theory-en-v1-0'));
   await expect(page.locator('.rule-answer')).toContainText('Randomly choose');
   await expect(page.getByText('Keep the token with the chosen player in Round 1.', { exact: false })).toBeVisible();
   await expect(page.getByRole('link', { name: /View cited page/ })).toHaveCount(0);
   await expect(page.getByRole('link', { name: 'Read the source rules', exact: true })).toHaveAttribute('href', /www\.dropbox\.com\/scl\/fi\/.+&dl=0$/);
   await expect(page.getByText('Cited PDF pages: 8, 9, 10, 3, 1, 20, 7', { exact: true })).toBeVisible();
-  await page.goto('/games/beyond-the-horizon-super-meeple-fr-rulebook/');
+  await page.goto(ruleArticle('beyond-the-horizon-super-meeple-fr-rulebook'));
   await expect(page.locator('.rule-edition')).toContainText('English summary of French rules');
   await expect(page.locator('.rule-answer')).toContainText('Play proceeds clockwise');
   await expect(page.getByText(/begin with the last player, then continue counterclockwise/)).toBeVisible();
@@ -307,15 +308,15 @@ test('three reviewed manuals preserve edition scope and viewer citations', async
 });
 
 test('traditional rules preserve fixed roles, handicap starts and actual opening ties', async ({ page }) => {
-  await page.goto('/games/chess-fide-laws-2023-en/');
+  await page.goto(ruleArticle('chess-fide-laws-2023-en'));
   await expect(page.locator('.rule-answer')).toContainText('White');
   await expect(page.getByRole('heading', { name: 'If there’s a tie', exact: true })).toHaveCount(0);
-  await page.goto('/games/go-bga-tournament-rules-2009-en/');
+  await page.goto(ruleArticle('go-bga-tournament-rules-2009-en'));
   await expect(page.locator('.rule-answer')).toContainText('Black moves first');
   await expect(page.locator('.rule-answer')).toContainText('White moves first after all handicap stones');
   await expect(page.getByRole('heading', { name: 'If there’s a tie', exact: true })).toHaveCount(0);
   await expect(page.getByRole('link', { name: 'View cited page (PDF page 2)', exact: true })).toHaveAttribute('href', /rulesofplayfull\.pdf#page=2$/);
-  await page.goto('/games/backgammon-usbgf-basics-standard-en/');
+  await page.goto(ruleArticle('backgammon-usbgf-basics-standard-en'));
   await expect(page.locator('.rule-answer')).toContainText('without rolling again');
   await expect(page.getByRole('heading', { name: 'Official tie-break or fallback', exact: true })).toBeVisible();
   await expect(page.getByText('If the opening dice match, both players roll again until their numbers differ.', { exact: true })).toBeVisible();
@@ -350,7 +351,7 @@ test('six reviewed editions retain their opening instructions and direct source 
     ['the-game-pandasaurus-kwanchai-moriya-en', 1, 'group agrees', 'clockwise'],
   ] as const;
   for (const [slug, pdfPage, opening, context] of cases) {
-    await page.goto(`/games/${slug}/`);
+    await page.goto(ruleArticle(slug));
     await expect(page.locator('.rule-answer')).toContainText(opening);
     await expect(page.locator('.rule-answer')).toContainText(context);
     await expectReviewedSourceCitation(page, slug, pdfPage);
@@ -374,7 +375,7 @@ test('modern editions distinguish first turns, later rounds and variant limits',
     ['dune-imperium-uprising-dire-wolf-en-2023', 5, 'randomly dealt Objective', 'outside this answer’s scope', false],
   ] as const;
   for (const [slug, pdfPage, opening, details, tieApplicable] of cases) {
-    await page.goto(`/games/${slug}/`);
+    await page.goto(ruleArticle(slug));
     await expect(page.locator('.rule-answer')).toContainText(opening);
     await expect(page.locator('.rule-section').filter({ hasText: 'Rule details' })).toContainText(details.replace('’', "'"));
     await expectReviewedSourceCitation(page, slug, pdfPage);
@@ -388,7 +389,7 @@ test('new native rule articles preserve cooperative choice and later-era distinc
     ['stonesaga-open-owl-en-rulebook-1-1', 24, 'any player may take the first turn', 'simultaneous day turns'],
     ['civolution-deep-print-us-en-1-0', 10, 'does not state how', 'that era’s scoring category'],
   ] as const) {
-    await page.goto(`/games/${slug}/`);
+    await page.goto(ruleArticle(slug));
     await expect(page.locator('.rule-answer')).toContainText(opening);
     await expect(page.locator('.rule-section').filter({ hasText: 'Rule details' })).toContainText(detail);
     await expect(page.getByRole('link', { name: `View cited page (PDF page ${pageNumber})`, exact: true })).toHaveAttribute('href', new RegExp(`#page=${pageNumber}$`));
@@ -401,7 +402,7 @@ test('original Zombicide and Russian Railroads keep their source-specific openin
     ['zombicide-original-season-one-en', 'not to choose randomly', 4],
     ['russian-railroads-hig-2013-en', 'Turn Order cards', 3],
   ] as const) {
-    await page.goto(`/games/${slug}/`);
+    await page.goto(ruleArticle(slug));
     await expect(page.locator('.rule-answer')).toContainText(opening);
     await expectReviewedSourceCitation(page, slug, pdfPage);
     await expect(page.getByRole('heading', { name: 'If there’s a tie', exact: true })).toHaveCount(0);
@@ -411,7 +412,7 @@ test('original Zombicide and Russian Railroads keep their source-specific openin
 
 test('simultaneous openings do not offer a first-player picker or tie-break', async ({ page }) => {
   for (const slug of ['7-wonders-2020-en', 'spirit-island-gtg-en', 'sushi-go-2014-en']) {
-    await page.goto(`/games/${slug}/`);
+    await page.goto(ruleArticle(slug));
     await expect(page.locator('.rule-answer')).toContainText(/simultaneous|same time|no first player/i);
     await expect(page.getByRole('heading', { name: 'Official tie-break or fallback' })).toHaveCount(0);
     await expect(page.getByRole('heading', { name: 'If there’s a tie' })).toHaveCount(0);
@@ -421,21 +422,21 @@ test('simultaneous openings do not offer a first-player picker or tie-break', as
 
 test('house fallbacks link to the picker only when they propose a random choice', async ({ page }) => {
   for (const slug of ['captain-sonar-matagot-second-en', 'roll-player-thunderworks-en']) {
-    await page.goto(`/games/${slug}/`);
+    await page.goto(ruleArticle(slug));
     await expect(page.locator('.fallback')).toBeVisible();
     await expect(page.locator('.fallback a[href="/"]')).toHaveCount(0);
   }
-  await page.goto('/games/azul-2018-en/');
+  await page.goto(ruleArticle('azul-2018-en'));
   await expect(page.locator('.fallback a[href="/"]')).toHaveText('Pick a player at random');
 });
 
 test('King of New York and Cryptid show the exact source opening and edition', async ({ page }) => {
-  await page.goto('/games/king-of-new-york-iello-2014-en/');
+  await page.goto(ruleArticle('king-of-new-york-iello-2014-en'));
   await expect(page.locator('.rule-answer')).toContainText('six black dice and both green dice');
   await expect(page.locator('.rule-answer')).toContainText('most Attack symbols');
   await expect(page.getByRole('heading', { name: 'If there’s a tie' })).toBeVisible();
   await expectReviewedSourceCitation(page, 'king-of-new-york-iello-2014-en', 2);
-  await page.goto('/games/cryptid-osprey-original-en/');
+  await page.goto(ruleArticle('cryptid-osprey-original-en'));
   await expect(page.locator('.rule-answer')).toContainText('person who set up the map');
   await expect(page.locator('.rule-answer')).toContainText('first information cube');
   await expect(page.getByRole('heading', { name: 'If there’s a tie' })).toHaveCount(0);
@@ -443,23 +444,23 @@ test('King of New York and Cryptid show the exact source opening and edition', a
 });
 
 test('Black Plague and Castle Combo show their own opening passages', async ({ page }) => {
-  await page.goto('/games/zombicide-black-plague-original-en/');
+  await page.goto(ruleArticle('zombicide-black-plague-original-en'));
   await expect(page.locator('.rule-answer')).toContainText('give that player the first-player token');
   await expect(page.locator('.rule-answer')).not.toContainText('not to choose randomly');
   await expect(page.getByText('If your rules call for a random choice,')).toHaveCount(0);
   await expectReviewedSourceCitation(page, 'zombicide-black-plague-original-en', 7);
-  await page.goto('/games/castle-combo-asmodee-en-2024/');
+  await page.goto(ruleArticle('castle-combo-asmodee-en-2024'));
   await expect(page.locator('.rule-answer')).toContainText('Randomly choose the first player');
   await expect(page.getByRole('heading', { name: 'If there’s a tie' })).toHaveCount(0);
   await expectReviewedSourceCitation(page, 'castle-combo-asmodee-en-2024', 4);
 });
 
 test('Season 2 pawn selection and Bunny Kingdom simultaneous opening stay distinct', async ({ page }) => {
-  await page.goto('/games/pandemic-legacy-season-two-zman-en/');
+  await page.goto(ruleArticle('pandemic-legacy-season-two-zman-en'));
   await expect(page.locator('.rule-answer')).toContainText('randomly select one');
   await expect(page.locator('.rule-answer')).toContainText('pawn');
   await expectReviewedSourceCitation(page, 'pandemic-legacy-season-two-zman-en', 9);
-  await page.goto('/games/bunny-kingdom-iello-2017-en/');
+  await page.goto(ruleArticle('bunny-kingdom-iello-2017-en'));
   await expect(page.locator('.rule-answer')).toContainText('simultaneously');
   await expect(page.getByRole('heading', { name: 'If there’s a tie' })).toHaveCount(0);
   await expect(page.getByText('If your rules call for a random choice,')).toHaveCount(0);
@@ -467,12 +468,12 @@ test('Season 2 pawn selection and Bunny Kingdom simultaneous opening stay distin
 });
 
 test('Arcs and Abyss show their own random-start passages and publisher pages', async ({ page }) => {
-  await page.goto('/games/arcs-leder-base-en/');
+  await page.goto(ruleArticle('arcs-leder-base-en'));
   await expect(page.locator('.rule-answer')).toContainText('initiative marker');
   await expect(page.locator('.rule-answer')).toContainText('randomly chosen player');
   await expect(page.getByRole('heading', { name: 'If there’s a tie' })).toHaveCount(0);
   await expectReviewedSourceCitation(page, 'arcs-leder-base-en', 4);
-  await page.goto('/games/abyss-bombyx-us-en/');
+  await page.goto(ruleArticle('abyss-bombyx-us-en'));
   await expect(page.locator('.rule-answer')).toContainText('Randomly determine the starting player');
   await expect(page.locator('.rule-answer')).toContainText('clockwise');
   await expect(page.getByRole('heading', { name: 'If there’s a tie' })).toHaveCount(0);
@@ -480,12 +481,12 @@ test('Arcs and Abyss show their own random-start passages and publisher pages', 
 });
 
 test('archived German summaries distinguish opening selection from action and feeding order', async ({ page }) => {
-  await page.goto('/games/magalon-ravensburger-de-1998/');
+  await page.goto(ruleArticle('magalon-ravensburger-de-1998'));
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Who goes first in Magalon?');
   await expect(page.locator('.rule-answer')).toContainText('highest value takes the first action turn');
   await expect(page.locator('.game-article .rule-edition')).toContainText('German summary; archived');
   await expect(page.locator('.source-actions a').first()).toHaveAttribute('href', /#page=4$/);
-  await page.goto('/games/hick-hack-in-gackelwack-zoch-de-printout-2007/');
+  await page.goto(ruleArticle('hick-hack-in-gackelwack-zoch-de-printout-2007'));
   await expect(page.locator('.rule-answer')).toContainText('only after all players have chosen');
   await expect(page.locator('.source-actions a').first()).toHaveAttribute('href', /#page=2$/);
   await expect(page.getByRole('heading', { name: 'If there’s a tie' })).toHaveCount(0);

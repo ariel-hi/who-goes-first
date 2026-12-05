@@ -1,3 +1,4 @@
+import { rulePath } from '../src/lib/rule-path';
 import { writeFileSync } from 'node:fs';
 import { getCatalog } from '../src/lib/content/catalog';
 import { publisherHubs } from '../src/lib/content/hubs';
@@ -8,7 +9,7 @@ const origin = 'https://whogoesfirst.fun';
 const hubs = publisherHubs(getCatalog()).sort((a, b) => b.rules.length - a.rules.length || a.name.localeCompare(b.name));
 const sections = hubs.map(hub => {
   const sample = [...hub.rules].sort((a, b) => a.gameName.localeCompare(b.gameName)).slice(0, 3);
-  const list = sample.map(rule => `- ${rule.gameName}: ${origin}/games/${rule.slug}/`).join('\n');
+  const list = sample.map(rule => `- ${rule.gameName}: ${origin}${rulePath(rule)}`).join('\n');
   return `## ${hub.name} (${hub.rules.length} rules)
 
 **Subject:** We cite your rulebooks: ${hub.rules.length} ${hub.name} starting-player answers
@@ -17,7 +18,7 @@ Hi ${hub.name} team,
 
 I run Who Goes First? (${origin}), a free site that answers one question players search for at the table: who starts? Each answer names the edition it applies to and links to your official rulebook as the source.
 
-We currently cover ${hub.rules.length} of your games, collected here: ${origin}/publishers/${hub.slug}/
+We currently cover ${hub.rules.length} of your games; players can look each one up at ${origin}/games/
 
 For example:
 ${list}

@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { hasRulePage, ruleArticle, ruleHref } from './rule-urls';
 
 const checked = [
   ['Звёзды Акариоса', 'Stars of Akarios', 'stars-of-akarios-crowd-ru-base-manual'],
@@ -18,7 +19,7 @@ for (const width of [320, 1280]) {
         ['spectacular-crowd-ru-base-manual', 'Spectacular', 'avf_1T19WUChTg', 'Заповедник. Исчезающие виды. Правила игры.pdf', 6],
         ['yami-crowd-ru-training-manual', 'Yami', 'zNyTWDsIvJsItA', 'Ями. Правила игры.pdf', 4],
       ] as const) {
-        await page.goto(`${baseURL}/games/${slug}/`);
+        await page.goto(hasRulePage(slug) ? `${baseURL}/games/${slug}/` : ruleArticle(slug));
         await expect(page.getByRole('heading', {level:1})).toHaveText(`Who goes first in ${name}?`);
         await expect(page.locator('article')).toContainText('English summary of the Russian');
         await expect(page.locator('.rule-answer')).toContainText(name === 'Spectacular' ? 'Players act simultaneously' : 'a human must start');
@@ -53,12 +54,12 @@ for (const width of [320, 1280]) {
         await expect(root.getByRole('searchbox')).toHaveValue(query);
         await expect(links).toHaveCount(1);
         await expect(home ? links.locator('span').first() : links).toHaveText(name);
-        await expect(links).toHaveAttribute('href', `/games/${slug}/`);
+        await expect(links).toHaveAttribute('href', ruleHref(slug));
         await links.click();
         await expect(page.getByRole('heading', {level:1})).toHaveText(`Who goes first in ${name}?`);
         await page.goBack();
         await expect(root.getByRole('searchbox')).toHaveValue(query);
-        await expect(links).toHaveAttribute('href', `/games/${slug}/`);
+        await expect(links).toHaveAttribute('href', ruleHref(slug));
         expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
       }
       for (const query of ['Великая библиотека', 'Брасс: Питтсбург']) {
@@ -72,7 +73,7 @@ for (const width of [320, 1280]) {
       await input.click();
       await input.press('ControlOrMeta+A');
       await input.pressSequentially('Ями');
-      await expect(links).toHaveAttribute('href', '/games/yami-crowd-ru-training-manual/');
+      await expect(links).toHaveAttribute('href', ruleHref('yami-crowd-ru-training-manual'));
       await input.press('ControlOrMeta+A');
       await input.press('Backspace');
       await expect(input).toHaveValue('');

@@ -1,3 +1,4 @@
+import { lookupLetter, lookupLetters, lookupPath } from './rule-path';
 import { getCatalog, getPrompts } from './content/catalog';
 import { getBoardGames } from './content/board-games';
 import { publisherHubs, themeHubs } from './content/hubs';
@@ -15,7 +16,7 @@ export const sitemapSections: SitemapSection[] = ['pages', 'rules', 'board-games
 export function sitemapEntries(): Record<SitemapSection, Entry[]> {
   const games = getCatalog(); const publishers = publisherHubsIndexed ? publisherHubs(games) : [];
   const pages = ['/', '/about/', '/fairness/', '/privacy/', '/tools/', '/choose-who-goes-first/', '/printable-game-night/', '/holiday-game-night/', '/finger-chooser/', '/coin-flip/', '/random-team-generator/', '/rock-paper-scissors/', '/dice-roller/', '/random-number-generator/', '/turn-order-generator/', '/score-keeper/', '/turn-timer/', '/random-letter-generator/', '/card-draw/', '/embed/', '/methods/spinner/', '/methods/cards/', '/methods/towers/', '/methods/straws/', '/methods/dice/', '/methods/coin/', '/methods/shells/', ...(process.env.DISABLE_BALLOON !== 'true' ? ['/methods/balloon/'] : []), ...(getPrompts().length ? ['/house-rules/'] : [])];
-  const hubs = [...(games.length ? ['/games/'] : []), ...themeHubs(games).map(hub => `/games/themes/${hub.slug}/`), ...(publishers.length ? ['/publishers/'] : []), ...publishers.map(hub => `/publishers/${hub.slug}/`), ...(games.some(randomRuleEligible) ? ['/ways-to-pick-who-goes-first/'] : [])];
+  const hubs = [...(games.length ? ['/games/'] : []), ...themeHubs(games).map(hub => `/games/themes/${hub.slug}/`), ...(publishers.length ? ['/publishers/'] : []), ...publishers.map(hub => `/publishers/${hub.slug}/`), ...(games.some(randomRuleEligible) ? ['/ways-to-pick-who-goes-first/'] : []), ...lookupLetters.filter(letter => games.some(game => lookupLetter(game.gameName) === letter)).map(lookupPath)];
   return {
     pages: [...pages, '/game-night-checklist/'].map(datedEntry),
     rules: games.filter(game => isRuleIndexed(game.slug)).map(game => ({ path: `/games/${game.slug}/`, lastmod: game.materiallyUpdatedAt ?? undefined })),

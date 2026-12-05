@@ -72,6 +72,8 @@ for (let index = 1; index <= 40; index++) {
   extra.approvedRevision = contentRevision(extra);
   writeFileSync(join(fixtureRoot, `src/content/games/${extra.id}.json`), JSON.stringify(extra));
 }
+// Only rules in indexed-rules.json keep their own page; the rest are answered on lookup pages.
+writeFileSync(join(fixtureRoot, 'src/lib/indexed-rules.json'), JSON.stringify({ note: 'Release fixture', rules: [{ slug: 'synthetic-fixture', addedAt: '2026-09-19', reason: 'release fixture' }] }));
 const prompt = promptSchema.parse({ id: 'synthetic-prompt', slug: 'synthetic-prompt', language: 'en', sourceType: 'original-house-rule', prompt: 'Which fictional test participant volunteers?', internalReviewNotes: 'PRIVATE_PROMPT_CANARY_8J2', status: 'approved', approvedBy: 'AUTOMATED FIXTURE ONLY — NOT HUMAN APPROVAL', approvedRevision: null, publishedAt: '2026-09-19', materiallyUpdatedAt: '2026-09-19' });
 prompt.approvedRevision = contentRevision(prompt);
 writeFileSync(join(fixtureRoot, 'src/content/prompts/synthetic-prompt.json'), JSON.stringify(prompt));
@@ -84,12 +86,22 @@ const answer = readFileSync(join(populated, 'games/synthetic-fixture/index.html'
 assert.match(readFileSync(join(populated, 'ways-to-pick-who-goes-first/index.html'), 'utf8'), /content="noindex, follow"/);
 assert.match(answer, /This synthetic answer exists only/);
 assert.match(answer, /publisher.example.org/);
-// Approved content stays public, but these invented slugs are deliberately not
-// in the production search allowlist. Approval alone must not make them indexable.
-assert.match(answer, /content="noindex, follow"/);
+// A rule on the page allowlist gets its own indexable page. Approval alone does not:
+// the other invented rules are answered on their lookup page and their old URLs redirect there.
+assert.match(answer, /content="index, follow"/);
 assert.ok(answer.includes(`<link rel="canonical" href="${origin}/games/synthetic-fixture/">`));
 assert.doesNotMatch(answer, /PRIVATE_BUILD_CANARY|AUTOMATED FIXTURE|astro-island|component-url/);
-assert.doesNotMatch(readFileSync(join(populated, 'sitemap.xml'), 'utf8'), /\/games\/synthetic-(?:fixture|scale-\d+)\//);
+assert.ok(!existsSync(join(populated, 'games/synthetic-scale-1/index.html')));
+const lookup = readFileSync(join(populated, 'games/letter/s/index.html'), 'utf8');
+assert.match(lookup, /id="synthetic-scale-1"/);
+assert.match(lookup, /This synthetic answer exists only/);
+assert.match(lookup, /href="\/games\/synthetic-fixture\/"/);
+assert.doesNotMatch(lookup, /PRIVATE_BUILD_CANARY|AUTOMATED FIXTURE/);
+assert.equal(JSON.parse(readFileSync(join(populated, 'rule-redirects.json'), 'utf8'))['synthetic-scale-1'], '/games/letter/s/#synthetic-scale-1');
+const populatedSitemap = readFileSync(join(populated, 'sitemap.xml'), 'utf8');
+assert.match(populatedSitemap, /\/games\/synthetic-fixture\//);
+assert.match(populatedSitemap, /\/games\/letter\/s\//);
+assert.doesNotMatch(populatedSitemap, /\/games\/synthetic-scale-\d+\//);
 assert.match(readFileSync(join(populated, 'sitemap.xml'), 'utf8'), /\/house-rules\//);
 assert.match(readFileSync(join(populated, 'house-rules/index.html'), 'utf8'), /Which fictional test participant volunteers/);
 assert.doesNotMatch(readFileSync(join(populated, 'house-rules/index.html'), 'utf8'), /PRIVATE_PROMPT_CANARY/);
@@ -108,23 +120,22 @@ for (const file of ['index.html', '404.html', ...['balloon', 'spinner', 'cards',
   assert.doesNotMatch(html, /data-ads="on"|src="\/analytics-consent\.js"|data-analytics-consent/);
 }
 const growthAnswer = readFileSync(join(monetized, 'games/synthetic-fixture/index.html'), 'utf8');
-assert.match(growthAnswer, /content="noindex, follow"/);
+assert.match(growthAnswer, /content="index, follow"/);
 assert.equal([...growthAnswer.matchAll(/<ins\b[^>]*data-ad-slot=/g)].length, 1);
 assert.ok(growthAnswer.indexOf('class="rule-ad"') > growthAnswer.indexOf('class="source-actions"'));
 assert.match(growthAnswer, /height:250px/);
 assert.match(growthAnswer, /data-ads="on"/);
 assert.match(growthAnswer, /\/og\/synthetic-fixture\.png/);
-assert.match(growthAnswer, /href="\/publishers\/test-fixture\/"/);
 // Rule-page game-buy boxes are intentionally disabled during search recovery,
-// even when the fixture provides an Amazon tag.
-assert.doesNotMatch(growthAnswer, /rel="sponsored nofollow noopener"|amazon\.com\/s\?/);
+// even when the fixture provides an Amazon tag. Publisher hubs were removed in December 2026.
+assert.doesNotMatch(growthAnswer, /rel="sponsored nofollow noopener"|amazon\.com\/s\?|\/publishers\//);
 assert.match(growthAnswer, /Support the site/);
 assert.match(growthAnswer, /Privacy choices/);
 assert.doesNotMatch(growthAnswer.match(/<p class="rule-answer">([^]*?)<\/p>/)![1]!, /<a\b/);
-const publisher = readFileSync(join(monetized, 'publishers/test-fixture/index.html'), 'utf8');
-assert.match(publisher, /content="noindex, follow"/);
-assert.ok(publisher.includes(`<link rel="canonical" href="${origin}/publishers/test-fixture/">`));
-assert.doesNotMatch(readFileSync(join(monetized, 'sitemap.xml'), 'utf8'), /\/(?:games\/synthetic-(?:fixture|scale-\d+)|publishers\/test-fixture)\//);
+// Publisher hubs were removed; their URLs redirect to the game index.
+assert.ok(!existsSync(join(monetized, 'publishers/test-fixture/index.html')));
+assert.match(readFileSync(join(monetized, '_redirects'), 'utf8'), /^\/publishers\/\* \/games\/ 301$/m);
+assert.doesNotMatch(readFileSync(join(monetized, 'sitemap.xml'), 'utf8'), /\/(?:games\/synthetic-scale-\d+|publishers\/test-fixture)\//);
 const disabled = build('balloon-disabled', { DISABLE_BALLOON: 'true' });
 assert.doesNotMatch(readFileSync(join(disabled, 'index.html'), 'utf8'), /href="\/methods\/balloon\/"|value="balloon"/);
 const disabledBalloon = readFileSync(join(disabled, 'methods/balloon/index.html'), 'utf8');

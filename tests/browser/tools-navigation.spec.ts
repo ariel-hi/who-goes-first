@@ -55,7 +55,7 @@ for (const width of [320, 1280]) {
     const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width, height: 844 } });
     try {
       const page = await context.newPage();
-      await page.goto(baseURL + '/games/azul-2018-en/');
+      await page.goto(baseURL + '/games/azul-master-chocolatier-next-move-en-2022/');
       const nav = page.getByRole('navigation', { name: 'Main navigation', exact: true });
       const link = nav.getByRole('link', { name: 'Tools', exact: true });
       expect((await link.boundingBox())!.height).toBeGreaterThanOrEqual(44);

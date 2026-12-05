@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { getBrowseShelves, shelfHref } from '../../src/lib/content/board-game-browse';
+import { ruleHref } from './rule-urls';
 
 const identities = [
   ['273910', 'Stars of Akarios', 'stars-of-akarios-crowd-ru-base-manual'], ['322421', 'Aqua Garden', 'aqua-garden-uchibacoya-en-rulebook'],
@@ -37,7 +38,7 @@ for (const width of [320, 1280]) {
       await expect(row).toHaveAttribute('data-has-rule', String(slug !== null));
       if (slug) {
         const link = row.locator('a');
-        await expect(link).toHaveAttribute('href', `/games/${slug}/`);
+        await expect(link).toHaveAttribute('href', ruleHref(slug));
         await expect(link).toContainText(name);
         await expect(row.locator('summary')).toHaveCount(0);
         await link.focus();
@@ -68,7 +69,7 @@ for (const width of [320, 1280]) {
         await expect(row).toHaveAttribute('data-has-rule', String(slug !== null));
         if (slug) {
           const link = row.locator('a');
-          await expect(link).toHaveAttribute('href', `/games/${slug}/`);
+          await expect(link).toHaveAttribute('href', ruleHref(slug));
           await expect(link).toContainText(name);
           await expect(row.locator('summary')).toHaveCount(0);
           await link.click();

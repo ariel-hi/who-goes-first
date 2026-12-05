@@ -1,4 +1,5 @@
 ---
+import { rulePath } from '../lib/rule-path';
 import type { PublicRule } from '../lib/content/schema';
 
 interface Props { games: PublicRule[]; compact?: boolean }
@@ -28,16 +29,16 @@ const links = compact ? shortcuts : shortcuts.filter(rule => !answerSlugs.has(ru
   <p class="shortcuts-intro">Choose the reviewed edition that matches your game. Open its rule details for setup notes and the publisher source.</p>
   {answers.length > 0 && <ul class="shortcuts-grid shortcuts-answers">
     {answers.map(rule => <li class="shortcut">
-        <h3><a href={`/games/${rule.slug}/`}>{rule.gameName}</a></h3>
+        <h3><a href={rulePath(rule)}>{rule.gameName}</a></h3>
         <p class="shortcut-edition">{rule.editionLabel}</p>
         <p class="shortcut-answer">{rule.firstPlayerRule}</p>
-        <a class="shortcut-source" href={`/games/${rule.slug}/`}>Rule details &amp; source<span class="sr-only"> for {rule.gameName}</span><span aria-hidden="true"> →</span></a>
+        <a class="shortcut-source" href={rulePath(rule)}>Rule details &amp; source<span class="sr-only"> for {rule.gameName}</span><span aria-hidden="true"> →</span></a>
     </li>)}
   </ul>}
   {links.length > 0 && <>
     {!compact && <h3 class="shortcuts-more-heading">More starting rules</h3>}
     <ul class="shortcuts-grid shortcuts-links">
-      {links.map(rule => <li class="shortcut"><a class="shortcut-compact-link" href={`/games/${rule.slug}/`}><strong>{rule.gameName}</strong><span class="shortcut-edition">{rule.editionLabel}</span></a></li>)}
+      {links.map(rule => <li class="shortcut"><a class="shortcut-compact-link" href={rulePath(rule)}><strong>{rule.gameName}</strong><span class="shortcut-edition">{rule.editionLabel}</span></a></li>)}
     </ul>
   </>}
 </section>}

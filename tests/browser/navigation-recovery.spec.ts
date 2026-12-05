@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { ruleHref } from './rule-urls';
 
 for (const width of [320, 1280]) {
   test(`rules search survives reload and native article Back at ${width}px`, async ({ page, baseURL }, testInfo) => {
@@ -27,7 +28,7 @@ for (const width of [320, 1280]) {
     await expect(matches).toHaveCount(3);
     expect(await matches.evaluateAll(links => links.map(link => link.getAttribute('href')))).toEqual(hrefs);
     await matches.first().click();
-    await expect(page).toHaveURL(/\/games\/azul-2018-en\/$/);
+    await expect(page).toHaveURL(new RegExp(`${ruleHref('azul-2018-en')}$`));
     await page.goBack();
     await expect(search).toHaveValue('Azul');
     await expect(matches).toHaveCount(3);
@@ -96,7 +97,7 @@ test('rules bookmarks restore Unicode and keep ordinary anchors separate', async
   const search = directory.getByRole('searchbox');
   await page.goto(`/games/#q=${encodeURIComponent('Последний Титан')}`);
   await expect(search).toHaveValue('Последний Титан');
-  await expect(directory.locator('[data-search-results] li a')).toHaveAttribute('href', '/games/final-titan-gaga-2026-ru-main/');
+  await expect(directory.locator('[data-search-results] li a')).toHaveAttribute('href', ruleHref('final-titan-gaga-2026-ru-main'));
   const query = '四季 + &filter=rules 🧩';
   await search.fill(query);
   await expect.poll(() => new URL(page.url()).hash).toBe(`#q=${encodeURIComponent(query)}`);

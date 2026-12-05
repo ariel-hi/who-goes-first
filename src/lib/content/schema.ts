@@ -31,7 +31,7 @@ export const ruleImageSchema = z.object({
 export type RuleImage = z.infer<typeof ruleImageSchema>;
 export const ruleSchema = z.object({
   ...identity, ...approval,
-  slug: identity.slug.refine(value => value !== 'themes', 'The rule slug themes is reserved for theme hubs'),
+  slug: identity.slug.refine(value => value !== 'themes' && value !== 'letter', 'The rule slugs themes and letter are reserved for hub and lookup pages'),
   gameName: nonempty, aliases: z.array(nonempty), editionLabel: nonempty,
   image: ruleImageSchema.optional(),
   additionalImages: z.array(ruleImageSchema).max(3).optional(),

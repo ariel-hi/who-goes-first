@@ -1,4 +1,5 @@
 ---
+import { rulePath } from '../lib/rule-path';
 import Layout from '../layouts/Layout.astro';
 import PickerShell from '../components/PickerShell.astro';
 import RuleLookup from '../components/RuleLookup.astro';
@@ -29,7 +30,7 @@ const title = 'Who Goes First? Random First Player Picker';
       <section class="home-rules" aria-labelledby="home-rules-heading">
         <h2 id="home-rules-heading">Playing a specific game?</h2>
         {approved.length > 0 && <RuleLookup ruleCount={approved.length} />}
-        {quickRules.length > 0 && <nav class="home-quick-rules" aria-label="Quick game rules"><ul>{quickRules.map(rule => <li><a href={`/games/${rule.slug}/`}>{rule.gameName}</a></li>)}</ul></nav>}
+        {quickRules.length > 0 && <nav class="home-quick-rules" aria-label="Quick game rules"><ul>{quickRules.map(rule => <li><a href={rulePath(rule)}>{rule.gameName}</a></li>)}</ul></nav>}
         <HomeRandomRule games={approved} />
         <ul class="home-rules-links">
           <li><a href="/house-rules/">Fun questions</a></li>

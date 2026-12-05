@@ -22,7 +22,8 @@ test('the rules library downloads random answers on demand and recovers from a f
   expect(requests).toBe(2);
   const game = await page.locator('[data-rule-game]').textContent();
   await page.locator('[data-rule-link]').click();
-  await expect(page.locator('h1')).toContainText(game!);
+  // Rules without their own page open on their lookup entry.
+  await expect(page.locator('main')).toContainText(game!);
 });
 
 for (const width of [320, 1280]) test(`the homepage has one usable random-rule panel at ${width}px`, async ({ page }) => {

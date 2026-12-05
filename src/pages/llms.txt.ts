@@ -1,3 +1,4 @@
+import { rulePath } from '../lib/rule-path';
 import { getCatalog } from '../lib/content/catalog';
 import { siteSettings } from '../lib/site';
 // A plain-text map for AI answer engines (llmstxt.org): what the site answers and where.
@@ -29,7 +30,7 @@ export function GET() {
     `- [Ways to pick who goes first](${url}/ways-to-pick-who-goes-first/): starting rules from real rulebooks that work for any game`,
     '',
     '## Who goes first in each game',
-    ...rules.map(rule => `- [${rule.gameName} (${rule.editionLabel})](${url}/games/${rule.slug}/): ${rule.firstPlayerRule.replace(/\s+/g, ' ')}`),
+    ...rules.map(rule => `- [${rule.gameName} (${rule.editionLabel})](${url}${rulePath(rule)}): ${rule.firstPlayerRule.replace(/\s+/g, ' ')}`),
     '',
   ];
   return new Response(lines.join('\n'), { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });

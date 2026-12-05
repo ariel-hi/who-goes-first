@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { ruleHref } from './rule-urls';
 
 test('mobile search and question choice appear before sharing', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
@@ -22,7 +23,7 @@ test('mobile search and question choice appear before sharing', async ({ page })
 
 test('the Go rule link shows the edition that gives its short title context', async ({ page }) => {
   await page.goto('/games/');
-  const link = page.locator('.game-list a[href="/games/go-bga-tournament-rules-2009-en/"]');
+  const link = page.locator(`.game-list a[href="${ruleHref('go-bga-tournament-rules-2009-en')}"]`);
   await expect(link).toContainText('Go');
   await expect(link.locator('small')).toContainText('BGA Tournament rules');
 });

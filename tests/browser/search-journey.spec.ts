@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { DEV } from './urls';
+import { ruleHref } from './rule-urls';
 
 for (const width of [320, 1280]) {
   test(`starting-rule search leads the page and reveals matches directly at ${width}px`, async ({ page }) => {
@@ -35,7 +36,7 @@ test('repeated rule searches retain ranked links and clearing restores the compl
   const aliases = await matches.evaluateAll(links => links.map(link => link.getAttribute('href')));
   await search.fill('Azl');
   await expect(matches).toHaveCount(1);
-  await expect(matches.first()).toHaveAttribute('href', '/games/azul-2018-en/');
+  await expect(matches.first()).toHaveAttribute('href', ruleHref('azul-2018-en'));
   await search.fill('TTR');
   await expect(matches).toHaveCount(4);
   expect(await matches.evaluateAll(links => links.map(link => link.getAttribute('href')))).toEqual(aliases);
@@ -44,14 +45,14 @@ test('repeated rule searches retain ranked links and clearing restores the compl
   await expect(rules.locator('[data-search-results]')).toBeHidden();
   expect(await rules.locator('[data-rule-groups] .game-list a').evaluateAll(links => links.map(link => link.getAttribute('href')))).toEqual(original);
   await search.fill('Azul');
-  await expect(matches.first()).toHaveAttribute('href', '/games/azul-2018-en/');
+  await expect(matches.first()).toHaveAttribute('href', ruleHref('azul-2018-en'));
   // Windows WebKit skips anchors on Tab; still require native link focus and
   // keyboard activation. Chromium/Firefox additionally verify sequential order.
   if (browserName === 'webkit') await matches.first().focus();
   else await search.press('Tab');
   await expect(matches.first()).toBeFocused();
   await page.keyboard.press('Enter');
-  await expect(page).toHaveURL(/\/games\/azul-2018-en\/$/);
+  await expect(page).toHaveURL(new RegExp(`${ruleHref('azul-2018-en')}$`));
 });
 
 test('home search ranks prepared names, aliases and edition labels across repeated input', async ({ page }) => {

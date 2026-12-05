@@ -1,3 +1,4 @@
+import { rulePath } from './rule-path';
 import { getCatalog } from './content/catalog';
 import { ruleHeading } from './rule-copy';
 import { siteSettings } from './site';
@@ -13,7 +14,7 @@ export function rssFeed(limit = 30): Response {
       .toSorted((a, b) => b.materiallyUpdatedAt!.localeCompare(a.materiallyUpdatedAt!))
       .slice(0, limit)
       .map(rule => {
-        const url = `${settings.url}/games/${rule.slug}/`;
+        const url = `${settings.url}${rulePath(rule)}`;
         const pubDate = new Date(`${rule.materiallyUpdatedAt}T00:00:00Z`).toUTCString();
         return `<item><title>${escape(ruleHeading(rule.gameName))}</title><link>${url}</link><guid>${url}</guid><pubDate>${pubDate}</pubDate><description>${escape(rule.firstPlayerRule)}</description></item>`;
       }).join('')

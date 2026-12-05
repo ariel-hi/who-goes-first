@@ -1,4 +1,5 @@
 ---
+import { rulePath } from '../lib/rule-path';
 import Layout from '../layouts/Layout.astro';
 import SharePage from '../components/SharePage.astro';
 import { getCatalog } from '../lib/content/catalog';
@@ -21,7 +22,7 @@ const count = shelves.reduce((total, shelf) => total + shelf.rules.length, 0);
     <h1>Holiday family game night: who goes first?</h1>
     <p class="lede">Big family gatherings bring out the classics, and the argument over who starts. Here is the official starting rule for {count} games that show up at holiday tables, each linked to its publisher’s rulebook.</p>
     <p>No rule handy, or a mixed group that wants to keep it simple? <a href="/">Open the free first-player picker</a> and let a fair random draw decide.</p>
-    {shelves.map(shelf => <section><h2>{shelf.heading}</h2><p>{shelf.intro}</p><ul class="similar-rules">{shelf.rules.map(rule => <li><a href={`/games/${rule.slug}/`}>{rule.gameName}</a><small>{rule.firstPlayerRule}</small></li>)}</ul></section>)}
+    {shelves.map(shelf => <section><h2>{shelf.heading}</h2><p>{shelf.intro}</p><ul class="similar-rules">{shelf.rules.map(rule => <li><a href={rulePath(rule)}>{rule.gameName}</a><small>{rule.firstPlayerRule}</small></li>)}</ul></section>)}
     <h2>Tools for a crowded table</h2>
     <ul>
       <li><a href="/random-team-generator/">Random team generator</a>: split cousins, siblings and in-laws into fair teams.</li>

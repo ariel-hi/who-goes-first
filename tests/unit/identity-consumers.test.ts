@@ -1,3 +1,4 @@
+import { rulePath } from '../../src/lib/rule-path';
 import { expect, test } from 'vitest';
 import { accepted, assignment, empty, gameId, legacy, rule, publisherJourneyFixture } from '../fixtures/publisher-identities';
 import { createIdentityRegistry } from '../../src/lib/content/identity-registry';
@@ -30,9 +31,9 @@ test('an explicitly attached no-BGG identity reaches the same article through sh
   const games = buildBoardGames(registry, [edition], [], { formatVersion: 1, records: [assignment(identity, edition)] });
   const browse = buildBrowseShelves(games), game = browse.games.find(game => game.identityId === gameId)!;
   expect(browse.shelves.flatMap(shelf => shelf.games).filter(game => game.identityId === gameId)).toHaveLength(1);
-  expect(boardGameHref(game)).toBe('/games/offline-fixture-rule/');
+  expect(boardGameHref(game)).toBe(rulePath(game.rules[0]!));
   const entry = directorySearchEntries(browse.games).find(entry => entry.id === gameId)!;
-  expect(entry).toMatchObject({ ruleCount: 1, terms: expect.arrayContaining(['Offline alternate']), href: '/games/offline-fixture-rule/', reference: { label: 'Publisher reference' } });
+  expect(entry).toMatchObject({ ruleCount: 1, terms: expect.arrayContaining(['Offline alternate']), href: rulePath(game.rules[0]!), reference: { label: 'Publisher reference' } });
   expect(entry).not.toHaveProperty('bggId');
   expect(directoryEntryLinks(entry)).toMatchObject({ href: boardGameHref(game), numericId: undefined });
   expect(JSON.stringify(entry)).not.toMatch(/boardgamegeek|identityEvidence|acceptedRevision|identityRevision|sha256|reviewedBy/);

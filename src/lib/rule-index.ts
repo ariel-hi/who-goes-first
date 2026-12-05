@@ -3,6 +3,8 @@ export interface RuleIndexEntry {
   a: string[];
   e: string;
   s: string;
+  /** Where the rule is answered: its own page or its lookup-page anchor. */
+  h?: string;
   r: string;
   p: boolean;
 }

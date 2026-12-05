@@ -1,10 +1,7 @@
 import { test, expect, type Locator, type Page } from '@playwright/test';
+import { ruleHref } from './rule-urls';
 
-const azulLinks = [
-  '/games/azul-2018-en/',
-  '/games/azul-master-chocolatier-next-move-en-2022/',
-  '/games/azul-sintra-next-move-en-2024/',
-];
+const azulLinks = ['azul-2018-en', 'azul-master-chocolatier-next-move-en-2022', 'azul-sintra-next-move-en-2024'].map(ruleHref);
 
 async function nativeType(input: Locator, value: string) {
   await input.click();
@@ -153,7 +150,7 @@ for (const width of [320, 1280]) {
     expect(indexRequests).toHaveLength(1);
     await links.first().focus();
     await page.keyboard.press('Enter');
-    await expect(page).toHaveURL(/\/games\/azul-2018-en\/$/);
+    await expect(page).toHaveURL(new RegExp(`${ruleHref('azul-2018-en')}$`));
     await page.goBack();
     await expect(input).toHaveValue('Azul');
     await expect(links).toHaveCount(3);

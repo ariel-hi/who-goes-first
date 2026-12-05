@@ -41,6 +41,6 @@ test('letter shelves keep the full static catalog usable without JavaScript', as
     await expect(z).toHaveAttribute('open', '');
     await expect(z.locator('.game-list a').first()).toBeVisible();
     await z.locator('.game-list a').first().click();
-    await expect(page).toHaveURL(/\/games\/[^/]+\/$/);
+    await expect(page).toHaveURL(/\/games\/(?:[^/]+\/|letter\/[a-z0-9-]+\/#[a-z0-9-]+)$/);
   } finally { await context.close(); }
 });
