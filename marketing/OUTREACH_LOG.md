@@ -35,8 +35,8 @@ Sent by the `publisher-outreach` scheduled task under the 2026-11-30 controls. E
 | AMIGO | info@amigo-spiele.de | amigo-spiele.de site footer | 8 | sent |
 | dV Giochi | info@dvgames.com | dvgiochi.com/contatti/ (Servizio clienti) | 10 | sent |
 | Board & Dice | contact@boardanddice.com | boardanddice.com/about/contact-us/ | 8 | sent |
-| Renegade Game Studios | customerservice@renegadegames.com | renegadegamestudios.com/customer-service | 8 | sent |
-| Helvetiq | info@helvetiq.ch | helvetiq.com/pages/contact | 7 | sent |
+| Renegade Game Studios | customerservice@renegadegames.com | renegadegamestudios.com/customer-service | 8 | sent; auto-acknowledgement Dec 2 |
+| Helvetiq | info@helvetiq.ch | helvetiq.com/pages/contact | 7 | sent; human reply Dec 4 (polite thanks, no link or correction) |
 | Looney Labs | thelab@looneylabs.com | looneylabs.com/contact-us | 7 | sent |
 | dlp games | info@dlp-games.de | dlp-games.de site footer | 5 | sent |
 
@@ -71,5 +71,7 @@ Verified media candidates: ABACUSSPIELE, Eagle-Gryphon, IELLO and Blue Orange US
 - 2026-10-16 Claude scheduled `publisher-outreach` run: **reply check not done (fourth run in a row)**. Gmail `/mail/u/0/` in Chrome is still hirschberg.ariel@gmail.com, not edamame.makers@gmail.com, so the run stopped as instructed. Replies and bounces since Oct 6 remain unchecked. **No batch 2 sent:** the paused controls are unchanged and Ariel's Oct 2 decision is still pending.
 
 - 2026-12-02 Claude scheduled `publisher-outreach` run (edamame.makers@gmail.com confirmed in the Gmail title; searched all folders for the subject, bounce terms and the eight Batch 1 domains): no human reply, correction, stop request or publisher bounce from Batch 1. Allplay's sent thread and auto-acknowledgement have aged out of Trash. The only bounce is still the unrelated CopySprig one. Controls allowed a batch, so **Batch 2 was sent** (table above).
+
+- 2026-12-05 Claude scheduled `publisher-outreach` run (edamame.makers@gmail.com confirmed in the Gmail title; searched all folders, last 6–7 days, for the subject, bounce terms and the ten Batch 2 domains). **Helvetiq** (Halyna, Dec 4): short human reply thanking us and wishing the project well; no correction, no link promised, no question, so nothing to answer. **Renegade Game Studios** (Dec 2): automatic "we received your email" acknowledgement only. No reply yet from Schmidt Spiele, AMIGO, dV Giochi, Board & Dice, Looney Labs or dlp games. No bounce, spam complaint or stop request (the only bounce-search hits were unrelated Jest build notices). **No batch 3 sent:** today is Saturday and the controls allow weekday batches only. The Dec 3 and Dec 4 runs left no log entry or batch file, so batch 3 has not been sent yet; the next weekday run (Mon Dec 7) may send it from the candidate queue.
 
 - 2026-10-04: Bluesky holiday post https://bsky.app/profile/whogoesfirst.fun/post/3mwkexx3uws2q
