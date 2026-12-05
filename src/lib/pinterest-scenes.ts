@@ -633,4 +633,25 @@ export const sceneCampaigns: { slot?: number; replaces?: string; id: string; pat
     campaign: 'scene_pebble_terrarium_picker',
     art: { seed: 'pebble-terrarium-picker', scene: 'pebble-terrarium', kicker: 'A fresh start for the table', title: 'Who starts\nthis round?', body: 'Give each player one equal chance.', cta: 'Try the free player picker' },
   },
+  {
+    id: 'scene-marigold-amphitheater-picker', path: '/',
+    title: 'Marigold amphitheater: draw a fair first player',
+    description: 'Original AI-created miniature marigold amphitheater with a fully supported curved stone path and four separate painted wooden pawns. Enter each player once and draw a starter with equal chance in the free browser picker. Fantasy artwork, not a commercial game.',
+    campaign: 'scene_marigold_amphitheater_picker',
+    art: { seed: 'marigold-amphitheater-picker', scene: 'marigold-amphitheater', kicker: 'A new round begins', title: 'Who starts\nthis game?', body: 'Give every player one equal chance.', cta: 'Try the free player picker' },
+  },
+  {
+    id: 'scene-paper-marbling-score', path: '/score-keeper/',
+    title: 'Paper marbling table: keep game-night score',
+    description: 'Original AI-created paper-marbling tabletop with a blank score sheet, plain counters and three separate wooden pawns on a dry shelf. Add players and update points in the free browser score keeper. Fantasy artwork, not a commercial game.',
+    campaign: 'scene_paper_marbling_score',
+    art: { seed: 'paper-marbling-score', scene: 'paper-marbling', kicker: 'Keep the score in view', title: 'Every point\nhas a place.', body: 'Add players and update points.', cta: 'Try the free score keeper' },
+  },
+  {
+    id: 'scene-festival-drum-plaza-teams', path: '/random-team-generator/',
+    title: 'Festival drum plaza: split into random teams',
+    description: 'Original AI-created miniature festival plaza with two supported timber platforms, a sturdy bridge and four painted wooden pawns. Enter names and shuffle into balanced random teams with the free browser tool. Fantasy artwork, not a commercial game.',
+    campaign: 'scene_festival_drum_plaza_teams',
+    art: { seed: 'festival-drum-plaza-teams', scene: 'festival-drum-plaza', kicker: 'Bring the table together', title: 'Shuffle into\nteams.', body: 'Split your group at random.', cta: 'Try the free team maker' },
+  },
 ];
