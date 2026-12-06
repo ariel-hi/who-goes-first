@@ -37,6 +37,13 @@ describe('removed rule URL redirects', () => {
     expect(response.headers.get('Location')).toBe('https://whogoesfirst.fun/games/letter/o/#old-game');
   });
 
+  test.each(['/games/old-game', '/games/old-game/'])('preserves campaign parameters and the lookup anchor for %s', async path => {
+    const query = '?utm_source=pinterest&utm_medium=organic_social&utm_campaign=old%20game&item=one&item=two&empty=';
+    const { response } = await run(`${path}${query}`);
+    expect(response.status).toBe(301);
+    expect(response.headers.get('Location')).toBe(`https://whogoesfirst.fun/games/letter/o/${query}#old-game`);
+  });
+
   test('kept pages, other paths and unsafe targets fall through to the static site', async () => {
     expect((await run('/games/kept-game/')).passed).toBe(true);
     expect((await run('/games/letter/o/')).passed).toBe(true);

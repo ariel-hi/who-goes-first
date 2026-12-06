@@ -21,7 +21,11 @@ export async function onRequest(context) {
         if (response.ok) redirects = await response.json();
       }
       const target = redirects && Object.hasOwn(redirects, match[1]) ? redirects[match[1]] : undefined;
-      if (typeof target === 'string' && target.startsWith('/games/letter/')) return Response.redirect(new URL(target, url.origin).href, 301);
+      if (typeof target === 'string' && target.startsWith('/games/letter/')) {
+        const destination = new URL(target, url.origin);
+        destination.search = url.search;
+        return Response.redirect(destination.href, 301);
+      }
     }
   } catch {
     // Serve the static response below.
