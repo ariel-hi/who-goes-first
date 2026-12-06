@@ -46,6 +46,8 @@ test('scene launch respects the daily cap and does not release scenes early', ()
     '2026-12-10', '2026-12-10', '2026-12-10',
     '2026-12-10', '2026-12-11', '2026-12-11', '2026-12-11',
     '2026-12-12', '2026-12-12', '2026-12-12',
+    '2026-12-13', '2026-12-13', '2026-12-13', '2026-12-13', '2026-12-13',
+    '2026-12-14',
   ]);
   expect(queue.slice(0, 118).at(-1)?.date).toBe('2026-10-24');
   expect(queue.slice(0, 148).at(-1)?.date).toBe('2026-10-30');
@@ -224,9 +226,15 @@ test('scene launch respects the daily cap and does not release scenes early', ()
     ['scene-festival-drum-plaza-teams', '2026-12-12'],
     ['tool-next-host-draw-dec', '2026-12-12'],
     ['guide-print-table-checklist-dec', '2026-12-12'],
+    ['scene-cypress-fountain-picker', '2026-12-13'],
+    ['scene-letterpress-score', '2026-12-13'],
+    ['scene-saffron-terraces-teams', '2026-12-13'],
+    ['scene-agate-circle-number', '2026-12-13'],
+    ['scene-linen-planning-checklist', '2026-12-13'],
+    ['scene-kite-pavilion-order', '2026-12-14'],
   ]);
-  expect(queue).toHaveLength(349);
-  expect(queue.at(-1)?.date).toBe('2026-12-12');
+  expect(queue).toHaveLength(355);
+  expect(queue.at(-1)?.date).toBe('2026-12-14');
   expect(releasedPins(new Date('2026-10-06T23:59:59Z')).some(pin => pin.art.scene)).toBe(false);
   expect(releasedPins(new Date('2026-11-19T13:06:59Z')).some(pin => pin.id === 'scene-sunflower-boardwalk-picker')).toBe(false);
   expect(releasedPins(new Date('2026-11-19T13:07:00Z')).some(pin => pin.id === 'scene-sunflower-boardwalk-picker')).toBe(true);
