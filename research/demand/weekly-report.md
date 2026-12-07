@@ -1,8 +1,8 @@
-# Weekly growth report — 2026-12-06
+# Weekly growth report — 2026-12-07
 
 ## Search (Google, last 7 days of final data vs the 7 before)
 - Clicks: **0** (new)
-- Impressions: **14** (+180%)
+- Impressions: **9** (+0%)
 - Published rules: 1339
 
 [Exact sitewide, page and visible page/query comparisons](search-performance.json): available. Missing rows are not zero or proof of new/disappearing rankings.
@@ -18,7 +18,7 @@
 
 The Search Console API does not provide the Sitemaps report's fetch label. Zero errors without a download timestamp does not establish a successful read; check the Sitemaps UI for fetch errors.
 - /: PASS; Submitted and indexed; last crawl 2026-11-30T10:56:04Z; fetch SUCCESSFUL.
-- /games/: NEUTRAL; Crawled - currently not indexed; last crawl 2026-10-04T03:44:27Z; fetch SUCCESSFUL.
+- /games/: NEUTRAL; Crawled - currently not indexed; last crawl 2026-12-06T20:38:02Z; fetch SUCCESSFUL.
 - /board-games/: NEUTRAL; Crawled - currently not indexed; last crawl 2026-10-14T13:43:44Z; fetch SUCCESSFUL.
 - /games/catan-2020-en/: NEUTRAL; Crawled - currently not indexed; last crawl 2026-10-17T18:25:35Z; fetch SUCCESSFUL.
 - /games/ticket-to-ride-2015-en/: NEUTRAL; Crawled - currently not indexed; last crawl 2026-09-27T08:19:27Z; fetch SUCCESSFUL.
@@ -29,8 +29,8 @@ The Search Console API does not provide the Sitemaps report's fetch label. Zero 
 
 This checks 9 named URLs in Google's indexed data, not the current live pages or the full site.
 
-## Traffic (GA4, 2026-11-05 through 2026-12-04)
-- Sessions: **1,054** · Screen/page views: **1,090** · Users: 1,056
+## Traffic (GA4, 2026-11-06 through 2026-12-05)
+- Sessions: **1,139** · Screen/page views: **1,175** · Users: 1,141
 - Screen/page views per session: 1.03
 
 The live-hostname measurement guard began on 2026-09-28; known CI contamination from earlier dates is excluded. These are GA4 reported sessions; live tests, bots and analytics choices can affect them, so they do not establish verified human traffic. Reports use explicit dates with two UTC days of lag; GA4 dates follow the property's reporting time zone and recent data may still change.
@@ -38,21 +38,21 @@ The live-hostname measurement guard began on 2026-09-28; known CI contamination 
 
 
 ## Traffic acquisition (GA4)
-- Direct: 1,037 reported row sessions, 14 engaged row sessions.
+- Direct: 1,122 reported row sessions, 14 engaged row sessions.
 - Organic Search: 17 reported row sessions, 2 engaged row sessions.
 - Referral: 2 reported row sessions, 0 engaged row sessions.
 
 Top source / medium pairs:
-- \(direct\) / \(none\) (Direct): 1,037 reported row sessions.
+- \(direct\) / \(none\) (Direct): 1,122 reported row sessions.
 - bing / organic (Organic Search): 9 reported row sessions.
 - duckduckgo / organic (Organic Search): 4 reported row sessions.
 - google / organic (Organic Search): 3 reported row sessions.
 - go\.bsky\.app / referral (Referral): 2 reported row sessions.
 
-Dimension rows sum to 1,056, which is 2 above the undimensioned 1,054 sessions. Do not add row counts or interpret them as unique-session shares. Engaged sessions are GA4 sessions lasting over 10 seconds, recording a key event, or showing at least two pages/screens. These are reported sessions, not verified human visitors or revenue.
+Dimension rows sum to 1,141, which is 2 above the undimensioned 1,139 sessions. Do not add row counts or interpret them as unique-session shares. Engaged sessions are GA4 sessions lasting over 10 seconds, recording a key event, or showing at least two pages/screens. These are reported sessions, not verified human visitors or revenue.
 
 ## Affiliate link opens (GA4)
-- Amazon link opens: **0** reported events (2026-11-05 through 2026-12-04).
+- Amazon link opens: **0** reported events (2026-11-06 through 2026-12-05).
 
 Measurement began on 2026-09-28; that first day is partial. Analytics choices can suppress events. Opens are not verified purchases, commissions, or revenue.
 
@@ -61,8 +61,8 @@ Official policies checked 2026-09-28; confirm current requirements before an app
 
 | Network | Published minimum | Available observation | Status / unassessed requirements |
 | --- | --- | --- | --- |
-| Journey by Mediavine | 1,000 Tier 1-country sessions within 30 days | 1,054 total sessions; Tier 1 sessions unknown | Unknown — Tier 1 sessions not collected. Grow, original content, content quality and traffic standards unassessed. |
-| Raptive | 25,000 monthly pageviews within 30 days | 1,090 GA4 screenPageViews; qualifying-country share unknown | Observed views below the minimum. US/CA/UK/AU/NZ requirement: 50% at 25,000–99,999 website pageviews; 40% at 100,000+. Applicable website-pageview tier unknown. Original content with meaningful human involvement, majority long-form pages, domain age ≥6 months, correct Analytics and ad-compatible site unassessed. |
+| Journey by Mediavine | 1,000 Tier 1-country sessions within 30 days | 1,139 total sessions; Tier 1 sessions unknown | Unknown — Tier 1 sessions not collected. Grow, original content, content quality and traffic standards unassessed. |
+| Raptive | 25,000 monthly pageviews within 30 days | 1,175 GA4 screenPageViews; qualifying-country share unknown | Observed views below the minimum. US/CA/UK/AU/NZ requirement: 50% at 25,000–99,999 website pageviews; 40% at 100,000+. Applicable website-pageview tier unknown. Original content with meaningful human involvement, majority long-form pages, domain age ≥6 months, correct Analytics and ad-compatible site unassessed. |
 | Mediavine | $5,000 annual ad revenue | Unknown — annual ad revenue not collected | Unknown. Original content, clean human brand-safe traffic, Google AdSense/AdExchange standing and advertising-compatible reader experience unassessed. |
 
 GA4 screenPageViews combines screen and page views; confirm website pageviews for Raptive. No country report was available. No annual ad-revenue evidence is supplied by this job. Mediavine's 2026 publisher programs use prior-calendar-year ad revenue; monthly traffic is not a substitute.

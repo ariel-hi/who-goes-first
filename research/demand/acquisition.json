@@ -1,10 +1,10 @@
 {
   "status": "available",
-  "periodStart": "2026-11-05",
-  "periodEnd": "2026-12-04",
+  "periodStart": "2026-11-06",
+  "periodEnd": "2026-12-05",
   "source": "Google Analytics 4 Data API (sessionDefaultChannelGroup; sessionSourceMedium; sessions; engagedSessions)",
-  "totalSessions": 1054,
-  "rowSessions": 1056,
+  "totalSessions": 1139,
+  "rowSessions": 1141,
   "rowTotalDifference": 2,
   "subjectToThresholding": false,
   "dataLossFromOtherRow": false,
@@ -13,7 +13,7 @@
   "channels": [
     {
       "name": "Direct",
-      "sessions": 1037,
+      "sessions": 1122,
       "engagedSessions": 14
     },
     {
@@ -31,7 +31,7 @@
     {
       "name": "(direct) / (none)",
       "channel": "Direct",
-      "sessions": 1037,
+      "sessions": 1122,
       "engagedSessions": 14
     },
     {
@@ -65,5 +65,5 @@
       "engagedSessions": 0
     }
   ],
-  "generatedAt": "2026-12-06T17:06:14.205Z"
+  "generatedAt": "2026-12-07T06:58:32.498Z"
 }
