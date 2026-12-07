@@ -1,5 +1,13 @@
 import type { PublicRule } from '../../src/lib/content/schema';
+import { getCatalog } from '../../src/lib/content/catalog';
+import { randomRuleEligible } from '../../src/lib/content/random-rules';
+import { hasRulePage } from '../../src/lib/rule-path';
 import { postText, ruleForDay } from './social';
+
+/** Reviewed starting rules with a live standalone canonical destination. */
+export function reviewedRuleCampaignPool(): PublicRule[] {
+  return getCatalog().filter(rule => randomRuleEligible(rule) && hasRulePage(rule.slug));
+}
 
 export type SocialCampaign = { id: string; kind: 'rule' | 'tool' | 'guide'; path: string; image: string; title: string; description: string; text: string };
 export const publicationDay = (date: Date) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit' }).format(date);

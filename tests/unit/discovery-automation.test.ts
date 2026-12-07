@@ -1,10 +1,11 @@
 import { expect, test, vi } from 'vitest';
-import { campaignForDay, hashtagFacets, isSitePostOnDay, publicationDay, publicationKey, type SocialCampaign } from '../../scripts/lib/social-campaigns';
+import { campaignForDay, hashtagFacets, isSitePostOnDay, publicationDay, publicationKey, reviewedRuleCampaignPool, type SocialCampaign } from '../../scripts/lib/social-campaigns';
 import { publishBluesky } from '../../scripts/lib/bluesky-publisher';
 import { releaseLedger } from '../../scripts/lib/pinterest-release';
 import { searchOpportunities } from '../../scripts/lib/search-opportunities';
 import type { PublicRule } from '../../src/lib/content/schema';
 import { toolCards } from '../../src/lib/tool-cards';
+import { hasRulePage } from '../../src/lib/rule-path';
 
 const date = new Date('2026-10-02T15:17:00Z');
 const origin = 'https://whogoesfirst.fun';
@@ -149,6 +150,17 @@ test('the campaign week mixes practical tools, hosting advice and sourced rules 
     if (item.kind === 'rule') expect(item.description).toContain('2026 edition');
   }
   expect(campaignForDay(rules, new Date('2026-10-02T03:00:00Z'))?.id).toBe(campaignForDay(rules, new Date('2026-10-01T15:17:00Z'))?.id);
+});
+
+test('live rule campaign pool excludes reviewed rules whose old page redirects', () => {
+  const rules = reviewedRuleCampaignPool();
+  expect(rules.length).toBeGreaterThan(20);
+  expect(rules.some(rule => rule.slug === 'kenny-g-keepin-it-saxy-big-g-2019-en')).toBe(false);
+  for (let offset = 0; offset < 90; offset++) {
+    const date = new Date(Date.UTC(2026, 11, 7 + offset, 15, 17));
+    const campaign = campaignForDay(rules, date);
+    if (campaign?.kind === 'rule') expect(hasRulePage(campaign.path.slice('/games/'.length, -1))).toBe(true);
+  }
 });
 
 test('the expanded rotation avoids recent live campaigns across its October 22 cutover', () => {
