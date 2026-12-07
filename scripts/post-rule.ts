@@ -1,14 +1,14 @@
 import { appendFileSync } from 'node:fs';
-import { getCatalog } from '../src/lib/content/catalog';
-import { randomRuleEligible } from '../src/lib/content/random-rules';
-import { campaignForDay } from './lib/social-campaigns';
+import { campaignForDay, reviewedRuleCampaignPool } from './lib/social-campaigns';
 import { publishBluesky } from './lib/bluesky-publisher';
 
 // One daily practical campaign. Only reviewed portable rules are eligible.
 // Production is hosted in GitHub Actions; no desktop session is required.
 const origin = new URL(process.env.SITE_URL || 'https://whogoesfirst.fun').origin;
 const date = new Date();
-const rulePool = getCatalog().filter(randomRuleEligible);
+// Only standalone rule pages have a canonical /games/<slug>/ destination.
+// Consolidated rules redirect to lookup pages, so they cannot be posted here.
+const rulePool = reviewedRuleCampaignPool();
 const campaign = campaignForDay(rulePool, date);
 if (!campaign) throw new Error('No reviewed campaign is available today.');
 const dryRun = process.argv.includes('--dry-run');
