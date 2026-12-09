@@ -49,6 +49,8 @@ test('scene launch respects the daily cap and does not release scenes early', ()
     '2026-12-13', '2026-12-13', '2026-12-13', '2026-12-13', '2026-12-13',
     '2026-12-14', '2026-12-14', '2026-12-14', '2026-12-14', '2026-12-14',
     '2026-12-15', '2026-12-15',
+    '2026-12-16', '2026-12-16', '2026-12-16',
+    '2026-12-17', '2026-12-17', '2026-12-17',
   ]);
   expect(queue.slice(0, 118).at(-1)?.date).toBe('2026-10-24');
   expect(queue.slice(0, 148).at(-1)?.date).toBe('2026-10-30');
@@ -243,9 +245,19 @@ test('scene launch respects the daily cap and does not release scenes early', ()
     ['method-shortest-match-dec', '2026-12-15'],
     ['method-shell-pearl-dec', '2026-12-15'],
     ['guide-fair-repeat-dec', '2026-12-16'],
+    ['scene-terracotta-stairs-picker', '2026-12-16'],
+    ['scene-paper-canopy-order', '2026-12-16'],
+    ['scene-hearth-quilt-score', '2026-12-16'],
+    ['tool-two-minute-turn-dec', '2026-12-16'],
+    ['scene-orchard-islands-teams', '2026-12-17'],
+    ['scene-lacquered-deck-draw', '2026-12-17'],
+    ['scene-river-stone-number', '2026-12-17'],
+    ['tool-three-d6-total-dec', '2026-12-17'],
+    ['guide-call-coin-side-dec', '2026-12-17'],
+    ['tool-letter-relay-dec', '2026-12-18'],
   ]);
-  expect(queue).toHaveLength(365);
-  expect(queue.at(-1)?.date).toBe('2026-12-16');
+  expect(queue).toHaveLength(375);
+  expect(queue.at(-1)?.date).toBe('2026-12-18');
   expect(releasedPins(new Date('2026-10-06T23:59:59Z')).some(pin => pin.art.scene)).toBe(false);
   expect(releasedPins(new Date('2026-11-19T13:06:59Z')).some(pin => pin.id === 'scene-sunflower-boardwalk-picker')).toBe(false);
   expect(releasedPins(new Date('2026-11-19T13:07:00Z')).some(pin => pin.id === 'scene-sunflower-boardwalk-picker')).toBe(true);
